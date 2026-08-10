@@ -1,0 +1,313 @@
+﻿from __future__ import annotations
+
+import hashlib
+import sqlite3
+from pathlib import Path
+
+
+# ============================================================
+# AUTH DATABASE
+# ============================================================
+
+CURRENT_FILE = Path(__file__).resolve()
+
+SDA_ROOT = CURRENT_FILE.parents[2]
+
+AUTH_DB = (
+    SDA_ROOT
+    / "02_DATABASE"
+    / "AUTH"
+    / "sda_auth.db"
+)
+
+
+# ============================================================
+# PASSWORD
+# ============================================================
+
+def hash_password(password: str) -> str:
+
+    return hashlib.sha256(
+        password.encode("utf-8")
+    ).hexdigest()
+
+
+# ============================================================
+# CONNECTION
+# ============================================================
+
+def get_connection():
+
+    if not AUTH_DB.exists():
+
+        raise FileNotFoundError(
+            f"AUTH database not found: {AUTH_DB}"
+        )
+
+    connection = sqlite3.connect(
+        AUTH_DB,
+        timeout=5
+    )
+
+    connection.row_factory = sqlite3.Row
+
+    return connection
+
+
+# ============================================================
+# AUTHENTICATE
+# ============================================================
+
+def authenticate(
+    username: str,
+    password: str
+):
+
+    username = username.strip()
+
+    if not username:
+
+        return {
+            "success": False,
+            "message": "Username không được để trống."
+        }
+
+    if not password:
+
+        return {
+            "success": False,
+            "message": "Password không được để trống."
+        }
+
+    try:
+
+        with get_connection() as conn:
+
+            user = conn.execute(
+                """
+                SELECT
+                    id,
+                    username,
+                    password_hash,
+                    email,
+                    role,
+                    is_active,
+                    failed_login_count
+                FROM users
+                WHERE username = ?
+                LIMIT 1
+                """,
+                (username,)
+            ).fetchone()
+
+            if user is None:
+
+                conn.execute(
+                    """
+                    INSERT INTO login_audit
+                    (
+                        username,
+                        role_code,
+                        success,
+                        event
+                    )
+                    VALUES (?, ?, ?, ?)
+                    """,
+                    (
+                        username,
+                        "",
+                        0,
+                        "ACCOUNT_NOT_FOUND"
+                    )
+                )
+
+                return {
+                    "success": False,
+                    "message": "Tài khoản không tồn tại."
+                }
+
+            if not user["is_active"]:
+
+                conn.execute(
+                    """
+                    INSERT INTO login_audit
+                    (
+                        username,
+                        role_code,
+                        success,
+                        event
+                    )
+                    VALUES (?, ?, ?, ?)
+                    """,
+                    (
+                        username,
+                        user["role"],
+                        0,
+                        "ACCOUNT_DISABLED"
+                    )
+                )
+
+                return {
+                    "success": False,
+                    "message": "Tài khoản đã bị khóa."
+                }
+
+            password_hash = hash_password(password)
+
+            if password_hash != user["password_hash"]:
+
+                failed = (
+                    user["failed_login_count"] or 0
+                ) + 1
+
+                conn.execute(
+                    """
+                    UPDATE users
+                    SET failed_login_count = ?
+                    WHERE id = ?
+                    """,
+                    (
+                        failed,
+                        user["id"]
+                    )
+                )
+
+                conn.execute(
+                    """
+                    INSERT INTO login_audit
+                    (
+                        username,
+                        role_code,
+                        success,
+                        event
+                    )
+                    VALUES (?, ?, ?, ?)
+                    """,
+                    (
+                        username,
+                        user["role"],
+                        0,
+                        "INVALID_PASSWORD"
+                    )
+                )
+
+                return {
+                    "success": False,
+                    "message": "Mật khẩu không chính xác."
+                }
+
+            conn.execute(
+                """
+                UPDATE users
+                SET
+                    failed_login_count = 0,
+                    last_login = CURRENT_TIMESTAMP
+                WHERE id = ?
+                """,
+                (user["id"],)
+            )
+
+            conn.execute(
+                """
+                INSERT INTO login_audit
+                (
+                    username,
+                    role_code,
+                    success,
+                    event
+                )
+                VALUES (?, ?, ?, ?)
+                """,
+                (
+                    username,
+                    user["role"],
+                    1,
+                    "LOGIN_SUCCESS"
+                )
+            )
+
+            return {
+                "success": True,
+                "id": user["id"],
+                "username": user["username"],
+                "email": user["email"],
+                "role": user["role"],
+                "is_active": user["is_active"]
+            }
+
+    except Exception as exc:
+
+        return {
+            "success": False,
+            "message": f"AUTH ERROR: {exc}"
+        }
+
+
+# ============================================================
+# ACCOUNT LIST
+# ============================================================
+
+def get_accounts():
+
+    try:
+
+        with get_connection() as conn:
+
+            rows = conn.execute(
+                """
+                SELECT
+                    id,
+                    username,
+                    email,
+                    role,
+                    is_active,
+                    created_at,
+                    last_login
+                FROM users
+                ORDER BY id
+                """
+            ).fetchall()
+
+            return [
+                dict(row)
+                for row in rows
+            ]
+
+    except Exception:
+
+        return []
+
+
+# ============================================================
+# ROLE CHECK
+# ============================================================
+
+def check_role(
+    username: str,
+    role: str
+) -> bool:
+
+    try:
+
+        with get_connection() as conn:
+
+            row = conn.execute(
+                """
+                SELECT 1
+                FROM users
+                WHERE username = ?
+                  AND role = ?
+                  AND is_active = 1
+                LIMIT 1
+                """,
+                (
+                    username,
+                    role
+                )
+            ).fetchone()
+
+            return row is not None
+
+    except Exception:
+
+        return False

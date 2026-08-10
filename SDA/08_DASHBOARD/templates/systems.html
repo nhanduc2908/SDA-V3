@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}Hệ thống — {{ app_name }}{% endblock %}
+{% block page %}systems{% endblock %}
+{% block nav_systems %}active{% endblock %}
+{% block page_title %}🖥️ Danh sách hệ thống{% endblock %}
+
+{% block content %}
+<!-- Filters -->
+<div class="filter-bar">
+    <select id="filter-group">
+        <option value="">Tất cả nhóm</option>
+        <option value="Hệ thống lõi">Hệ thống lõi</option>
+        <option value="Giao diện">Giao diện</option>
+        <option value="Kết nối">Kết nối</option>
+        <option value="Bảo mật">Bảo mật</option>
+        <option value="Dữ liệu">Dữ liệu</option>
+        <option value="Tài liệu">Tài liệu</option>
+        <option value="Quy trình">Quy trình</option>
+        <option value="Giám sát">Giám sát</option>
+        <option value="Quản trị">Quản trị</option>
+        <option value="Phụ trợ">Phụ trợ</option>
+    </select>
+    <select id="filter-status">
+        <option value="">Tất cả trạng thái</option>
+        <option value="running">Đang chạy</option>
+        <option value="stopped">Dừng</option>
+        <option value="degraded">Suy giảm</option>
+        <option value="maintenance">Bảo trì</option>
+        <option value="unknown">Không rõ</option>
+    </select>
+</div>
+
+<!-- Systems Table -->
+<div class="card">
+    <div class="card-header">
+        <h3>44 Hệ thống SDA</h3>
+    </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Mã</th>
+                    <th>Hệ thống</th>
+                    <th>Tên</th>
+                    <th>Nhóm</th>
+                    <th>Trạng thái</th>
+                    <th>Uptime</th>
+                    <th>CPU</th>
+                    <th>Memory</th>
+                    <th>Kiểm tra lần cuối</th>
+                </tr>
+            </thead>
+            <tbody id="systems-table-body">
+                <tr>
+                    <td colspan="9">
+                        <div class="loading">
+                            <div class="loading-spinner"></div>
+                            <span>Đang tải dữ liệu...</span>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

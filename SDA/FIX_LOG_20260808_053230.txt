@@ -1,0 +1,951 @@
+﻿[2026-08-08 05:32:30] [INFO] =================================================
+[2026-08-08 05:32:30] [INFO] BẮT ĐẦU QUÁ TRÌNH SỬA LỖI SDA
+[2026-08-08 05:32:30] [INFO] =================================================
+[2026-08-08 05:32:30] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 05:32:30] [INFO] Dry Run: False
+[2026-08-08 05:32:30] [INFO] Skip Backup: False
+[2026-08-08 05:32:30] [INFO] Backup directory: F:\SOCV3\SDA\BACKUP_20260808_053230
+[2026-08-08 05:32:30] [INFO] 
+--- PHẦN 1: Sửa lỗi Python files ---
+[2026-08-08 05:32:51] [INFO] Tìm thấy 662 Python files
+[2026-08-08 05:32:51] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\setup.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:51] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\02_DATABASE\AUTH\login_gate.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\constants\error_messages.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\constants\status_codes.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\constants\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\decorators\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\exceptions\base_exceptions.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\exceptions\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\helpers\api_helpers.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\helpers\cache_helpers.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\helpers\db_helpers.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\helpers\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\middleware\auth_middleware.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\middleware\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\mixins\__init__.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\models\base_model.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\models\response_model.py
+[2026-08-08 05:32:51] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\models\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\utils\date_utils.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\utils\string_utils.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\utils\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\validators\schema_validators.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\04_SHARED\validators\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\config_loader.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\config_manager.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\config_validator.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\environments\development.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\environments\production.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\environments\staging.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\environments\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\loaders\env_loader.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\loaders\ini_loader.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\loaders\json_loader.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\loaders\yaml_loader.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\loaders\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\05_CONFIG\templates\__init__.py
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\analyst\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\dba\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\guest\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\operations_manager\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\operator\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\security_admin\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\super_admin\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\system_admin\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\team_leader\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [ERROR] Lỗi khi xử lý F:\SOCV3\SDA\06_GUI\dashboards\user\__init__.py : Exception calling "Matches" with "2" argument(s): "Value cannot be null.
+Parameter name: input"
+[2026-08-08 05:32:52] [WARN] Thiếu 1 ngoặc đóng trong: F:\SOCV3\SDA\06_GUI\tests\sda_auto_test_v2.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa unclosed parentheses: F:\SOCV3\SDA\06_GUI\tests\sda_auto_test_v2.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\hub_connector.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\hub_handler.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\hub_manager.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\hub_router.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\__init__.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\models\hub_event.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\models\hub_message.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\models\hub_route.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\models\hub_system.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\10_HUB\tests\test_hub.py
+[2026-08-08 05:32:52] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\int_connector.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\int_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\int_transformer.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\int_validator.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\models\data_mapping.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\models\integration.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\models\integration_log.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\11_INT\tests\test_int.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\plugin_loader.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\plugin_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\plugin_marketplace.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\plugin_registry.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\models\plugin.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\models\plugin_hook.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\models\plugin_marketplace.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\12_PLUGINS\tests\test_plugins.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\alert_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\compliance_checker.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\incident_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\report_generator.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\soc_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\threat_detector.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\threat_intelligence.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\vulnerability_scanner.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\dashboards\security_dashboard.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\dashboards\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\detectors\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\rules\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\14_SOC\templates\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\encryption.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\hashing.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\key_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\mfa_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\password_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\secure_storage.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\security_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\token_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\auth\authenticator.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\auth\authorizer.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\auth\session_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\auth\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\crypto\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\15_SECURITY\policies\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\group_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\permission_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\profile_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\role_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\user_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\models\group.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\models\permission.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\models\role.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\models\user.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\models\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\services\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\16_UMS\templates\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\access_control.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\access_log.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\ams_manager.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\permission_checker.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\rbac_engine.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\role_assigner.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\evaluators\__init__.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\models\access_rule.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\models\action.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\models\policy.py
+[2026-08-08 05:32:53] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\models\resource.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\models\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\17_AMS\policies\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\anomaly_detector.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\audit_manager.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\audit_trail.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\behavior_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\compliance_checker.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\models\audit_event.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\models\audit_log.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\models\audit_rule.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\models\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\reports\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\18_AUD\rules\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\log_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\log_collector.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\log_manager.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\log_processor.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\log_search.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\log_storage.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\collectors\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\models\log_entry.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\models\log_level.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\models\log_source.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\models\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\19_LOG\processors\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\data_extractor.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\data_loader.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\data_pipeline.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\data_transformer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\data_warehouse.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\dbadc_manager.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\etl_engine.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\connectors\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\jobs\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\models\dataset.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\models\data_source.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\models\etl_job.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\models\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\20_DBADC\pipelines\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\ai_engine.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\anomaly_detector.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\document_classifier.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\entity_extractor.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\forecasting.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\model_manager.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\model_predictor.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\nlp_engine.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\sentiment_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\summarization.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\trend_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\models\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\pipelines\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\21_SDAIS\services\__init__.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\analytics_manager.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\churn_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\cohort_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\conversion_tracker.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\dashboard_builder.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\engagement_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\funnel_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\kpi_tracker.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\metrics_calculator.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\report_generator.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\time_series_analyzer.py
+[2026-08-08 05:32:54] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\dashboards\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\models\dashboard.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\models\kpi.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\models\report.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\models\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\22_ANALYTICS\reports\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\autocomplete.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\filter_builder.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\fuzzy_search.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\highlight_builder.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\query_builder.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\query_parser.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\relevance_scorer.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\search_analytics.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\search_cache.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\search_engine.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\search_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\stopword_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\synonym_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\analyzers\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\connectors\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\models\document.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\models\query.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\models\result.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\models\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\23_SEARCH\queries\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\document_approval.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\document_audit.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\document_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\document_search.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\document_validator.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\document_workflow.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\folder_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\metadata_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\version_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\converters\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\models\document.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\models\folder.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\models\version.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\models\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\parsers\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\24_DMS\templates\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\directory_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_backup.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_cleaner.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_compressor.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_downloader.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_encryption.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_extractor.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_metadata.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_sharing.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_storage.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_uploader.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\file_watcher.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\fms_manager.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\compressors\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\models\directory.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\models\file.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\models\__init__.py
+[2026-08-08 05:32:55] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\25_FMS\storages\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\article_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\category_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\feedback_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\kms_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\knowledge_base.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\review_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\tag_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\models\article.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\models\category.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\models\tag.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\models\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\templates\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\26_KMS\wikis\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_calculator.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_chart.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_export_csv.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_export_excel.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_export_html.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_export_json.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_export_pdf.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_filter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_generator.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_group.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_scheduler.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_table.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_template.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\report_viewer.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\rms_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\docs\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\exports\csv_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\exports\excel_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\exports\html_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\exports\json_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\exports\pdf_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\exports\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\models\export.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\models\report.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\models\schedule.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\models\template.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\models\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\templates\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\tests\test_queue.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\tests\test_rms.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\tests\test_scheduler.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\tests\test_task.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\tests\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\utils\helpers.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\utils\rms_with_wfs.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\27_RMS\utils\__init__.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\exim_exporter.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\exim_importer.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\exim_manager.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\exim_mapper.py
+[2026-08-08 05:32:56] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\exim_validator.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\models\exim_job.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\models\exim_log.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\models\export_format.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\models\import_format.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\28_EXIM\tests\test_exim.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\controllers\workflow_controller.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\controllers\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\models\workflow_approval.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\models\workflow_definition.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\models\workflow_history.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\models\workflow_instance.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\models\workflow_task.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\models\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\services\workflow_engine.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\services\workflow_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\29_WFS\services\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\controllers\task_controller.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\controllers\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\models\task.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\models\task_comment.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\models\task_dependency.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\models\task_history.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\models\task_template.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\models\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\services\task_engine.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\services\task_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\30_TASK\services\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\controllers\scheduler_controller.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\controllers\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\models\job_definition.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\models\job_execution.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\models\job_history.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\models\job_instance.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\models\job_trigger.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\models\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\services\scheduler_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\31_SCHEDULER\services\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\controllers\queue_controller.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\controllers\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\models\queue_batch.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\models\queue_job.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\models\queue_message.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\models\queue_statistics.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\models\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\services\queue_engine.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\services\queue_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\services\queue_worker.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\32_QUEUE\services\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\build_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\ci_cd_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\deployment_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\deploy_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\deploy_notification.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\health_checker.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\pipeline_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\rollback_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\models\deployment.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\models\environment.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\models\pipeline.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\models\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\pipelines\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\39_DEPLOY\scripts\__init__.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\i18n_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\language_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locale_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\translation_cache.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\translation_export.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\translation_loader.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\translation_manager.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\translation_validator.py
+[2026-08-08 05:32:57] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\compilers\po_compiler.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\compilers\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\en\messages.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\en\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\ja\messages.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\ja\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\vi\messages.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\vi\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\zh\messages.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\locales\zh\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\models\language.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\models\translation.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\models\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\40_TRANSLATION\templates\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\currency_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\discount_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\invoice_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\payment_gateway.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\payment_logger.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\payment_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\payment_processor.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\subscription_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\gateways\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\models\invoice.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\models\payment.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\models\subscription.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\models\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\41_PAYMENT\templates\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_assertion.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_data.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_fixture.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_mock.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_reporter.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_runner.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\test_suite.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\unit_test.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\fixtures\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\mocks\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\models\test.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\models\test_suite.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\models\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\42_TESTS\reports\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\scripts_executor.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\scripts_manager.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\scripts_validator.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\__init__.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\models\script.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\models\script_execution.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\models\script_template.py
+[2026-08-08 05:32:58] [FIXED] Đã sửa escaped quotes: F:\SOCV3\SDA\44_SCRIPTS\tests\test_scripts.py
+[2026-08-08 05:32:58] [INFO] 
+--- PHẦN 2: Sửa lỗi JSON files ---
+[2026-08-08 05:32:59] [ERROR] Không thể sửa JSON: F:\SOCV3\SDA\09_MOBILE\package-lock.json
+[2026-08-08 05:32:59] [FIXED] Đã sửa JSON: F:\SOCV3\SDA\10_HUB\configs\config.json
+[2026-08-08 05:32:59] [FIXED] Đã sửa JSON: F:\SOCV3\SDA\28_EXIM\config\config.json
+[2026-08-08 05:32:59] [INFO] 
+--- PHẦN 3: Sửa package versions ---
+[2026-08-08 05:32:59] [INFO] Kiểm tra package versions...
+[2026-08-08 05:33:01] [WARN] Cần cập nhật numpy từ 2.5.1 lên 1.26.4
+[2026-08-08 05:33:15] [FIXED] Đã cập nhật numpy lên 1.26.4
+[2026-08-08 05:33:16] [WARN] Cần cập nhật pyyaml từ 6.0.2 lên 6.0.3
+[2026-08-08 05:33:19] [FIXED] Đã cập nhật pyyaml lên 6.0.3
+[2026-08-08 05:33:19] [INFO] 
+--- PHẦN 4: Sửa node_modules ---
+[2026-08-08 05:33:19] [INFO] Fix node_modules tại: F:\SOCV3\SDA\09_MOBILE
+[2026-08-08 05:33:19] [INFO] Đang xóa node_modules...
+[2026-08-08 05:33:36] [INFO] Đang xóa package-lock.json...
+[2026-08-08 05:33:36] [INFO] Đang cài lại dependencies...
+[2026-08-08 05:35:19] [FIXED] Đã fix node_modules
+[2026-08-08 05:35:19] [INFO] 
+=================================================
+[2026-08-08 05:35:19] [INFO] KẾT THÚC QUÁ TRÌNH SỬA LỖI
+[2026-08-08 05:35:19] [INFO] =================================================
+[2026-08-08 05:35:19] [INFO] Số file đã sửa: 455
+[2026-08-08 05:35:19] [INFO] Số file lỗi: 14
+[2026-08-08 05:35:19] [INFO] Thời gian thực hiện: 00:02:49
+[2026-08-08 05:35:19] [INFO] Log file: F:\SOCV3\SDA\FIX_LOG_20260808_053230.txt
+[2026-08-08 05:35:19] [INFO] Backup directory: F:\SOCV3\SDA\BACKUP_20260808_053230
+[2026-08-08 05:35:19] [INFO] 
+--- VERIFY: Kiểm tra kết quả ---
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\constants\error_messages.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\constants\status_codes.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\constants\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\decorators\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\exceptions\base_exceptions.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\exceptions\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\helpers\api_helpers.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\helpers\cache_helpers.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\helpers\db_helpers.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\helpers\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\middleware\auth_middleware.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\middleware\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\mixins\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\models\base_model.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\models\response_model.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\models\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\utils\date_utils.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\utils\string_utils.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\utils\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\validators\schema_validators.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\04_SHARED\validators\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\config_loader.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\config_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\config_validator.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\settings.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\environments\development.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\environments\production.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\environments\staging.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\environments\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\loaders\env_loader.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\loaders\ini_loader.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\loaders\json_loader.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\loaders\yaml_loader.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\loaders\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\05_CONFIG\templates\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\hub_connector.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\hub_gateway.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\hub_handler.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\hub_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\hub_router.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\models\hub_event.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\models\hub_message.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\models\hub_route.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\models\hub_system.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\10_HUB\tests\test_hub.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\int_connector.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\int_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\int_transformer.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\int_validator.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\models\data_mapping.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\models\integration.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\models\integration_log.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\11_INT\tests\test_int.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\plugin_loader.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\plugin_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\plugin_marketplace.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\plugin_registry.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\models\plugin.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\models\plugin_hook.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\models\plugin_marketplace.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\12_PLUGINS\tests\test_plugins.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\alert_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\incident_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\report_generator.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\soc_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\threat_detector.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\threat_intelligence.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\vulnerability_scanner.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\dashboards\security_dashboard.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\dashboards\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\detectors\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\integrations\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\rules\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\14_SOC\templates\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\encryption.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\hashing.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\key_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\mfa_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\password_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\secure_storage.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\security_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\token_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\auth\authenticator.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\auth\authorizer.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\auth\session_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\auth\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\crypto\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\15_SECURITY\policies\__init__.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\group_manager.py
+[2026-08-08 05:35:33] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\permission_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\profile_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\role_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\user_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\models\group.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\models\permission.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\models\role.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\models\user.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\services\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\16_UMS\templates\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\access_control.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\access_log.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\ams_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\permission_checker.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\rbac_engine.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\role_assigner.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\evaluators\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\models\access_rule.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\models\action.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\models\policy.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\models\resource.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\17_AMS\policies\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\anomaly_detector.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\audit_logger.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\audit_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\audit_trail.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\behavior_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\compliance_checker.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\models\audit_event.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\models\audit_log.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\models\audit_rule.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\reports\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\18_AUD\rules\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\log_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\log_collector.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\log_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\log_processor.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\log_search.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\log_storage.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\collectors\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\models\log_entry.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\models\log_level.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\models\log_source.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\19_LOG\processors\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\data_extractor.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\data_loader.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\data_pipeline.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\data_transformer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\data_warehouse.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\dbadc_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\etl_engine.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\connectors\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\models\data_source.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\models\etl_job.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\20_DBADC\pipelines\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\ai_engine.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\anomaly_detector.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\document_classifier.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\entity_extractor.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\forecasting.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\model_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\model_predictor.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\nlp_engine.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\sdais_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\sentiment_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\summarization.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\trend_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\pipelines\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\21_SDAIS\services\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\analytics_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\churn_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\cohort_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\conversion_tracker.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\dashboard_builder.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\engagement_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\funnel_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\kpi_tracker.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\metrics_calculator.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\report_generator.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\time_series_analyzer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\dashboards\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\models\dashboard.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\models\kpi.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\models\report.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\22_ANALYTICS\reports\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\autocomplete.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\filter_builder.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\fuzzy_search.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\highlight_builder.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\query_builder.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\query_parser.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\relevance_scorer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\search_analytics.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\search_cache.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\search_engine.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\search_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\stopword_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\synonym_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\analyzers\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\connectors\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\models\document.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\models\query.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\models\result.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\23_SEARCH\queries\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\dms_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_approval.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_audit.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_search.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_uploader.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_validator.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\document_workflow.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\folder_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\metadata_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\version_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\converters\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\models\document.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\models\folder.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\models\version.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\parsers\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\24_DMS\templates\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\directory_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_backup.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_cleaner.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_compressor.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_downloader.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_encryption.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_extractor.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_metadata.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_sharing.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_storage.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_uploader.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\file_watcher.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\fms_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\compressors\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\models\directory.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\models\file.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\25_FMS\storages\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\article_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\category_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\feedback_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\kms_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\knowledge_base.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\review_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\tag_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\models\article.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\models\category.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\models\tag.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\models\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\templates\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\26_KMS\wikis\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_calculator.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_chart.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_designer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_exporter.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_export_csv.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_export_excel.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_export_html.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_export_json.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_generator.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_group.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_scheduler.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_table.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_template.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\report_viewer.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\rms_manager.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\docs\__init__.py
+[2026-08-08 05:35:34] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\exports\csv_exporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\exports\excel_exporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\exports\html_exporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\exports\json_exporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\exports\pdf_exporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\exports\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\models\export.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\models\report.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\models\schedule.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\models\template.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\templates\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\tests\test_queue.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\tests\test_rms.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\tests\test_scheduler.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\tests\test_task.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\tests\test_wfs.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\tests\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\utils\helpers.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\utils\rms_with_wfs.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\27_RMS\utils\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\exim_exporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\exim_importer.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\exim_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\exim_mapper.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\exim_validator.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\models\exim_job.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\models\exim_log.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\models\export_format.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\models\import_format.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\28_EXIM\tests\test_exim.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\controllers\workflow_controller.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\controllers\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\models\workflow_approval.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\models\workflow_definition.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\models\workflow_history.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\models\workflow_instance.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\models\workflow_task.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\services\workflow_engine.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\services\workflow_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\29_WFS\services\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\controllers\task_controller.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\controllers\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\models\task.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\models\task_comment.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\models\task_dependency.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\models\task_history.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\models\task_template.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\services\task_engine.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\services\task_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\30_TASK\services\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\controllers\scheduler_controller.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\controllers\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\models\job_definition.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\models\job_execution.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\models\job_history.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\models\job_instance.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\models\job_trigger.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\services\scheduler_engine.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\services\scheduler_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\31_SCHEDULER\services\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\controllers\queue_controller.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\controllers\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\models\queue_batch.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\models\queue_job.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\models\queue_message.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\models\queue_statistics.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\services\queue_engine.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\services\queue_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\services\queue_worker.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\32_QUEUE\services\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\build_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\ci_cd_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\deployment_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\deploy_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\deploy_notification.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\health_checker.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\pipeline_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\rollback_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\models\deployment.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\models\environment.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\models\pipeline.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\pipelines\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\39_DEPLOY\scripts\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\i18n_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\language_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locale_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\translation_cache.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\translation_export.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\translation_loader.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\translation_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\translation_validator.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\compilers\po_compiler.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\compilers\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\en\messages.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\en\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\ja\messages.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\ja\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\vi\messages.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\vi\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\zh\messages.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\locales\zh\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\models\language.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\models\translation.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\40_TRANSLATION\templates\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\currency_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\discount_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\invoice_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\payment_gateway.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\payment_logger.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\payment_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\payment_processor.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\subscription_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\gateways\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\models\invoice.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\models\payment.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\models\subscription.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\41_PAYMENT\templates\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_assertion.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_data.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_fixture.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_mock.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_reporter.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_runner.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\test_suite.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\unit_test.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\fixtures\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\mocks\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\models\test.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\models\test_suite.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\models\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\42_TESTS\reports\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\scripts_executor.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\scripts_manager.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\scripts_validator.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\__init__.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\models\script.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\models\script_execution.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\models\script_template.py
+[2026-08-08 05:35:35] [ERROR] Vẫn còn lỗi escaped quotes: F:\SOCV3\SDA\BACKUP_20260808_053230\44_SCRIPTS\tests\test_scripts.py
+[2026-08-08 05:35:35] [WARN] Còn 449 file chưa được sửa

@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+
+{% block title %}Người dùng — {{ app_name }}{% endblock %}
+{% block page_title %}👥 Quản lý người dùng{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="toolbar">
+        <button class="btn btn-primary" onclick="openModal('user-modal'); resetUserForm()">+ Thêm người dùng</button>
+        <div class="form-group">
+            <input type="text" id="search-user" placeholder="🔍 Tìm kiếm người dùng..." oninput="filterUsers(this.value)">
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table id="users-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>Họ tên</th>
+                    <th>Email</th>
+                    <th>Vai trò</th>
+                    <th>Trạng thái</th>
+                    <th>Đăng nhập cuối</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="8" style="text-align:center; color:var(--text-muted)">Đang tải...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Modal thêm/sửa người dùng -->
+<div class="modal-overlay" id="user-modal">
+    <div class="modal">
+        <h2 id="user-modal-title">Thêm người dùng</h2>
+        <form id="user-form" onsubmit="saveUser(event)">
+            <input type="hidden" id="user-id">
+            <div class="form-group">
+                <label for="user-username">Username</label>
+                <input type="text" id="user-username" required>
+            </div>
+            <div class="form-group">
+                <label for="user-fullname">Họ tên</label>
+                <input type="text" id="user-fullname" required>
+            </div>
+            <div class="form-group">
+                <label for="user-email">Email</label>
+                <input type="email" id="user-email" required>
+            </div>
+            <div class="form-group">
+                <label for="user-password">Mật khẩu</label>
+                <input type="password" id="user-password" placeholder="Để trống nếu giữ nguyên">
+            </div>
+            <div class="form-group">
+                <label for="user-role">Vai trò</label>
+                <select id="user-role">
+                    <option value="admin">admin</option>
+                    <option value="manager">manager</option>
+                    <option value="user" selected>user</option>
+                    <option value="viewer">viewer</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="user-active" checked> Hoạt động
+                </label>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-outline" onclick="closeModal('user-modal')">Hủy</button>
+                <button type="submit" class="btn btn-primary">Lưu</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+// Lọc người dùng
+function filterUsers(query) {
+    const rows = document.querySelectorAll('#users-table tbody tr');
+    const q = query.toLowerCase().trim();
+    rows.forEach(row => {
+        if (row.dataset.loaded === undefined) return;
+        const text = row.textContent.toLowerCase();
+        row.style.display = (!q || text.includes(q)) ? '' : 'none';
+    });
+}
+
+// Reset form
+function resetUserForm() {
+    document.getElementById('user-modal-title').textContent = 'Thêm người dùng';
+    document.getElementById('user-id').value = '';
+    document.getElementById('user-username').value = '';
+    document.getElementById('user-fullname').value = '';
+    document.getElementById('user-email').value = '';
+    document.getElementById('user-password').value = '';
+    document.getElementById('user-role').value = 'user';
+    document.getElementById('user-active').checked = true;
+}
+
+// Sửa người dùng (fill form)
+function editUser(id, username, fullName, email, role, active) {
+    document.getElementById('user-modal-title').textContent = 'Sửa người dùng';
+    document.getElementById('user-id').value = id;
+    document.getElementById('user-username').value = username;
+    document.getElementById('user-fullname').value = fullName;
+    document.getElementById('user-email').value = email;
+    document.getElementById('user-password').value = '';
+    document.getElementById('user-role').value = role;
+    document.getElementById('user-active').checked = active;
+    openModal('user-modal');
+}
+
+// Lưu người dùng
+async function saveUser(event) {
+    event.preventDefault();
+    const id = document.getElementById('user-id').value;
+    const data = {
+        username: document.getElementById('user-username').value.trim(),
+        full_name: document.getElementById('user-fullname').value.trim(),
+        email: document.getElementById('user-email').value.trim(),
+        role: document.getElementById('user-role').value,
+        is_active: document.getElementById('user-active').checked
+    };
+    const password = document.getElementById('user-password').value;
+    if (password) data.password = password;
+
+    try {
+        let resp;
+        if (id) {
+            resp = await fetch(`/api/v1/users/${id}`, {
+                method: 'PUT',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+        } else {
+            resp = await fetch('/api/v1/users', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+        }
+        const result = await resp.json();
+        if (result.success) {
+            showToast('Đã lưu người dùng', 'success');
+            closeModal('user-modal');
+            loadUsers();
+        } else {
+            showToast(result.message || 'Lưu thất bại', 'error');
+        }
+    } catch (err) {
+        showToast('Lỗi kết nối', 'error');
+    }
+}
+
+// Ghi đè editUser trong app.js (nếu có)
+window.editUser = editUser;
+
+// Đánh dấu rows đã tải để filter hoạt động
+const origLoadUsers = loadUsers;
+loadUsers = async function() {
+    await origLoadUsers();
+    const rows = document.querySelectorAll('#users-table tbody tr');
+    rows.forEach(row => { row.dataset.loaded = '1'; });
+};
+</script>
+{% endblock %}

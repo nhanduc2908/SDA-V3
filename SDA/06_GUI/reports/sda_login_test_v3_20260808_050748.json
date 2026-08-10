@@ -1,0 +1,1067 @@
+{
+  "test": "SDA LOGIN TEST V3",
+  "version": "3.0",
+  "timestamp": "2026-08-08T05:07:48.719353",
+  "paths": {
+    "test_file": "F:\\SOCV3\\SDA\\06_GUI\\tests\\sda_login_test_v3.py",
+    "gui_root": "F:\\SOCV3\\SDA\\06_GUI",
+    "sda_root": "F:\\SOCV3\\SDA"
+  },
+  "roles": [
+    "super_admin",
+    "system_admin",
+    "security_admin",
+    "dba",
+    "operations_manager",
+    "team_leader",
+    "analyst",
+    "operator",
+    "user",
+    "guest"
+  ],
+  "summary": {
+    "total": 92,
+    "pass": 74,
+    "fail": 4,
+    "warning": 14,
+    "login_tested": 0,
+    "login_pass": 0,
+    "login_fail": 0
+  },
+  "role_summary": {
+    "super_admin": {
+      "level": 10,
+      "permissions": [
+        "manage_users",
+        "manage_roles",
+        "system_settings",
+        "view_all_logs",
+        "backup_restore",
+        "configure_system",
+        "delete_data",
+        "manage_security"
+      ],
+      "dashboard": "super_admin"
+    },
+    "system_admin": {
+      "level": 9,
+      "permissions": [
+        "system_config",
+        "service_management",
+        "view_system_logs",
+        "manage_system",
+        "monitor_performance"
+      ],
+      "dashboard": "system_admin"
+    },
+    "security_admin": {
+      "level": 8,
+      "permissions": [
+        "security_settings",
+        "view_audit_logs",
+        "manage_firewall",
+        "manage_encryption",
+        "view_security_events"
+      ],
+      "dashboard": "security_admin"
+    },
+    "dba": {
+      "level": 7,
+      "permissions": [
+        "database_management",
+        "run_queries",
+        "backup_db",
+        "restore_db",
+        "optimize_db",
+        "view_db_stats"
+      ],
+      "dashboard": "dba"
+    },
+    "operations_manager": {
+      "level": 6,
+      "permissions": [
+        "approve_operations",
+        "manage_teams",
+        "view_reports",
+        "view_operations",
+        "assign_tasks"
+      ],
+      "dashboard": "operations_manager"
+    },
+    "team_leader": {
+      "level": 5,
+      "permissions": [
+        "manage_team",
+        "assign_tasks",
+        "evaluate_members",
+        "view_team_performance",
+        "create_tasks"
+      ],
+      "dashboard": "team_leader"
+    },
+    "analyst": {
+      "level": 4,
+      "permissions": [
+        "view_data",
+        "generate_reports",
+        "export_data",
+        "create_charts",
+        "analyze_data"
+      ],
+      "dashboard": "analyst"
+    },
+    "operator": {
+      "level": 3,
+      "permissions": [
+        "daily_operations",
+        "data_entry",
+        "view_tasks",
+        "update_status",
+        "submit_requests"
+      ],
+      "dashboard": "operator"
+    },
+    "user": {
+      "level": 2,
+      "permissions": [
+        "basic_access",
+        "view_profile",
+        "update_profile",
+        "view_notifications"
+      ],
+      "dashboard": "user"
+    },
+    "guest": {
+      "level": 1,
+      "permissions": [
+        "read_only",
+        "view_public_info"
+      ],
+      "dashboard": "guest"
+    }
+  },
+  "account_summary": [],
+  "login_summary": [],
+  "results": [
+    {
+      "category": "STRUCTURE",
+      "test": "__init__.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\login\\__init__.py"
+    },
+    {
+      "category": "STRUCTURE",
+      "test": "auth_handler.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\login\\auth_handler.py"
+    },
+    {
+      "category": "STRUCTURE",
+      "test": "login_window.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\login\\login_window.py"
+    },
+    {
+      "category": "STRUCTURE",
+      "test": "role_permissions.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\login\\role_permissions.py"
+    },
+    {
+      "category": "STRUCTURE",
+      "test": "session_manager.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\login\\session_manager.py"
+    },
+    {
+      "category": "AUTH",
+      "test": "AuthHandler class",
+      "status": "FAIL",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Class not found"
+    },
+    {
+      "category": "ROLE",
+      "test": "RolePermissions class",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "ROLE",
+      "test": "10 expected roles",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Found 10"
+    },
+    {
+      "category": "ROLE",
+      "test": "super_admin level",
+      "status": "PASS",
+      "username": "",
+      "role": "super_admin",
+      "expected": "10",
+      "actual": "10",
+      "detail": "Level=10"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "super_admin permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "super_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "8 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "super_admin dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "super_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "super_admin"
+    },
+    {
+      "category": "ROLE",
+      "test": "system_admin level",
+      "status": "PASS",
+      "username": "",
+      "role": "system_admin",
+      "expected": "9",
+      "actual": "9",
+      "detail": "Level=9"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "system_admin permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "system_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "system_admin dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "system_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "system_admin"
+    },
+    {
+      "category": "ROLE",
+      "test": "security_admin level",
+      "status": "PASS",
+      "username": "",
+      "role": "security_admin",
+      "expected": "8",
+      "actual": "8",
+      "detail": "Level=8"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "security_admin permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "security_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "security_admin dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "security_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "security_admin"
+    },
+    {
+      "category": "ROLE",
+      "test": "dba level",
+      "status": "PASS",
+      "username": "",
+      "role": "dba",
+      "expected": "7",
+      "actual": "7",
+      "detail": "Level=7"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "dba permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "dba",
+      "expected": "",
+      "actual": "",
+      "detail": "6 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "dba dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "dba",
+      "expected": "",
+      "actual": "",
+      "detail": "dba"
+    },
+    {
+      "category": "ROLE",
+      "test": "operations_manager level",
+      "status": "PASS",
+      "username": "",
+      "role": "operations_manager",
+      "expected": "6",
+      "actual": "6",
+      "detail": "Level=6"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "operations_manager permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "operations_manager",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "operations_manager dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "operations_manager",
+      "expected": "",
+      "actual": "",
+      "detail": "operations_manager"
+    },
+    {
+      "category": "ROLE",
+      "test": "team_leader level",
+      "status": "PASS",
+      "username": "",
+      "role": "team_leader",
+      "expected": "5",
+      "actual": "5",
+      "detail": "Level=5"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "team_leader permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "team_leader",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "team_leader dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "team_leader",
+      "expected": "",
+      "actual": "",
+      "detail": "team_leader"
+    },
+    {
+      "category": "ROLE",
+      "test": "analyst level",
+      "status": "PASS",
+      "username": "",
+      "role": "analyst",
+      "expected": "4",
+      "actual": "4",
+      "detail": "Level=4"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "analyst permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "analyst",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "analyst dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "analyst",
+      "expected": "",
+      "actual": "",
+      "detail": "analyst"
+    },
+    {
+      "category": "ROLE",
+      "test": "operator level",
+      "status": "PASS",
+      "username": "",
+      "role": "operator",
+      "expected": "3",
+      "actual": "3",
+      "detail": "Level=3"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "operator permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "operator",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "operator dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "operator",
+      "expected": "",
+      "actual": "",
+      "detail": "operator"
+    },
+    {
+      "category": "ROLE",
+      "test": "user level",
+      "status": "PASS",
+      "username": "",
+      "role": "user",
+      "expected": "2",
+      "actual": "2",
+      "detail": "Level=2"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "user permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "user",
+      "expected": "",
+      "actual": "",
+      "detail": "4 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "user dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "user",
+      "expected": "",
+      "actual": "",
+      "detail": "user"
+    },
+    {
+      "category": "ROLE",
+      "test": "guest level",
+      "status": "PASS",
+      "username": "",
+      "role": "guest",
+      "expected": "1",
+      "actual": "1",
+      "detail": "Level=1"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "guest permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "guest",
+      "expected": "",
+      "actual": "",
+      "detail": "2 permissions"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "guest dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "guest",
+      "expected": "",
+      "actual": "",
+      "detail": "guest"
+    },
+    {
+      "category": "PERMISSION API",
+      "test": "get_permissions",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "PERMISSION API",
+      "test": "has_permission",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "PERMISSION API",
+      "test": "get_level",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "PERMISSION API",
+      "test": "get_color",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "PERMISSION API",
+      "test": "get_dashboard",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "PERMISSION API",
+      "test": "get_all_roles",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "PERMISSION",
+      "test": "super_admin permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "super_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "8 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "system_admin permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "system_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "security_admin permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "security_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "dba permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "dba",
+      "expected": "",
+      "actual": "",
+      "detail": "6 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "operations_manager permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "operations_manager",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "team_leader permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "team_leader",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "analyst permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "analyst",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "operator permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "operator",
+      "expected": "",
+      "actual": "",
+      "detail": "5 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "user permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "user",
+      "expected": "",
+      "actual": "",
+      "detail": "4 permissions"
+    },
+    {
+      "category": "PERMISSION",
+      "test": "guest permission validation",
+      "status": "PASS",
+      "username": "",
+      "role": "guest",
+      "expected": "",
+      "actual": "",
+      "detail": "2 permissions"
+    },
+    {
+      "category": "SESSION",
+      "test": "SessionManager class",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "SESSION",
+      "test": "SessionManager instance",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "SESSION API",
+      "test": "create_session",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "SESSION API",
+      "test": "get_session",
+      "status": "WARN",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Method not available"
+    },
+    {
+      "category": "SESSION API",
+      "test": "clear_session",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "SESSION API",
+      "test": "logout",
+      "status": "WARN",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Method not available"
+    },
+    {
+      "category": "SESSION API",
+      "test": "is_authenticated",
+      "status": "WARN",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Method not available"
+    },
+    {
+      "category": "SESSION API",
+      "test": "get_current_user",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for super_admin",
+      "status": "WARN",
+      "username": "",
+      "role": "super_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for system_admin",
+      "status": "WARN",
+      "username": "",
+      "role": "system_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for security_admin",
+      "status": "WARN",
+      "username": "",
+      "role": "security_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for dba",
+      "status": "WARN",
+      "username": "",
+      "role": "dba",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for operations_manager",
+      "status": "WARN",
+      "username": "",
+      "role": "operations_manager",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for team_leader",
+      "status": "WARN",
+      "username": "",
+      "role": "team_leader",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for analyst",
+      "status": "WARN",
+      "username": "",
+      "role": "analyst",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for operator",
+      "status": "WARN",
+      "username": "",
+      "role": "operator",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for user",
+      "status": "WARN",
+      "username": "",
+      "role": "user",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "ACCOUNT",
+      "test": "Account for guest",
+      "status": "WARN",
+      "username": "",
+      "role": "guest",
+      "expected": "",
+      "actual": "",
+      "detail": "No account found"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "super_admin",
+      "status": "PASS",
+      "username": "",
+      "role": "super_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\super_admin"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "system_admin",
+      "status": "PASS",
+      "username": "",
+      "role": "system_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\system_admin"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "security_admin",
+      "status": "PASS",
+      "username": "",
+      "role": "security_admin",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\security_admin"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "dba",
+      "status": "PASS",
+      "username": "",
+      "role": "dba",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\dba"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "operations_manager",
+      "status": "PASS",
+      "username": "",
+      "role": "operations_manager",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\operations_manager"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "team_leader",
+      "status": "PASS",
+      "username": "",
+      "role": "team_leader",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\team_leader"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "analyst",
+      "status": "PASS",
+      "username": "",
+      "role": "analyst",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\analyst"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "operator",
+      "status": "PASS",
+      "username": "",
+      "role": "operator",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\operator"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "user",
+      "status": "PASS",
+      "username": "",
+      "role": "user",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\user"
+    },
+    {
+      "category": "DASHBOARD",
+      "test": "guest",
+      "status": "PASS",
+      "username": "",
+      "role": "guest",
+      "expected": "",
+      "actual": "",
+      "detail": "F:\\SOCV3\\SDA\\06_GUI\\dashboards\\guest"
+    },
+    {
+      "category": "LOGIN WINDOW",
+      "test": "__init__",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "LOGIN WINDOW",
+      "test": "setup_ui",
+      "status": "FAIL",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Missing"
+    },
+    {
+      "category": "LOGIN WINDOW",
+      "test": "login",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "LOGIN WINDOW",
+      "test": "clear_fields",
+      "status": "FAIL",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Missing"
+    },
+    {
+      "category": "LOGIN WINDOW",
+      "test": "destroy",
+      "status": "FAIL",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Missing"
+    },
+    {
+      "category": "DATABASE",
+      "test": "SQLite database",
+      "status": "WARN",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": "Known database paths not found"
+    },
+    {
+      "category": "COMPILE",
+      "test": "auth_handler.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "COMPILE",
+      "test": "login_window.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "COMPILE",
+      "test": "role_permissions.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    },
+    {
+      "category": "COMPILE",
+      "test": "session_manager.py",
+      "status": "PASS",
+      "username": "",
+      "role": "",
+      "expected": "",
+      "actual": "",
+      "detail": ""
+    }
+  ]
+}

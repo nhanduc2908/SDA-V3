@@ -1,0 +1,54 @@
+﻿========================================
+BÁO CÁO KIỂM TRA TÀI KHOẢN SDA
+========================================
+Ngày: 2026-08-08 06:44:36
+File: F:\SOCV3\SDA\users.json
+========================================
+
+1. TỔNG QUAN:
+========================================
+Tổng số tài khoản: 20
+Đang hoạt động: 20
+Bị khóa: 0
+Tài khoản Demo: 10
+Tài khoản chính thức: 10
+
+2. PHÂN BỐ THEO ROLE:
+========================================  analyst : 2
+  dba : 2
+  guest : 2
+  operations_manager : 2
+  operator : 2
+  security_admin : 2
+  super_admin : 2
+  system_admin : 2
+  team_leader : 2
+  user : 2
+
+3. DANH SÁCH TÀI KHOẢN DEMO:
+========================================  demo_analyst : Demo Analyst : analyst
+  demo_dba : Demo DBA : dba
+  demo_guest : Demo Guest : guest
+  demo_operator : Demo Operator : operator
+  demo_opsmanager : Demo Operations Manager : operations_manager
+  demo_secadmin : Demo Security Admin : security_admin
+  demo_superadmin : Demo Super Admin : super_admin
+  demo_sysadmin : Demo System Admin : system_admin
+  demo_teamleader : Demo Team Leader : team_leader
+  demo_user : Demo User : user
+
+4. DANH SÁCH TÀI KHOẢN CHÍNH THỨC:
+========================================  analyst : Data Analyst : analyst
+  dba : Database Administrator : dba
+  guest : Guest User : guest
+  operator : Operator : operator
+  opsmanager : Operations Manager : operations_manager
+  secadmin : Security Administrator : security_admin
+  superadmin : Super Administrator : super_admin
+  sysadmin : System Administrator : system_admin
+  teamleader : Team Leader : team_leader
+  user : Regular User : user
+
+========================================
+END OF REPORT
+========================================

@@ -1,0 +1,100 @@
+﻿========================================
+BÁO CÁO TÀI KHOẢN HỆ THỐNG SDA
+========================================
+Ngày: 2026-08-08 06:36:25
+========================================
+
+DANH SÁCH TÀI KHOẢN:
+========================================
+Username: analyst
+  Full Name: Data Analyst
+  Role: analyst
+  Email: analyst@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: dba
+  Full Name: Database Administrator
+  Role: dba
+  Email: dba@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: guest
+  Full Name: Guest User
+  Role: guest
+  Email: guest@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: operator
+  Full Name: Operator
+  Role: operator
+  Email: operator@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: opsmanager
+  Full Name: Operations Manager
+  Role: operations_manager
+  Email: opsmanager@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: secadmin
+  Full Name: Security Admin
+  Role: security_admin
+  Email: secadmin@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: superadmin
+  Full Name: Super Admin
+  Role: super_admin
+  Email: superadmin@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: sysadmin
+  Full Name: System Admin
+  Role: system_admin
+  Email: sysadmin@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: teamleader
+  Full Name: Team Leader
+  Role: team_leader
+  Email: teamleader@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+Username: user
+  Full Name: User
+  Role: user
+  Email: user@sda.com
+  Active: Yes
+  Created: 2026-08-08T06:32:24
+  ----------------------------------------
+========================================
+THỐNG KÊ:
+========================================
+Tổng số tài khoản: 10
+Đang hoạt động: 10
+Bị khóa: 0
+
+PHÂN QUYỀN:
+========================================  analyst : 1
+  dba : 1
+  guest : 1
+  operations_manager : 1
+  operator : 1
+  security_admin : 1
+  super_admin : 1
+  system_admin : 1
+  team_leader : 1
+  user : 1
+
+========================================
+END OF REPORT
+========================================

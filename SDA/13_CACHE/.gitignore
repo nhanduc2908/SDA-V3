@@ -1,0 +1,59 @@
+﻿# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# Cache Data
+data/cache/local/*
+data/cache/distributed/*
+data/cache/persistent/*
+data/cache/temp/*
+!data/cache/local/.keep
+!data/cache/distributed/.keep
+!data/cache/persistent/.keep
+!data/cache/temp/.keep
+
+# Cluster
+cluster/nodes/*/
+!cluster/nodes/.keep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup
+backup/
+*.bak
+
+# Environment
+.env
+*.local.properties
+
+# Certificates
+*.jks
+*.p12
+*.pem
+*.crt
+*.key
+certificates/
+keystore/
+
+# Temporary files
+*.tmp
+*.temp

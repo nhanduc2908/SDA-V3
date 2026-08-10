@@ -1,0 +1,318 @@
+﻿{
+    "categories":  {
+                       "Document":  "Hệ thống tài liệu",
+                       "Security":  "Hệ thống bảo mật",
+                       "Data":  "Hệ thống dữ liệu",
+                       "Support":  "Hệ thống phụ trợ",
+                       "Workflow":  "Hệ thống quy trình",
+                       "Monitoring":  "Hệ thống giám sát",
+                       "Interface":  "Hệ thống giao diện",
+                       "Core":  "Hệ thống lõi",
+                       "Admin":  "Hệ thống quản trị",
+                       "Integration":  "Hệ thống tích hợp"
+                   },
+    "systems":  [
+                    {
+                        "init":  "00_CORE\\__init__.py",
+                        "path":  "00_CORE",
+                        "code":  "00_CORE",
+                        "name":  "Core System",
+                        "category":  "Core"
+                    },
+                    {
+                        "init":  "01_DATABASE\\__init__.py",
+                        "path":  "01_DATABASE",
+                        "code":  "01_DATABASE",
+                        "name":  "Database System",
+                        "category":  "Core"
+                    },
+                    {
+                        "init":  "02_API\\__init__.py",
+                        "path":  "02_API",
+                        "code":  "02_API",
+                        "name":  "API Gateway",
+                        "category":  "Core"
+                    },
+                    {
+                        "init":  "03_SHARED\\__init__.py",
+                        "path":  "03_SHARED",
+                        "code":  "03_SHARED",
+                        "name":  "Shared Library",
+                        "category":  "Core"
+                    },
+                    {
+                        "init":  "04_CONFIG\\__init__.py",
+                        "path":  "04_CONFIG",
+                        "code":  "04_CONFIG",
+                        "name":  "Configuration System",
+                        "category":  "Core"
+                    },
+                    {
+                        "init":  "05_GUI\\__init__.py",
+                        "path":  "05_GUI",
+                        "code":  "05_GUI",
+                        "name":  "Desktop Application",
+                        "category":  "Interface"
+                    },
+                    {
+                        "init":  "06_WUI\\__init__.py",
+                        "path":  "06_WUI",
+                        "code":  "06_WUI",
+                        "name":  "Web Application",
+                        "category":  "Interface"
+                    },
+                    {
+                        "init":  "07_DASHBOARD\\__init__.py",
+                        "path":  "07_DASHBOARD",
+                        "code":  "07_DASHBOARD",
+                        "name":  "Dashboard System",
+                        "category":  "Interface"
+                    },
+                    {
+                        "init":  "08_MOBILE\\__init__.py",
+                        "path":  "08_MOBILE",
+                        "code":  "08_MOBILE",
+                        "name":  "Mobile Application",
+                        "category":  "Interface"
+                    },
+                    {
+                        "init":  "09_SOC\\__init__.py",
+                        "path":  "09_SOC",
+                        "code":  "09_SOC",
+                        "name":  "Security Operations Center",
+                        "category":  "Security"
+                    },
+                    {
+                        "init":  "10_SECURITY\\__init__.py",
+                        "path":  "10_SECURITY",
+                        "code":  "10_SECURITY",
+                        "name":  "Security System",
+                        "category":  "Security"
+                    },
+                    {
+                        "init":  "11_UMS\\__init__.py",
+                        "path":  "11_UMS",
+                        "code":  "11_UMS",
+                        "name":  "User Management System",
+                        "category":  "Security"
+                    },
+                    {
+                        "init":  "12_AMS\\__init__.py",
+                        "path":  "12_AMS",
+                        "code":  "12_AMS",
+                        "name":  "Access Management System",
+                        "category":  "Security"
+                    },
+                    {
+                        "init":  "13_AUD\\__init__.py",
+                        "path":  "13_AUD",
+                        "code":  "13_AUD",
+                        "name":  "Audit System",
+                        "category":  "Security"
+                    },
+                    {
+                        "init":  "14_LOG\\__init__.py",
+                        "path":  "14_LOG",
+                        "code":  "14_LOG",
+                        "name":  "Logging System",
+                        "category":  "Security"
+                    },
+                    {
+                        "init":  "15_DBADC\\__init__.py",
+                        "path":  "15_DBADC",
+                        "code":  "15_DBADC",
+                        "name":  "Database Analytics \u0026 Data Center",
+                        "category":  "Data"
+                    },
+                    {
+                        "init":  "16_SDAIS\\__init__.py",
+                        "path":  "16_SDAIS",
+                        "code":  "16_SDAIS",
+                        "name":  "Smart Data Analytics Intelligent System",
+                        "category":  "Data"
+                    },
+                    {
+                        "init":  "17_ANALYTICS\\__init__.py",
+                        "path":  "17_ANALYTICS",
+                        "code":  "17_ANALYTICS",
+                        "name":  "Analytics System",
+                        "category":  "Data"
+                    },
+                    {
+                        "init":  "18_SEARCH\\__init__.py",
+                        "path":  "18_SEARCH",
+                        "code":  "18_SEARCH",
+                        "name":  "Search System",
+                        "category":  "Data"
+                    },
+                    {
+                        "init":  "19_DMS\\__init__.py",
+                        "path":  "19_DMS",
+                        "code":  "19_DMS",
+                        "name":  "Document Management System",
+                        "category":  "Document"
+                    },
+                    {
+                        "init":  "20_FMS\\__init__.py",
+                        "path":  "20_FMS",
+                        "code":  "20_FMS",
+                        "name":  "File Management System",
+                        "category":  "Document"
+                    },
+                    {
+                        "init":  "21_KMS\\__init__.py",
+                        "path":  "21_KMS",
+                        "code":  "21_KMS",
+                        "name":  "Knowledge Management System",
+                        "category":  "Document"
+                    },
+                    {
+                        "init":  "22_RMS\\__init__.py",
+                        "path":  "22_RMS",
+                        "code":  "22_RMS",
+                        "name":  "Report Management System",
+                        "category":  "Document"
+                    },
+                    {
+                        "init":  "23_EXIM\\__init__.py",
+                        "path":  "23_EXIM",
+                        "code":  "23_EXIM",
+                        "name":  "Export/Import System",
+                        "category":  "Document"
+                    },
+                    {
+                        "init":  "24_WFS\\__init__.py",
+                        "path":  "24_WFS",
+                        "code":  "24_WFS",
+                        "name":  "Workflow System",
+                        "category":  "Workflow"
+                    },
+                    {
+                        "init":  "25_TASK\\__init__.py",
+                        "path":  "25_TASK",
+                        "code":  "25_TASK",
+                        "name":  "Task Management System",
+                        "category":  "Workflow"
+                    },
+                    {
+                        "init":  "26_SCHEDULER\\__init__.py",
+                        "path":  "26_SCHEDULER",
+                        "code":  "26_SCHEDULER",
+                        "name":  "Scheduler System",
+                        "category":  "Workflow"
+                    },
+                    {
+                        "init":  "27_QUEUE\\__init__.py",
+                        "path":  "27_QUEUE",
+                        "code":  "27_QUEUE",
+                        "name":  "Queue System",
+                        "category":  "Workflow"
+                    },
+                    {
+                        "init":  "28_MON\\__init__.py",
+                        "path":  "28_MON",
+                        "code":  "28_MON",
+                        "name":  "Monitoring System",
+                        "category":  "Monitoring"
+                    },
+                    {
+                        "init":  "29_NOC\\__init__.py",
+                        "path":  "29_NOC",
+                        "code":  "29_NOC",
+                        "name":  "Network Operations Center",
+                        "category":  "Monitoring"
+                    },
+                    {
+                        "init":  "30_ROC\\__init__.py",
+                        "path":  "30_ROC",
+                        "code":  "30_ROC",
+                        "name":  "Resource Optimization Center",
+                        "category":  "Monitoring"
+                    },
+                    {
+                        "init":  "31_NTS\\__init__.py",
+                        "path":  "31_NTS",
+                        "code":  "31_NTS",
+                        "name":  "Notification System",
+                        "category":  "Monitoring"
+                    },
+                    {
+                        "init":  "32_BRS\\__init__.py",
+                        "path":  "32_BRS",
+                        "code":  "32_BRS",
+                        "name":  "Backup \u0026 Recovery System",
+                        "category":  "Monitoring"
+                    },
+                    {
+                        "init":  "33_INT\\__init__.py",
+                        "path":  "33_INT",
+                        "code":  "33_INT",
+                        "name":  "Integration System",
+                        "category":  "Integration"
+                    },
+                    {
+                        "init":  "34_PLUGINS\\__init__.py",
+                        "path":  "34_PLUGINS",
+                        "code":  "34_PLUGINS",
+                        "name":  "Plugin System",
+                        "category":  "Integration"
+                    },
+                    {
+                        "init":  "35_CACHE\\__init__.py",
+                        "path":  "35_CACHE",
+                        "code":  "35_CACHE",
+                        "name":  "Cache System",
+                        "category":  "Integration"
+                    },
+                    {
+                        "init":  "36_ADMIN\\__init__.py",
+                        "path":  "36_ADMIN",
+                        "code":  "36_ADMIN",
+                        "name":  "Administration System",
+                        "category":  "Admin"
+                    },
+                    {
+                        "init":  "37_DEPLOY\\__init__.py",
+                        "path":  "37_DEPLOY",
+                        "code":  "37_DEPLOY",
+                        "name":  "Deployment System",
+                        "category":  "Admin"
+                    },
+                    {
+                        "init":  "38_TRANSLATION\\__init__.py",
+                        "path":  "38_TRANSLATION",
+                        "code":  "38_TRANSLATION",
+                        "name":  "Internationalization System",
+                        "category":  "Admin"
+                    },
+                    {
+                        "init":  "39_PAYMENT\\__init__.py",
+                        "path":  "39_PAYMENT",
+                        "code":  "39_PAYMENT",
+                        "name":  "Payment/Billing System",
+                        "category":  "Admin"
+                    },
+                    {
+                        "init":  "40_TESTS\\__init__.py",
+                        "path":  "40_TESTS",
+                        "code":  "40_TESTS",
+                        "name":  "Testing System",
+                        "category":  "Support"
+                    },
+                    {
+                        "init":  "41_DOCS\\__init__.py",
+                        "path":  "41_DOCS",
+                        "code":  "41_DOCS",
+                        "name":  "Documentation System",
+                        "category":  "Support"
+                    },
+                    {
+                        "init":  "42_SCRIPTS\\__init__.py",
+                        "path":  "42_SCRIPTS",
+                        "code":  "42_SCRIPTS",
+                        "name":  "Scripts System",
+                        "category":  "Support"
+                    }
+                ],
+    "total":  43
+}

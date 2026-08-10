@@ -1,0 +1,3938 @@
+﻿============================================================
+SDA CODE FIX REPORT
+============================================================
+DATE    : 08/08/2026 05:25:14
+ROOT    : F:\SOCV3\SDA
+PYTHON  : C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe
+============================================================
+
+
+FILE: F:\SOCV3\SDA\04_SHARED\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\constants\error_messages.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\constants\error_messages.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\constants\status_codes.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\constants\status_codes.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\constants\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\constants\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\decorators\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\decorators\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\exceptions\base_exceptions.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\exceptions\base_exceptions.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\exceptions\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\exceptions\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\helpers\api_helpers.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\helpers\api_helpers.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\helpers\cache_helpers.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\helpers\cache_helpers.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\helpers\db_helpers.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\helpers\db_helpers.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\helpers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\helpers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\middleware\auth_middleware.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\middleware\auth_middleware.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\middleware\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\middleware\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\mixins\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\mixins\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\models\base_model.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\models\base_model.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\models\response_model.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\models\response_model.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\utils\date_utils.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\utils\date_utils.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\utils\string_utils.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\utils\string_utils.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\utils\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\utils\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\validators\schema_validators.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\validators\schema_validators.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\04_SHARED\validators\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\04_SHARED\validators\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\config_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\config_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\config_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\config_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\config_validator.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\config_validator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\settings.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\settings.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\environments\development.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\environments\development.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\environments\production.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\environments\production.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\environments\staging.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\environments\staging.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\environments\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\environments\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\loaders\env_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\loaders\env_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\loaders\ini_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\loaders\ini_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\loaders\json_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\loaders\json_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\loaders\yaml_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\loaders\yaml_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\loaders\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\loaders\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\05_CONFIG\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\05_CONFIG\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\06_GUI\tests\sda_auto_test_v2.py
+ERROR:
+  File "F:\SOCV3\SDA\06_GUI\tests\sda_auto_test_v2.py", line 1280
+    test_result(
+               ^
+SyntaxError: '(' was never closed
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\hub_connector.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\hub_connector.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\hub_gateway.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\hub_gateway.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\hub_handler.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\hub_handler.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\hub_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\hub_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\hub_router.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\hub_router.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\models\hub_event.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\models\hub_event.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\models\hub_message.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\models\hub_message.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\models\hub_route.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\models\hub_route.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\models\hub_system.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\models\hub_system.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\10_HUB\tests\test_hub.py
+ERROR:
+  File "F:\SOCV3\SDA\10_HUB\tests\test_hub.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\int_connector.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\int_connector.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\int_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\int_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\int_transformer.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\int_transformer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\int_validator.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\int_validator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\models\data_mapping.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\models\data_mapping.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\models\integration.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\models\integration.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\models\integration_log.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\models\integration_log.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\11_INT\tests\test_int.py
+ERROR:
+  File "F:\SOCV3\SDA\11_INT\tests\test_int.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\plugin_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\plugin_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\plugin_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\plugin_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\plugin_marketplace.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\plugin_marketplace.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\plugin_registry.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\plugin_registry.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\models\plugin.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\models\plugin.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\models\plugin_hook.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\models\plugin_hook.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\models\plugin_marketplace.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\models\plugin_marketplace.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\12_PLUGINS\tests\test_plugins.py
+ERROR:
+  File "F:\SOCV3\SDA\12_PLUGINS\tests\test_plugins.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\alert_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\alert_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\compliance_checker.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\compliance_checker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\incident_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\incident_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\report_generator.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\report_generator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\soc_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\soc_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\threat_detector.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\threat_detector.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\threat_intelligence.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\threat_intelligence.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\vulnerability_scanner.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\vulnerability_scanner.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\dashboards\security_dashboard.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\dashboards\security_dashboard.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\dashboards\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\dashboards\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\detectors\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\detectors\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\integrations\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\integrations\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\rules\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\rules\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\14_SOC\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\14_SOC\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\encryption.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\encryption.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\hashing.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\hashing.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\key_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\key_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\mfa_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\mfa_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\password_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\password_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\secure_storage.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\secure_storage.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\security_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\security_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\token_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\token_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\auth\authenticator.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\auth\authenticator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\auth\authorizer.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\auth\authorizer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\auth\session_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\auth\session_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\auth\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\auth\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\crypto\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\crypto\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\15_SECURITY\policies\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\15_SECURITY\policies\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\group_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\group_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\permission_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\permission_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\profile_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\profile_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\role_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\role_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\user_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\user_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\models\group.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\models\group.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\models\permission.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\models\permission.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\models\role.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\models\role.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\models\user.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\models\user.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\services\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\services\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\16_UMS\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\16_UMS\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\access_control.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\access_control.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\access_log.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\access_log.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\ams_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\ams_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\permission_checker.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\permission_checker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\rbac_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\rbac_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\role_assigner.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\role_assigner.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\evaluators\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\evaluators\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\models\access_rule.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\models\access_rule.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\models\action.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\models\action.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\models\policy.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\models\policy.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\models\resource.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\models\resource.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\17_AMS\policies\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\17_AMS\policies\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\anomaly_detector.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\anomaly_detector.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\audit_logger.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\audit_logger.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\audit_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\audit_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\audit_trail.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\audit_trail.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\behavior_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\behavior_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\compliance_checker.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\compliance_checker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\models\audit_event.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\models\audit_event.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\models\audit_log.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\models\audit_log.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\models\audit_rule.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\models\audit_rule.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\reports\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\reports\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\18_AUD\rules\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\18_AUD\rules\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\log_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\log_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\log_collector.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\log_collector.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\log_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\log_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\log_processor.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\log_processor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\log_search.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\log_search.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\log_storage.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\log_storage.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\collectors\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\collectors\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\models\log_entry.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\models\log_entry.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\models\log_level.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\models\log_level.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\models\log_source.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\models\log_source.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\19_LOG\processors\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\19_LOG\processors\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\data_extractor.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\data_extractor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\data_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\data_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\data_pipeline.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\data_pipeline.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\data_transformer.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\data_transformer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\data_warehouse.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\data_warehouse.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\dbadc_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\dbadc_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\etl_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\etl_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\connectors\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\connectors\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\jobs\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\jobs\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\models\dataset.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\models\dataset.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\models\data_source.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\models\data_source.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\models\etl_job.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\models\etl_job.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\20_DBADC\pipelines\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\20_DBADC\pipelines\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\ai_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\ai_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\anomaly_detector.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\anomaly_detector.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\document_classifier.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\document_classifier.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\entity_extractor.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\entity_extractor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\forecasting.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\forecasting.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\model_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\model_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\model_predictor.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\model_predictor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\nlp_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\nlp_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\sdais_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\sdais_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\sentiment_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\sentiment_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\summarization.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\summarization.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\trend_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\trend_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\pipelines\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\pipelines\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\21_SDAIS\services\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\21_SDAIS\services\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\analytics_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\analytics_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\churn_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\churn_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\cohort_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\cohort_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\conversion_tracker.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\conversion_tracker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\dashboard_builder.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\dashboard_builder.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\engagement_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\engagement_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\funnel_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\funnel_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\kpi_tracker.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\kpi_tracker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\metrics_calculator.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\metrics_calculator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\report_generator.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\report_generator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\time_series_analyzer.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\time_series_analyzer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\dashboards\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\dashboards\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\models\dashboard.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\models\dashboard.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\models\kpi.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\models\kpi.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\models\report.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\models\report.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\22_ANALYTICS\reports\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\22_ANALYTICS\reports\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\autocomplete.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\autocomplete.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\filter_builder.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\filter_builder.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\fuzzy_search.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\fuzzy_search.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\highlight_builder.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\highlight_builder.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\query_builder.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\query_builder.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\query_parser.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\query_parser.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\relevance_scorer.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\relevance_scorer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\search_analytics.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\search_analytics.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\search_cache.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\search_cache.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\search_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\search_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\search_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\search_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\stopword_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\stopword_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\synonym_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\synonym_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\analyzers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\analyzers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\connectors\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\connectors\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\models\document.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\models\document.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\models\query.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\models\query.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\models\result.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\models\result.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\23_SEARCH\queries\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\23_SEARCH\queries\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\dms_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\dms_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_approval.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_approval.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_audit.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_audit.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_search.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_search.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_uploader.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_uploader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_validator.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_validator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\document_workflow.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\document_workflow.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\folder_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\folder_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\metadata_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\metadata_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\version_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\version_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\converters\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\converters\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\models\document.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\models\document.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\models\folder.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\models\folder.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\models\version.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\models\version.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\parsers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\parsers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\24_DMS\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\24_DMS\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\directory_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\directory_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_backup.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_backup.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_cleaner.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_cleaner.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_compressor.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_compressor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_downloader.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_downloader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_encryption.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_encryption.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_extractor.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_extractor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_metadata.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_metadata.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_sharing.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_sharing.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_storage.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_storage.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_uploader.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_uploader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\file_watcher.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\file_watcher.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\fms_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\fms_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\compressors\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\compressors\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\models\directory.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\models\directory.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\models\file.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\models\file.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\25_FMS\storages\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\25_FMS\storages\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\article_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\article_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\category_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\category_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\feedback_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\feedback_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\kms_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\kms_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\knowledge_base.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\knowledge_base.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\review_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\review_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\tag_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\tag_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\models\article.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\models\article.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\models\category.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\models\category.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\models\tag.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\models\tag.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\26_KMS\wikis\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\26_KMS\wikis\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_calculator.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_calculator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_chart.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_chart.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_designer.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_designer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_export_csv.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_export_csv.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_export_excel.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_export_excel.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_export_html.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_export_html.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_export_json.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_export_json.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_export_pdf.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_export_pdf.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_filter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_filter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_generator.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_generator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_group.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_group.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_scheduler.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_scheduler.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_table.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_table.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_template.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_template.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\report_viewer.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\report_viewer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\rms_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\rms_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\docs\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\docs\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\exports\csv_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\exports\csv_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\exports\excel_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\exports\excel_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\exports\html_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\exports\html_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\exports\json_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\exports\json_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\exports\pdf_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\exports\pdf_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\exports\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\exports\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\models\export.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\models\export.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\models\report.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\models\report.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\models\schedule.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\models\schedule.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\models\template.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\models\template.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\tests\test_queue.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\tests\test_queue.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\tests\test_rms.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\tests\test_rms.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\tests\test_scheduler.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\tests\test_scheduler.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\tests\test_task.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\tests\test_task.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\tests\test_wfs.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\tests\test_wfs.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\tests\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\tests\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\utils\helpers.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\utils\helpers.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\utils\rms_with_wfs.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\utils\rms_with_wfs.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\27_RMS\utils\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\27_RMS\utils\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\exim_exporter.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\exim_exporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\exim_importer.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\exim_importer.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\exim_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\exim_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\exim_mapper.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\exim_mapper.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\exim_validator.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\exim_validator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\models\exim_job.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\models\exim_job.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\models\exim_log.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\models\exim_log.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\models\export_format.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\models\export_format.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\models\import_format.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\models\import_format.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\28_EXIM\tests\test_exim.py
+ERROR:
+  File "F:\SOCV3\SDA\28_EXIM\tests\test_exim.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\controllers\workflow_controller.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\controllers\workflow_controller.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\controllers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\controllers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\models\workflow_approval.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\models\workflow_approval.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\models\workflow_definition.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\models\workflow_definition.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\models\workflow_history.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\models\workflow_history.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\models\workflow_instance.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\models\workflow_instance.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\models\workflow_task.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\models\workflow_task.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\services\workflow_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\services\workflow_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\services\workflow_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\services\workflow_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\29_WFS\services\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\29_WFS\services\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\controllers\task_controller.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\controllers\task_controller.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\controllers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\controllers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\models\task.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\models\task.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\models\task_comment.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\models\task_comment.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\models\task_dependency.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\models\task_dependency.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\models\task_history.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\models\task_history.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\models\task_template.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\models\task_template.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\services\task_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\services\task_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\services\task_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\services\task_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\30_TASK\services\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\30_TASK\services\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\controllers\scheduler_controller.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\controllers\scheduler_controller.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\controllers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\controllers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\models\job_definition.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\models\job_definition.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\models\job_execution.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\models\job_execution.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\models\job_history.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\models\job_history.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\models\job_instance.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\models\job_instance.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\models\job_trigger.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\models\job_trigger.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\services\scheduler_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\services\scheduler_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\services\scheduler_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\services\scheduler_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\31_SCHEDULER\services\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\31_SCHEDULER\services\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\controllers\queue_controller.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\controllers\queue_controller.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\controllers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\controllers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\models\queue_batch.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\models\queue_batch.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\models\queue_job.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\models\queue_job.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\models\queue_message.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\models\queue_message.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\models\queue_statistics.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\models\queue_statistics.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\services\queue_engine.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\services\queue_engine.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\services\queue_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\services\queue_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\services\queue_worker.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\services\queue_worker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\32_QUEUE\services\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\32_QUEUE\services\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\build_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\build_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\ci_cd_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\ci_cd_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\deployment_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\deployment_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\deploy_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\deploy_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\deploy_notification.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\deploy_notification.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\health_checker.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\health_checker.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\pipeline_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\pipeline_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\rollback_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\rollback_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\models\deployment.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\models\deployment.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\models\environment.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\models\environment.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\models\pipeline.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\models\pipeline.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\pipelines\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\pipelines\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\39_DEPLOY\scripts\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\39_DEPLOY\scripts\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\i18n_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\i18n_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\language_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\language_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locale_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locale_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\translation_cache.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\translation_cache.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\translation_export.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\translation_export.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\translation_loader.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\translation_loader.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\translation_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\translation_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\translation_validator.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\translation_validator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\compilers\po_compiler.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\compilers\po_compiler.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\compilers\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\compilers\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\en\messages.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\en\messages.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\en\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\en\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\ja\messages.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\ja\messages.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\ja\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\ja\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\vi\messages.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\vi\messages.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\vi\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\vi\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\zh\messages.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\zh\messages.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\locales\zh\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\locales\zh\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\models\language.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\models\language.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\models\translation.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\models\translation.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\40_TRANSLATION\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\40_TRANSLATION\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\currency_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\currency_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\discount_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\discount_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\invoice_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\invoice_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\payment_gateway.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\payment_gateway.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\payment_logger.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\payment_logger.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\payment_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\payment_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\payment_processor.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\payment_processor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\subscription_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\subscription_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\gateways\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\gateways\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\models\invoice.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\models\invoice.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\models\payment.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\models\payment.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\models\subscription.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\models\subscription.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\41_PAYMENT\templates\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\41_PAYMENT\templates\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_assertion.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_assertion.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_data.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_data.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_fixture.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_fixture.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_mock.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_mock.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_reporter.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_reporter.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_runner.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_runner.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\test_suite.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\test_suite.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\unit_test.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\unit_test.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\fixtures\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\fixtures\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\mocks\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\mocks\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\models\test.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\models\test.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\models\test_suite.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\models\test_suite.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\models\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\models\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\42_TESTS\reports\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\42_TESTS\reports\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\scripts_executor.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\scripts_executor.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\scripts_manager.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\scripts_manager.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\scripts_validator.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\scripts_validator.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\__init__.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\__init__.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\models\script.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\models\script.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\models\script_execution.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\models\script_execution.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\models\script_template.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\models\script_template.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+FILE: F:\SOCV3\SDA\44_SCRIPTS\tests\test_scripts.py
+ERROR:
+  File "F:\SOCV3\SDA\44_SCRIPTS\tests\test_scripts.py", line 1
+    \"\"\"
+     ^
+SyntaxError: unexpected character after line continuation character
+------------------------------------------------------------
+
+PYTHON PACKAGE ERRORS
+kubernetes 36.0.3 has requirement pyyaml>=6.0.3, but you have pyyaml 6.0.2.
+paddlex 3.7.2 has requirement numpy<2.4,>=1.24, but you have numpy 2.5.1.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@babel\code-frame\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@babel\code-frame\node_modules\@babel\helper-validator-identifier\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@babel\code-frame\node_modules\@babel\helper-validator-identifier\node_modules\@unicode\unicode-17.0.0\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@babel\code-frame\node_modules\@babel\helper-validator-identifier\node_modules\charcodes\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@html-eslint\eslint-plugin\lib\data\entities.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys '&DownArrow;' and '&Downarrow;'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@sindresorhus\tsconfig\tsconfig.json
+Invalid array passed in, ',' expected. (224): {
+	"compilerOptions": {
+		"outDir": "${configDir}/distribution",
+		"module": "node20",
+		"moduleResolution": "node16",
+		"moduleDetection": "force",
+		"target": "esnext",
+		"lib": [
+			"DOM",
+			"DOM.Iterable",
+			"ES2023" // Node.js 20
+		],
+		"jsx": "react-jsx",
+		"declaration": true,
+		"newLine": "lf",
+		"stripInternal": true,
+		"erasableSyntaxOnly": true,
+		"strict": true,
+		"noImplicitReturns": true,
+		"noImplicitOverride": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"noPropertyAccessFromIndexSignature": true,
+		"noUncheckedSideEffectImports": true,
+		"noEmitOnError": true,
+		"useDefineForClassFields": true,
+		"forceConsistentCasingInFileNames": true,
+		"skipLibCheck": true
+	}
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\@vscode\l10n\dist\tsdoc-metadata.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\eslint-plugin-n\node_modules\globals\globals.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'ai' and 'AI'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\globals\globals.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'ai' and 'AI'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\.ansi-regex-ROUvExXy\node_modules\typescript\lib\typesMap.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'es6-promise' and 'ES6-Promise'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\@babel\.helper-validator-identifier-3eQFBf3g\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\@babel\.helper-validator-identifier-3eQFBf3g\node_modules\@unicode\unicode-17.0.0\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\@babel\.helper-validator-identifier-3eQFBf3g\node_modules\charcodes\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\@babel\helper-validator-identifier\package-lock.json
+Cannot process argument because the value of argument "name" is not valid. Change the value of the "name" argument and run the operation again.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@html-eslint\eslint-plugin\lib\data\entities.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys '&DownArrow;' and '&Downarrow;'.
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@sindresorhus\tsconfig\tsconfig.json
+Invalid array passed in, ',' expected. (224): {
+	"compilerOptions": {
+		"outDir": "${configDir}/distribution",
+		"module": "node20",
+		"moduleResolution": "node16",
+		"moduleDetection": "force",
+		"target": "esnext",
+		"lib": [
+			"DOM",
+			"DOM.Iterable",
+			"ES2023" // Node.js 20
+		],
+		"jsx": "react-jsx",
+		"declaration": true,
+		"newLine": "lf",
+		"stripInternal": true,
+		"erasableSyntaxOnly": true,
+		"strict": true,
+		"noImplicitReturns": true,
+		"noImplicitOverride": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"noPropertyAccessFromIndexSignature": true,
+		"noUncheckedSideEffectImports": true,
+		"noEmitOnError": true,
+		"useDefineForClassFields": true,
+		"forceConsistentCasingInFileNames": true,
+		"skipLibCheck": true
+	}
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@vscode\l10n\dist\tsdoc-metadata.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\eslint-plugin-n\node_modules\globals\globals.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'ai' and 'AI'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\globals\globals.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'ai' and 'AI'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\@babel\code-frame\node_modules\ansi-regex\node_modules\typescript\lib\typesMap.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'es6-promise' and 'ES6-Promise'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@react-native\debugger-frontend\dist\third-party\front_end\core\i18n\locales\en-US.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'generated/Deprecation.ts | PrefixedVideoEnterFullscreen' and 'generated/Deprecation.ts | PrefixedVideoEnterFullScreen'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\@react-native\debugger-frontend\dist\third-party\front_end\core\i18n\locales\zh.json
+Cannot convert the JSON string because a dictionary that was converted from the string contains the duplicated keys 'generated/Deprecation.ts | PrefixedVideoEnterFullScreen' and 'generated/Deprecation.ts | PrefixedVideoEnterFullscreen'.
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\call-bind-apply-helpers\tsconfig.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\dunder-proto\tsconfig.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\es-define-property\tsconfig.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\es-errors\tsconfig.json
+Invalid object passed in, ':' or '}' expected. (27): {
+	"compilerOptions": {
+		/* Visit https://aka.ms/tsconfig.json to read more about this file */
+
+		/* Projects */
+
+		/* Language and Environment */
+		"target": "es5",																	/* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */
+		// "lib": [],																				/* Specify a set of bundled library declaration files that describe the target runtime environment. */
+		// "noLib": true,																		/* Disable including any library files, including the default lib.d.ts. */
+		"useDefineForClassFields": true,										 /* Emit ECMAScript-standard-compliant class fields. */
+		// "moduleDetection": "auto",												/* Control what method is used to detect module-format JS files. */
+
+		/* Modules */
+		"module": "commonjs",																/* Specify what module code is generated. */
+		// "rootDir": "./",																	/* Specify the root folder within your source files. */
+		// "moduleResolution": "node",											 /* Specify how TypeScript looks up a file from a given module specifier. */
+		// "baseUrl": "./",																	/* Specify the base directory to resolve non-relative module names. */
+		// "paths": {},																			/* Specify a set of entries that re-map imports to additional lookup locations. */
+		// "rootDirs": [],																	 /* Allow multiple folders to be treated as one when resolving modules. */
+		// "typeRoots": ["types"],													 /* Specify multiple folders that act like `./node_modules/@types`. */
+		"resolveJsonModule": true,													 /* Enable importing .json files. */
+		// "allowArbitraryExtensions": true,								 /* Enable importing files with any extension, provided a declaration file is present. */
+
+		/* JavaScript Support */
+		"allowJs": true,																		 /* Allow JavaScript files to be a part of your program. Use the `checkJS` option to get errors from these files. */
+		"checkJs": true,																		 /* Enable error reporting in type-checked JavaScript files. */
+		"maxNodeModuleJsDepth": 1,													 /* Specify the maximum folder depth used for checking JavaScript files from `node_modules`. Only applicable with `allowJs`. */
+
+		/* Emit */
+		"declaration": true,																 /* Generate .d.ts files from TypeScript and JavaScript files in your project. */
+		"declarationMap": true,															/* Create sourcemaps for d.ts files. */
+		"noEmit": true,																			/* Disable emitting files from a compilation. */
+
+		/* Interop Constraints */
+		"allowSyntheticDefaultImports": true,								/* Allow `import x from y` when a module doesn't have a default export. */
+		"esModuleInterop": true,														 /* Emit additional JavaScript to ease support for importing CommonJS modules. This enables `allowSyntheticDefaultImports` for type compatibility. */
+		"forceConsistentCasingInFileNames": true,						/* Ensure that casing is correct in imports. */
+
+		/* Type Checking */
+		"strict": true,																			/* Enable all strict type-checking options. */
+
+		/* Completeness */
+		// "skipLibCheck": true															/* Skip type checking all .d.ts files. */
+	},
+	"exclude": [
+		"coverage",
+	],
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\es-object-atoms\tsconfig.json
+Invalid JSON primitive: .
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\get-proto\tsconfig.json
+Invalid object passed in, ':' or '}' expected. (59): {
+	"extends": "@ljharb/tsconfig",
+	"compilerOptions": {
+		//"target": "es2021",
+	},
+	"exclude": [
+		"coverage",
+	],
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\gopd\tsconfig.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\has-symbols\tsconfig.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\has-tostringtag\tsconfig.json
+Invalid object passed in, ':' or '}' expected. (30): {
+  "compilerOptions": {
+    /* Visit https://aka.ms/tsconfig to read more about this file */
+
+    /* Projects */
+
+    /* Language and Environment */
+    "target": "ESNext",                                  /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */
+    // "lib": [],                                        /* Specify a set of bundled library declaration files that describe the target runtime environment. */
+    // "noLib": true,                                    /* Disable including any library files, including the default lib.d.ts. */
+    "useDefineForClassFields": true,                     /* Emit ECMAScript-standard-compliant class fields. */
+    // "moduleDetection": "auto",                        /* Control what method is used to detect module-format JS files. */
+
+    /* Modules */
+    "module": "commonjs",                                /* Specify what module code is generated. */
+    // "rootDir": "./",                                  /* Specify the root folder within your source files. */
+    // "moduleResolution": "node10",                     /* Specify how TypeScript looks up a file from a given module specifier. */
+    // "baseUrl": "./",                                  /* Specify the base directory to resolve non-relative module names. */
+    // "paths": {},                                      /* Specify a set of entries that re-map imports to additional lookup locations. */
+    // "rootDirs": [],                                   /* Allow multiple folders to be treated as one when resolving modules. */
+    "typeRoots": ["types"],                              /* Specify multiple folders that act like './node_modules/@types'. */
+    "resolveJsonModule": true,                           /* Enable importing .json files. */
+    // "allowArbitraryExtensions": true,                 /* Enable importing files with any extension, provided a declaration file is present. */
+
+    /* JavaScript Support */
+    "allowJs": true,                                     /* Allow JavaScript files to be a part of your program. Use the 'checkJS' option to get errors from these files. */
+    "checkJs": true,                                     /* Enable error reporting in type-checked JavaScript files. */
+    "maxNodeModuleJsDepth": 0,                           /* Specify the maximum folder depth used for checking JavaScript files from 'node_modules'. Only applicable with 'allowJs'. */
+
+    /* Emit */
+    "declaration": true,                                 /* Generate .d.ts files from TypeScript and JavaScript files in your project. */
+    "declarationMap": true,                              /* Create sourcemaps for d.ts files. */
+    "noEmit": true,                                      /* Disable emitting files from a compilation. */
+
+    /* Interop Constraints */
+    "allowSyntheticDefaultImports": true,                /* Allow 'import x from y' when a module doesn't have a default export. */
+    "esModuleInterop": true,                             /* Emit additional JavaScript to ease support for importing CommonJS modules. This enables 'allowSyntheticDefaultImports' for type compatibility. */
+    "forceConsistentCasingInFileNames": true,            /* Ensure that casing is correct in imports. */
+
+    /* Type Checking */
+    "strict": true,                                      /* Enable all strict type-checking options. */
+
+    /* Completeness */
+    //"skipLibCheck": true                                 /* Skip type checking all .d.ts files. */
+  },
+  "exclude": [
+    "coverage"
+  ]
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\hasown\tsconfig.json
+Invalid array passed in, extra trailing ','. (69): {
+  "extends": "@ljharb/tsconfig",
+  "exclude": [
+    "coverage",
+  ],
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\math-intrinsics\tsconfig.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\09_MOBILE\node_modules\recast\.devcontainer\devcontainer.json
+Invalid JSON primitive: .
+
+JSON ERROR: F:\SOCV3\SDA\10_HUB\configs\config.json
+Invalid object passed in, ':' or '}' expected. (7): {
+    \"max_message_size\": 10485760,
+    \"message_ttl\": 3600,
+    \"queue_size\": 10000,
+    \"max_retry\": 3,
+    \"timeout\": 30,
+    \"log_level\": \"INFO\",
+    \"routes_file\": \"hub_routes.json\",
+    \"systems_file\": \"hub_systems.json\",
+    \"logs_dir\": \"logs/\"
+}
+
+
+JSON ERROR: F:\SOCV3\SDA\28_EXIM\config\config.json
+Invalid object passed in, ':' or '}' expected. (7): {
+    \"upload_dir\": \"uploads/\",
+    \"download_dir\": \"downloads/\",
+    \"log_dir\": \"logs/\",
+    \"max_file_size\": 104857600,
+    \"allowed_formats\": [\"csv\", \"excel\", \"json\", \"xml\", \"pdf\", \"html\"],
+    \"default_export_format\": \"csv\",
+    \"default_import_format\": \"csv\",
+    \"charset\": \"utf-8\",
+    \"timeout\": 3600,
+    \"retry_count\": 3,
+    \"batch_size\": 1000,
+    \"date_format\": \"%Y-%m-%d %H:%M:%S\",
+    \"number_format\": \"{:.2f}\"
+}
+

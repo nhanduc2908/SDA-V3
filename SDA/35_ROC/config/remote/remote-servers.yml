@@ -1,0 +1,79 @@
+﻿# ============================================
+# Remote Servers Configuration
+# ============================================
+
+servers:
+  - id: srv-001
+    name: Production Server
+    hostname: prod-server.soc.com
+    ip: 10.0.10.10
+    protocol: SSH
+    port: 22
+    username: admin
+    authentication:
+      type: KEY
+      key-path: /home/admin/.ssh/id_rsa
+    tags:
+      - production
+      - critical
+    status: ACTIVE
+    location: DataCenter-1
+
+  - id: srv-002
+    name: Development Server
+    hostname: dev-server.soc.com
+    ip: 10.0.20.20
+    protocol: SSH
+    port: 22
+    username: dev
+    authentication:
+      type: PASSWORD
+    tags:
+      - development
+      - staging
+    status: ACTIVE
+    location: DataCenter-1
+
+  - id: srv-003
+    name: Windows Server
+    hostname: win-server.soc.com
+    ip: 10.0.30.30
+    protocol: RDP
+    port: 3389
+    username: administrator
+    authentication:
+      type: PASSWORD
+    tags:
+      - windows
+      - production
+    status: ACTIVE
+    location: DataCenter-2
+
+  - id: srv-004
+    name: Database Server
+    hostname: db-server.soc.com
+    ip: 10.0.40.40
+    protocol: SSH
+    port: 22
+    username: dbadmin
+    authentication:
+      type: KEY
+      key-path: /home/dbadmin/.ssh/id_rsa
+    tags:
+      - database
+      - critical
+    status: MAINTENANCE
+    location: DataCenter-2
+
+  - id: srv-005
+    name: VNC Server
+    hostname: vnc-server.soc.com
+    ip: 10.0.50.50
+    protocol: VNC
+    port: 5900
+    password: secure_vnc_password
+    tags:
+      - desktop
+      - gui
+    status: ACTIVE
+    location: DataCenter-1

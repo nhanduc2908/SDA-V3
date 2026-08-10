@@ -1,0 +1,89 @@
+﻿[2026-08-08 07:01:01] [INFO] ========================================
+[2026-08-08 07:01:01] [INFO] BẮT ĐẦU KIỂM TRA HỆ THỐNG ĐĂNG NHẬP
+[2026-08-08 07:01:04] [INFO] 
+--- 1. KIỂM TRA FILE USERS.JSON ---
+[2026-08-08 07:01:04] [PASS] ✅ File tồn tại: F:\SOCV3\SDA\users.json
+[2026-08-08 07:01:04] [DEBUG]    Kích thước: 11514 bytes
+[2026-08-08 07:01:04] [DEBUG]    Ngày sửa: 08/08/2026 06:58:03
+[2026-08-08 07:01:05] [INFO] 
+--- 2. PHÂN TÍCH USERS.JSON ---
+[2026-08-08 07:01:05] [PASS] ✅ Đọc file thành công
+[2026-08-08 07:01:05] [DEBUG]    Tổng số tài khoản: 20
+[2026-08-08 07:01:05] [INFO] 
+--- 2.1. DANH SÁCH TÀI KHOẢN ---
+[2026-08-08 07:01:05] [DEBUG] USERNAME             ROLE                 PASSWORD HASH   ACTIVE     DEMO      
+[2026-08-08 07:01:05] [DEBUG] --------------------------------------------------------------------------------
+[2026-08-08 07:01:05] [DEBUG] analyst              analyst              240be518...     ✅          📌        
+[2026-08-08 07:01:05] [DEBUG] dba                  dba                  240be518...     ✅          📌        
+[2026-08-08 07:01:05] [DEBUG] demo_analyst         analyst              d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_dba             dba                  d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_guest           guest                d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_operator        operator             d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_opsmanager      operations_manager   d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_secadmin        security_admin       d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_superadmin      super_admin          d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_sysadmin        system_admin         d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_teamleader      team_leader          d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] demo_user            user                 d3ad9315...     ✅          🎯        
+[2026-08-08 07:01:05] [DEBUG] guest                guest                240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] operator             operator             240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] opsmanager           operations_manager   240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] secadmin             security_admin       240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] superadmin           super_admin          240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] sysadmin             system_admin         240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] teamleader           team_leader          240be518...     ✅          📌        
+[2026-08-08 07:01:06] [DEBUG] user                 user                 240be518...     ✅          📌        
+[2026-08-08 07:01:07] [INFO] 
+--- 3. KIỂM TRA TÀI KHOẢN CỤ THỂ ---
+[2026-08-08 07:01:07] [DEBUG] USERNAME             PASSWORD        HASH MATCH      STATUS         
+[2026-08-08 07:01:07] [DEBUG] ----------------------------------------------------------------------
+[2026-08-08 07:01:08] [PASS] demo_analyst         demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_superadmin      demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] operator             admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] guest                admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_dba             demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] user                 admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] dba                  admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] opsmanager           admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] sysadmin             admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] secadmin             admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_operator        demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] teamleader           admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_sysadmin        demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_opsmanager      demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] superadmin           admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] analyst              admin123        ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_teamleader      demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_user            demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_secadmin        demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:08] [PASS] demo_guest           demo123         ✅ MATCH         OK             
+[2026-08-08 07:01:09] [INFO] 
+--- 4. KIỂM TRA LOGIN WINDOW ---
+[2026-08-08 07:01:10] [PASS] ✅ File tồn tại: F:\SOCV3\SDA\gui\login_window.py
+[2026-08-08 07:01:10] [PASS]    ✅ Có định nghĩa ROLES
+[2026-08-08 07:01:10] [PASS]    ✅ Có tài khoản demo_secadmin trong login
+[2026-08-08 07:01:10] [PASS]    ✅ Có hàm verify_user
+[2026-08-08 07:01:10] [PASS]    ✅ Có đọc users.json
+[2026-08-08 07:01:11] [INFO] 
+--- 5. KIỂM TRA MAIN.PY ---
+[2026-08-08 07:01:11] [PASS] ✅ File tồn tại: F:\SOCV3\SDA\main.py
+[2026-08-08 07:01:11] [PASS]    ✅ Có import LoginWindow
+[2026-08-08 07:01:12] [PASS]    ✅ Có import MainWindow
+[2026-08-08 07:01:13] [INFO] 
+--- 6. KIỂM TRA PYTHON ENVIRONMENT ---
+[2026-08-08 07:01:13] [PASS] ✅ Python: Python 3.12.10
+[2026-08-08 07:01:13] [PASS] ✅ PyQt5: Đã cài đặt
+[2026-08-08 07:01:14] [INFO] 
+--- 7. TẠO SCRIPT KIỂM TRA ĐĂNG NHẬP ---
+[2026-08-08 07:01:16] [PASS] ✅ Đã tạo: test_login_debug.py
+[2026-08-08 07:01:17] [INFO] 
+--- 8. CHẠY KIỂM TRA ---
+[2026-08-08 07:01:17] [INFO] Đang chạy test_login_debug.py...
+[2026-08-08 07:01:17] [DEBUG] ================================================== Traceback (most recent call last):   File "F:\SOCV3\SDA\test_login_debug.py", line 126, in <module>     main()   File "F:\SOCV3\SDA\test_login_debug.py", line 66, in main     print("KI\u1ec2M TRA \u0110\u0102NG NH\u1eacP CHI TI\u1ebeT")   File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode     return codecs.charmap_encode(input,self.errors,encoding_table)[0]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ UnicodeEncodeError: 'charmap' codec can't encode character '\u1ec2' in position 2: character maps to <undefined>
+[2026-08-08 07:01:18] [INFO] 
+========================================
+[2026-08-08 07:01:19] [INFO] KẾT QUẢ KIỂM TRA
+[2026-08-08 07:01:19] [INFO] ========================================
+[2026-08-08 07:01:19] [PASS] ✅ TẤT CẢ TÀI KHOẢN ĐỀU ĐÚNG!
+[2026-08-08 07:01:19] [INFO] 
+📁 Debug log: F:\SOCV3\SDA\LOGS\DEBUG_LOGIN_20260808_070059.txt

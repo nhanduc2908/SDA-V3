@@ -1,0 +1,99 @@
+﻿# ============================================
+# MON - Monitoring Configuration
+# ============================================
+
+monitoring:
+  name: Monitoring System
+  version: 1.0.0
+  
+  # Collectors
+  collectors:
+    - name: SYSTEM
+      enabled: true
+      interval: 10000
+      metrics:
+        - cpu
+        - memory
+        - disk
+        - network
+        - process
+    
+    - name: APPLICATION
+      enabled: true
+      interval: 15000
+      metrics:
+        - response-time
+        - error-rate
+        - throughput
+        - active-connections
+        - thread-pool
+    
+    - name: BUSINESS
+      enabled: true
+      interval: 30000
+      metrics:
+        - transactions
+        - users
+        - revenue
+        - conversion-rate
+        - order-count
+    
+    - name: CUSTOM
+      enabled: true
+      interval: 60000
+      metrics:
+        - custom1
+        - custom2
+
+  # Metric Storage
+  storage:
+    type: TIMESERIES
+    retention-days: 30
+    aggregation:
+      - 1m
+      - 5m
+      - 1h
+      - 1d
+    compression: true
+    sharding: true
+
+  # Metrics Aggregation
+  aggregation:
+    enabled: true
+    intervals:
+      - 60000
+      - 300000
+      - 3600000
+      - 86400000
+    functions:
+      - avg
+      - min
+      - max
+      - sum
+      - count
+      - percentile
+
+  # Dashboard Settings
+  dashboard:
+    refresh-rate: 30000
+    default-panels: 6
+    max-panels: 20
+    export-enabled: true
+    share-enabled: true
+
+  # API Rate Limiting
+  api:
+    rate-limit: 1000
+    burst-limit: 2000
+    timeout: 30000
+    max-results: 10000
+
+  # Data Export
+  export:
+    enabled: true
+    formats:
+      - JSON
+      - CSV
+      - EXCEL
+      - PDF
+    max-export-size: 100000

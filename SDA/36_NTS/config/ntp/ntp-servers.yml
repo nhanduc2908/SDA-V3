@@ -1,0 +1,88 @@
+﻿# ============================================
+# NTP Servers Configuration
+# ============================================
+
+servers:
+  - id: ntp-001
+    name: Primary NTP Server
+    address: 0.vn.pool.ntp.org
+    port: 123
+    protocol: UDP
+    stratum: 1
+    prefer: true
+    min-poll: 4
+    max-poll: 10
+    authentication:
+      enabled: false
+    
+  - id: ntp-002
+    name: Secondary NTP Server
+    address: 1.vn.pool.ntp.org
+    port: 123
+    protocol: UDP
+    stratum: 1
+    prefer: false
+    min-poll: 4
+    max-poll: 10
+    authentication:
+      enabled: false
+
+  - id: ntp-003
+    name: Global NTP Server 1
+    address: 0.pool.ntp.org
+    port: 123
+    protocol: UDP
+    stratum: 1
+    prefer: false
+    min-poll: 4
+    max-poll: 10
+    authentication:
+      enabled: false
+
+  - id: ntp-004
+    name: Google NTP Server
+    address: time.google.com
+    port: 123
+    protocol: UDP
+    stratum: 1
+    prefer: false
+    min-poll: 4
+    max-poll: 6
+    authentication:
+      enabled: false
+
+  - id: ntp-005
+    name: Windows NTP Server
+    address: time.windows.com
+    port: 123
+    protocol: UDP
+    stratum: 1
+    prefer: false
+    min-poll: 4
+    max-poll: 6
+    authentication:
+      enabled: false
+
+  - id: ntp-006
+    name: Backup NTP Server 1
+    address: 2.vn.pool.ntp.org
+    port: 123
+    protocol: UDP
+    stratum: 2
+    prefer: false
+    min-poll: 4
+    max-poll: 10
+    authentication:
+      enabled: false
+
+  - id: ntp-007
+    name: Backup NTP Server 2
+    address: 3.vn.pool.ntp.org
+    port: 123
+    protocol: UDP
+    stratum: 2
+    prefer: false
+    min-poll: 4
+    max-poll: 10
+    authentication:
+      enabled: false

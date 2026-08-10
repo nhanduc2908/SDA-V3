@@ -1,0 +1,69 @@
+﻿# ============================================
+# Security Roles Configuration
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    access:
+      - ALL
+
+  INTEGRATOR:
+    description: Integration Manager
+    permissions:
+      - CONFIGURE
+      - EXECUTE
+      - MONITOR
+      - VIEW
+    access:
+      - INTEGRATION_CONFIG
+      - CONNECTORS
+      - TRANSFORMERS
+      - ROUTES
+      - MONITORING
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW
+    access:
+      - MONITORING
+      - LOGS
+
+  POWERDHWLL:
+    description: Super Admin
+    permissions:
+      - ALL
+    access:
+      - ALL
+
+users:
+  admin:
+    roles: [ADMIN, POWERDHWLL]
+    password: admin123
+  
+  integrator:
+    roles: [INTEGRATOR]
+    password: int123
+  
+  viewer:
+    roles: [VIEWER]
+    password: view123
+
+api-keys:
+  system:
+    key: INT_SYSTEM_KEY_2024
+    roles: [ADMIN, INTEGRATOR, POWERDHWLL]
+    active: true
+  
+  service-a:
+    key: INT_SERVICE_A_KEY
+    roles: [INTEGRATOR]
+    active: true
+  
+  service-b:
+    key: INT_SERVICE_B_KEY
+    roles: [VIEWER]
+    active: true

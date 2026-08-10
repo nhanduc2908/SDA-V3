@@ -1,0 +1,45 @@
+﻿[2026-08-08 06:31:10] [INFO] ================================================
+[2026-08-08 06:31:12] [INFO] TAO TRANG LOGIN VA KET NOI HE THONG SDA
+[2026-08-08 06:31:12] [INFO] ================================================
+[2026-08-08 06:31:12] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 06:31:12] [INFO] 
+--- 1. TAO FILE users.json ---
+[2026-08-08 06:31:12] [FIXED] DA TAO: F:\SOCV3\SDA\users.json
+[2026-08-08 06:31:12] [INFO] 
+--- 2. TAO FILE login_window.py ---
+[2026-08-08 06:31:12] [FIXED] DA TAO: F:\SOCV3\SDA\06_GUI\login_window.py
+[2026-08-08 06:31:12] [INFO] 
+--- 3. TAO FILE main_window.py ---
+[2026-08-08 06:31:12] [FIXED] DA TAO: F:\SOCV3\SDA\06_GUI\main_window.py
+[2026-08-08 06:31:12] [INFO] 
+--- 4. TAO FILE __init__.py ---
+[2026-08-08 06:31:12] [FIXED] DA TAO: F:\SOCV3\SDA\06_GUI\__init__.py
+[2026-08-08 06:31:12] [INFO] 
+--- 5. TAO FILE main.py (co login) ---
+[2026-08-08 06:31:12] [FIXED] DA TAO: F:\SOCV3\SDA\main.py
+[2026-08-08 06:31:12] [INFO] 
+--- 6. CAI DAT PACKAGE ---
+[2026-08-08 06:31:12] [INFO] Dang cai dat PyQt5...
+[2026-08-08 06:31:35] [FIXED] DA CAI DAT PyQt5
+[2026-08-08 06:31:35] [INFO] 
+--- 7. TAO FILE CHAY NHANH ---
+[2026-08-08 06:31:35] [FIXED] DA TAO: F:\SOCV3\SDA\run_sda.bat
+[2026-08-08 06:31:35] [INFO] 
+================================================
+[2026-08-08 06:31:35] [INFO] HOAN THANH TAO TRANG LOGIN
+[2026-08-08 06:31:35] [INFO] ================================================
+[2026-08-08 06:31:35] [INFO] 
+📁 Cac file da tao:
+[2026-08-08 06:31:35] [INFO]   ✓ F:\SOCV3\SDA\users.json
+[2026-08-08 06:31:35] [INFO]   ✓ F:\SOCV3\SDA\06_GUI\login_window.py
+[2026-08-08 06:31:35] [INFO]   ✓ F:\SOCV3\SDA\06_GUI\main_window.py
+[2026-08-08 06:31:35] [INFO]   ✓ F:\SOCV3\SDA\06_GUI\__init__.py
+[2026-08-08 06:31:35] [INFO]   ✓ F:\SOCV3\SDA\main.py
+[2026-08-08 06:31:35] [INFO]   ✓ F:\SOCV3\SDA\run_sda.bat
+[2026-08-08 06:31:35] [INFO] 
+📝 Thong tin dang nhap:
+[2026-08-08 06:31:35] [INFO]   👤 admin / admin123 (Quan tri vien)
+[2026-08-08 06:31:35] [INFO]   👤 user / user123 (Nguoi dung)
+[2026-08-08 06:31:35] [INFO]   👤 manager / manager123 (Quan ly)
+[2026-08-08 06:31:35] [INFO] 
+Log file: F:\SOCV3\SDA\LOGS\LOGIN_SETUP_20260808_063110.log

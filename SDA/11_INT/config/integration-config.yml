@@ -1,0 +1,133 @@
+﻿# ============================================
+# INT - Integration Configuration
+# ============================================
+
+integration:
+  name: INT System
+  version: 1.0.0
+  
+  connectors:
+    rest:
+      timeout: 30000
+      max-connections: 100
+      connection-timeout: 10000
+      read-timeout: 20000
+    
+    soap:
+      timeout: 30000
+      wsdl-cache: true
+    
+    jms:
+      enabled: false
+      broker-url: tcp://localhost:61616
+      username: admin
+      password: admin
+    
+    kafka:
+      enabled: false
+      bootstrap-servers: localhost:9092
+      group-id: int-group
+      auto-offset-reset: earliest
+      enable-auto-commit: true
+      max-poll-records: 500
+
+  adapters:
+    database:
+      enabled: true
+      batch-size: 1000
+      fetch-size: 100
+      query-timeout: 30000
+    
+    file:
+      enabled: true
+      polling-interval: 5000
+      input-directory: data/integration/input
+      output-directory: data/integration/output
+      error-directory: data/integration/error
+      archive-directory: data/integration/archive
+    
+    email:
+      enabled: false
+      imap-host: imap.gmail.com
+      imap-port: 993
+      smtp-host: smtp.gmail.com
+      smtp-port: 587
+    
+    api:
+      enabled: true
+      base-url: /api/int
+      version: v1
+
+  transformers:
+    json:
+      enabled: true
+      jsonpath-enabled: true
+    
+    xml:
+      enabled: true
+      xpath-enabled: true
+      validate-schema: true
+    
+    csv:
+      enabled: true
+      delimiter: ,
+      quote-char: \"
+      escape-char: \\
+      header: true
+    
+    excel:
+      enabled: true
+      sheet-name: Data
+      header-row: 1
+    
+    avro:
+      enabled: false
+      schema-registry: http://localhost:8081
+    
+    protobuf:
+      enabled: false
+      schema-directory: schemas/protobuf
+
+  validators:
+    schema:
+      enabled: true
+      strict: true
+    business:
+      enabled: true
+    custom:
+      enabled: true
+
+  routes:
+    enabled: true
+    max-routes: 100
+    default-retry: 3
+    default-timeout: 30000
+
+  monitoring:
+    enabled: true
+    metrics:
+      - request-count
+      - error-count
+      - processing-time
+      - throughput
+    health-checks:
+      - database
+      - connectors
+      - memory
+
+  security:
+    authentication:
+      enabled: true
+      type: JWT
+    authorization:
+      enabled: true
+      roles:
+        - ADMIN
+        - INTEGRATOR
+        - VIEWER
+    encryption:
+      enabled: true
+      algorithm: AES-256
+    audit:
+      enabled: true
+      log-all: true

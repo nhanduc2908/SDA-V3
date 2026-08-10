@@ -1,0 +1,69 @@
+﻿# ============================================
+# Security Roles - Plugins System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    plugin-permissions:
+      - INSTALL
+      - UNINSTALL
+      - UPDATE
+      - CONFIGURE
+      - EXECUTE
+      - VIEW
+
+  PLUGIN_DEVELOPER:
+    description: Plugin Developer
+    permissions:
+      - DEVELOP
+      - TEST
+      - DEPLOY
+    plugin-permissions:
+      - INSTALL
+      - UPDATE
+      - EXECUTE
+      - VIEW
+      - DEBUG
+
+  PLUGIN_USER:
+    description: Plugin User
+    permissions:
+      - EXECUTE
+      - VIEW
+    plugin-permissions:
+      - EXECUTE
+      - VIEW
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW
+    plugin-permissions:
+      - VIEW
+
+users:
+  admin:
+    roles: [ADMIN]
+    password: admin123
+  
+  developer:
+    roles: [PLUGIN_DEVELOPER]
+    password: dev123
+  
+  user:
+    roles: [PLUGIN_USER]
+    password: user123
+
+api-keys:
+  system:
+    key: PLUGINS_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    active: true
+  
+  developer:
+    key: PLUGINS_DEV_KEY_2024
+    roles: [PLUGIN_DEVELOPER]
+    active: true

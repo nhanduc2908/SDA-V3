@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Hoạt động — {{ app_name }}{% endblock %}
+{% block page %}activity{% endblock %}
+{% block nav_activity %}active{% endblock %}
+{% block page_title %}📋 Nhật ký hoạt động{% endblock %}
+
+{% block content %}
+<!-- Filters -->
+<div class="filter-bar">
+    <select id="filter-type">
+        <option value="">Tất cả loại</option>
+        <option value="login">Đăng nhập</option>
+        <option value="logout">Đăng xuất</option>
+        <option value="system_update">Cập nhật hệ thống</option>
+        <option value="alert_created">Tạo cảnh báo</option>
+        <option value="alert_resolved">Giải quyết cảnh báo</option>
+        <option value="config_change">Thay đổi cấu hình</option>
+        <option value="data_sync">Đồng bộ dữ liệu</option>
+        <option value="backup">Sao lưu</option>
+    </select>
+</div>
+
+<!-- Activity List -->
+<div class="card">
+    <div class="card-header">
+        <h3>Nhật ký hoạt động gần đây</h3>
+    </div>
+    <div id="activity-list">
+        <div class="loading">
+            <div class="loading-spinner"></div>
+            <span>Đang tải dữ liệu...</span>
+        </div>
+    </div>
+</div>
+{% endblock %}

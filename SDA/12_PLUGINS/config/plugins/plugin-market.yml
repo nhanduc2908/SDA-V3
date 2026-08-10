@@ -1,0 +1,74 @@
+﻿# ============================================
+# Plugin Market Configuration
+# ============================================
+
+market:
+  repositories:
+    official:
+      url: https://plugins.soc.com/official
+      enabled: true
+      priority: 1
+    
+    community:
+      url: https://plugins.soc.com/community
+      enabled: true
+      priority: 2
+    
+    custom:
+      - name: Internal Repository
+        url: https://plugins.soc.com/internal
+        enabled: true
+        priority: 0
+        auth:
+          username: internal_user
+          password: internal_pass
+
+  categories:
+    - id: integration
+      name: Integration
+      description: System integration plugins
+      icon: integration.png
+    
+    - id: security
+      name: Security
+      description: Security and authentication plugins
+      icon: security.png
+    
+    - id: monitoring
+      name: Monitoring
+      description: Monitoring and analytics plugins
+      icon: monitoring.png
+    
+    - id: ui
+      name: UI Components
+      description: User interface plugins
+      icon: ui.png
+    
+    - id: database
+      name: Database
+      description: Database connectors and utilities
+      icon: database.png
+    
+    - id: messaging
+      name: Messaging
+      description: Message queuing and streaming
+      icon: messaging.png
+
+  featured:
+    - id: rest-adapter
+      name: REST Adapter
+      version: 1.2.0
+      category: integration
+      downloads: 15234
+    
+    - id: jwt-auth
+      name: JWT Authentication
+      version: 2.1.0
+      category: security
+      downloads: 9876
+    
+    - id: prometheus
+      name: Prometheus Monitoring
+      version: 1.0.0
+      category: monitoring
+      downloads: 5432

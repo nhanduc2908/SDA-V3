@@ -1,0 +1,8 @@
+# SDA Mobile — React Native dependencies
+# Cài đặt bằng npm install (xem package.json)
+
+# Node.js >= 18
+# npm >= 9
+# React Native CLI
+# Android Studio (cho Android)
+# Xcode (cho iOS)

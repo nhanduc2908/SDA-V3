@@ -1,0 +1,48 @@
+﻿version: '3.8'
+
+services:
+  nts-service:
+    build: .
+    container_name: nts-system
+    ports:
+      - "8086:8086"
+      - "123:123/udp"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=nts_db
+      - DB_USERNAME=nts_user
+      - DB_PASSWORD=nts_password
+    depends_on:
+      - db
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./ntp:/app/ntp
+      - ./config:/app/config
+      - /etc/localtime:/etc/localtime:ro
+    networks:
+      - nts-network
+    restart: unless-stopped
+    privileged: true
+
+  db:
+    image: mysql:8.0
+    container_name: nts-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: nts_db
+      MYSQL_USER: nts_user
+      MYSQL_PASSWORD: nts_password
+    ports:
+      - "3312:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - nts-network
+    restart: unless-stopped
+
+networks:
+  nts-network:
+    driver: bridge

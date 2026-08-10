@@ -1,0 +1,106 @@
+﻿# ============================================
+# ADMIN - Administration System Configuration
+# ============================================
+
+admin:
+  name: Administration System
+  version: 1.0.0
+  
+  # User Management
+  users:
+    registration:
+      enabled: true
+      require-approval: false
+      default-role: VIEWER
+    
+    password:
+      policy:
+        min-length: 8
+        require-uppercase: true
+        require-lowercase: true
+        require-numbers: true
+        require-special: true
+        history: 5
+        expiry-days: 90
+      
+      reset:
+        enabled: true
+        token-validity: 3600000
+        require-verification: true
+    
+    session:
+      timeout: 3600000
+      max-sessions: 5
+      concurrent-login: true
+      idle-timeout: 1800000
+
+  # Role Management
+  roles:
+    default:
+      - name: ADMIN
+        description: System Administrator
+        permissions: ALL
+      
+      - name: MANAGER
+        description: Manager
+        permissions: MANAGE_USERS, VIEW_REPORTS, CONFIGURE_SYSTEM
+      
+      - name: USER
+        description: Regular User
+        permissions: VIEW_DASHBOARD, VIEW_REPORTS
+      
+      - name: VIEWER
+        description: Read-Only Viewer
+        permissions: VIEW_DASHBOARD
+    
+    permissions:
+      - VIEW_DASHBOARD
+      - MANAGE_USERS
+      - MANAGE_ROLES
+      - VIEW_REPORTS
+      - CREATE_REPORTS
+      - EXPORT_DATA
+      - CONFIGURE_SYSTEM
+      - VIEW_AUDIT
+      - MANAGE_AUDIT
+      - VIEW_LOGS
+      - MANAGE_LOGS
+      - MANAGE_BACKUP
+      - CONFIGURE_SECURITY
+      - ALL
+
+  # Audit
+  audit:
+    enabled: true
+    log-all-actions: true
+    log-success: true
+    log-failure: true
+    log-authentication: true
+    log-authorization: true
+    log-system-actions: true
+    retention-days: 365
+    export-enabled: true
+    encryption-enabled: true
+    storage: database
+
+  # System Settings
+  system:
+    maintenance-mode: false
+    config-reload-enabled: true
+    backup-enabled: true
+    backup-schedule: 0 0 3 * * *
+    update-check-enabled: true
+    update-check-interval: 86400
+
+  # Security
+  security:
+    brute-force-protection: true
+    max-login-attempts: 5
+    lockout-duration: 900000
+    session-timeout: 3600000
+    ip-restriction: false
+    trusted-ips: []
+    rate-limiting:
+      enabled: true
+      limit: 1000
+      duration: 60000

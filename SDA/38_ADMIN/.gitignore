@@ -1,0 +1,47 @@
+﻿# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# Data
+data/audit/*
+data/reports/*
+data/dashboard/*
+data/config/*
+data/backup/*
+data/temp/*
+!data/.keep
+
+# Security
+security/certs/*
+security/keys/*
+!security/certs/.keep
+!security/keys/.keep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+*.local.properties
+
+# Temporary files
+*.tmp
+*.temp

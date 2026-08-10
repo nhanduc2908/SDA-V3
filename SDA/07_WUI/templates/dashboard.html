@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard — {{ app_name }}{% endblock %}
+{% block page_title %}📊 Dashboard{% endblock %}
+
+{% block content %}
+<!-- KPI Cards -->
+<div class="grid grid-4">
+    <div class="kpi-card">
+        <div class="kpi-icon">🖥️</div>
+        <div class="kpi-value kpi-blue" id="total-systems">0</div>
+        <div class="kpi-label">Tổng hệ thống</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-icon">✅</div>
+        <div class="kpi-value kpi-green" id="running-count">0</div>
+        <div class="kpi-label">Đang chạy</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-icon">⚠️</div>
+        <div class="kpi-value kpi-yellow" id="degraded-count">0</div>
+        <div class="kpi-label">Suy giảm</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-icon">⛔</div>
+        <div class="kpi-value kpi-red" id="stopped-count">0</div>
+        <div class="kpi-label">Dừng</div>
+    </div>
+</div>
+
+<div class="grid grid-3">
+    <div class="kpi-card">
+        <div class="kpi-icon">📈</div>
+        <div class="kpi-value kpi-green" id="uptime-avg">0%</div>
+        <div class="kpi-label">Uptime trung bình</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-icon">⚙️</div>
+        <div class="kpi-value kpi-blue" id="cpu-avg">0%</div>
+        <div class="kpi-label">CPU trung bình</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-icon">🧠</div>
+        <div class="kpi-value kpi-yellow" id="memory-avg">0%</div>
+        <div class="kpi-label">RAM trung bình</div>
+    </div>
+</div>
+
+<!-- Charts -->
+<div class="grid grid-2">
+    <div class="card">
+        <div class="card-title">Trạng thái hệ thống</div>
+        <div class="chart-container">
+            <canvas id="statusChart"></canvas>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-title">CPU theo nhóm</div>
+        <div class="chart-container">
+            <canvas id="cpuChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Recent Activity -->
+<div class="card">
+    <div class="card-title">Hoạt động gần đây</div>
+    <div class="log-container" id="recent-activity">
+        <div class="log-line">Đang tải...</div>
+    </div>
+</div>
+{% endblock %}

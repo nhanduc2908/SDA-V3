@@ -1,0 +1,361 @@
+2026-08-07 11:34:00 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 11:34:01 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:01 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:01 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:01 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-08-07 11:34:01 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:01 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:01 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-08-07 11:34:01 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:01 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:02 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:02 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:06 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:06 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:06 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:06 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:06 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:10 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:10 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:34:10 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:10 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:10 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 400 Bad Request"
+2026-08-07 11:34:10 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:10 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:10 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 303 See Other"
+2026-08-07 11:34:10 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:10 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:14 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:14 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:14 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:15 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:19 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:19 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:19 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:19 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:19 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:24 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:24 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:24 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:24 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:24 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:28 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:28 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:28 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:29 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:29 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:29 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/overview "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:34:29 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:29 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:33 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:33 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:33 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:33 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/overview "HTTP/1.1 200 OK"
+2026-08-07 11:34:33 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:33 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:37 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:37 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:37 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:37 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/systems "HTTP/1.1 200 OK"
+2026-08-07 11:34:37 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:37 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:41 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:41 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:41 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:41 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/alerts?limit=5 "HTTP/1.1 200 OK"
+2026-08-07 11:34:41 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:41 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:45 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:45 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:45 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:45 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/activity?limit=5 "HTTP/1.1 200 OK"
+2026-08-07 11:34:45 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:45 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:49 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:49 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:49 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:49 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/charts "HTTP/1.1 200 OK"
+2026-08-07 11:34:49 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:49 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:53 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:53 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:34:53 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:34:53 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/logout "HTTP/1.1 200 OK"
+2026-08-07 11:34:53 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:34:53 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:34:53 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/static/styles.css "HTTP/1.1 200 OK"
+2026-08-07 11:34:53 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/static/app.js "HTTP/1.1 200 OK"
+2026-08-07 11:34:53 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:9090
+2026-08-07 11:34:53 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:8081
+2026-08-07 11:34:53 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:8081
+2026-08-07 11:34:57 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:34:57 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:02 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:02 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: user
+2026-08-07 11:35:06 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:10 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:14 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:14 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:18 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:18 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:22 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:22 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:26 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:26 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:30 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:30 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:34 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:34 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:38 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:38 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:42 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:42 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:46 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:46 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:35:50 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:35:50 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:40:36 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 11:40:36 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:36 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:36 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:36 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-08-07 11:40:36 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:36 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:36 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-08-07 11:40:36 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:36 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:36 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/login "HTTP/1.1 200 OK"
+2026-08-07 11:40:36 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:36 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:40 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:40:40 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:40:40 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:40:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:40 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:44 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:40:44 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:40:44 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:44 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:44 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 400 Bad Request"
+2026-08-07 11:40:44 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:44 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:44 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 303 See Other"
+2026-08-07 11:40:44 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:44 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:48 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:40:48 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:40:48 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:40:48 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 200 OK"
+2026-08-07 11:40:48 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:48 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:52 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:40:52 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:40:52 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:40:52 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/systems "HTTP/1.1 200 OK"
+2026-08-07 11:40:52 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:52 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:40:56 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:40:56 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:40:56 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:40:56 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/alerts "HTTP/1.1 404 Not Found"
+2026-08-07 11:40:57 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:40:57 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:01 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:01 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:01 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:01 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/activity "HTTP/1.1 404 Not Found"
+2026-08-07 11:41:01 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:01 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:01 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/overview "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:41:01 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:01 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:05 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:05 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:05 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:05 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/overview "HTTP/1.1 200 OK"
+2026-08-07 11:41:05 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:05 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:09 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:09 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:09 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:09 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/systems "HTTP/1.1 200 OK"
+2026-08-07 11:41:09 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:09 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:13 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:13 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:13 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:13 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/alerts?limit=5 "HTTP/1.1 200 OK"
+2026-08-07 11:41:13 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:13 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:17 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:17 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:17 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:17 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/activity?limit=5 "HTTP/1.1 200 OK"
+2026-08-07 11:41:17 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:17 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:21 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:21 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:21 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:21 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/charts "HTTP/1.1 200 OK"
+2026-08-07 11:41:21 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:21 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:25 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:25 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:25 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:41:25 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/logout "HTTP/1.1 200 OK"
+2026-08-07 11:41:25 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:41:25 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:41:26 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/static/styles.css "HTTP/1.1 200 OK"
+2026-08-07 11:41:26 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/static/app.js "HTTP/1.1 200 OK"
+2026-08-07 11:41:26 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:9090
+2026-08-07 11:41:26 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:8081
+2026-08-07 11:41:26 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:8081
+2026-08-07 11:41:30 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:30 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:34 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:34 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: user
+2026-08-07 11:41:38 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:42 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:46 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:46 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:50 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:50 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:54 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:54 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:41:58 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:41:58 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:42:02 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:42:02 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:42:06 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:42:06 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:42:10 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:42:10 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:42:15 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:42:15 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:42:19 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:42:19 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:42:23 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:42:23 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:43:52 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 11:43:52 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:43:52 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:43:52 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:43:52 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-08-07 11:43:52 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:43:52 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:43:52 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-08-07 11:43:52 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:43:52 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:43:52 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/login "HTTP/1.1 200 OK"
+2026-08-07 11:43:52 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:43:52 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:43:56 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:43:56 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:43:56 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:43:56 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:43:56 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:00 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:00 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:44:00 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:00 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:00 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 400 Bad Request"
+2026-08-07 11:44:00 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:00 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:00 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 303 See Other"
+2026-08-07 11:44:00 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:00 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:04 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:04 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:04 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:04 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 200 OK"
+2026-08-07 11:44:04 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:04 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:08 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:08 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:08 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:08 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/systems "HTTP/1.1 200 OK"
+2026-08-07 11:44:09 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:09 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:13 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:13 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:13 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:13 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/alerts "HTTP/1.1 200 OK"
+2026-08-07 11:44:13 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:13 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:17 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:17 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:17 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:17 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/activity "HTTP/1.1 200 OK"
+2026-08-07 11:44:17 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:17 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:17 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/overview "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:44:17 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:17 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:21 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:21 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:21 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:21 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/overview "HTTP/1.1 200 OK"
+2026-08-07 11:44:21 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:21 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:25 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:25 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:25 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:25 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/systems "HTTP/1.1 200 OK"
+2026-08-07 11:44:25 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:25 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:29 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:29 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:29 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:29 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/alerts?limit=5 "HTTP/1.1 200 OK"
+2026-08-07 11:44:29 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:29 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:33 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:33 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:33 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:33 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/activity?limit=5 "HTTP/1.1 200 OK"
+2026-08-07 11:44:33 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:33 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:37 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:37 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:37 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:37 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/charts "HTTP/1.1 200 OK"
+2026-08-07 11:44:37 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:37 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:41 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:41 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:41 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:44:41 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/logout "HTTP/1.1 200 OK"
+2026-08-07 11:44:41 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:44:41 [INFO] sda.dashboard.app :: app:87 :: Dashboard System SDA đã khởi tạo: SDA Dashboard v1.0.0
+2026-08-07 11:44:42 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/static/styles.css "HTTP/1.1 200 OK"
+2026-08-07 11:44:42 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/static/app.js "HTTP/1.1 200 OK"
+2026-08-07 11:44:42 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:9090
+2026-08-07 11:44:42 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:8081
+2026-08-07 11:44:42 [INFO] sda.dashboard.config :: config:96 :: Đã nạp cấu hình dashboard: 0.0.0.0:8081
+2026-08-07 11:44:46 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:46 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:44:50 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:50 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: user
+2026-08-07 11:44:54 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:44:58 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:02 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:02 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:06 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:06 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:10 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:10 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:14 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:14 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:18 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:18 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:23 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:23 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:27 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:27 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:31 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:31 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:35 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:35 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin
+2026-08-07 11:45:39 [WARNING] sda.dashboard.data_provider :: data_provider:98 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:45:39 [INFO] sda.dashboard.data_provider :: data_provider:117 :: Đăng nhập demo thành công: admin

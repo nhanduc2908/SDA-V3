@@ -1,0 +1,94 @@
+{
+  "id": "SVA",
+  "name": "System Validation & Assurance",
+  "version": "1.0.0",
+  "type": "python",
+  "status": "active",
+  "owner": "SDA",
+  "category": "SVA",
+  "description": "Validation, assurance, drift detection, regression, scoring, and evidence reports for SDA systems.",
+  "path": "55_SVA",
+  "group": "sva",
+  "icon": "✅",
+  "port": null,
+  "enabled": true,
+  "dependencies": [
+    "CMS",
+    "EMS",
+    "DGS",
+    "VGS"
+  ],
+  "subsystems": [
+    "validators",
+    "assurance",
+    "drift",
+    "regression",
+    "scoring",
+    "reports"
+  ],
+  "apis": [
+    "/api/sva/validate",
+    "/api/sva/assure",
+    "/api/sva/baselines",
+    "/api/sva/drift",
+    "/api/sva/regression",
+    "/api/sva/reports",
+    "/api/sva/stats",
+    "/api/sva/health"
+  ],
+  "runtime": {
+    "type": "python",
+    "entry": "sva_service.py",
+    "port": null,
+    "dependencies": [
+      "CMS",
+      "EMS",
+      "DGS",
+      "VGS"
+    ]
+  },
+  "navigation": {
+    "label": "Validation & Assurance",
+    "icon": "✅",
+    "route": "/sva",
+    "parent": "SVA",
+    "order": 550
+  },
+  "permissions": [
+    "SVA.VIEW",
+    "SVA.CREATE",
+    "SVA.UPDATE",
+    "SVA.DELETE"
+  ],
+  "health": {
+    "endpoint": "/api/sva/health",
+    "interval": 30,
+    "timeout": 5
+  },
+  "lifecycle": {
+    "entry": "sva_service.py",
+    "port": null,
+    "actions": [
+      "start",
+      "stop",
+      "restart",
+      "enable",
+      "disable",
+      "reload"
+    ]
+  },
+  "events": {
+    "publish": [
+      "SVA_VALIDATION_COMPLETED",
+      "SVA_ASSURANCE_COMPLETED",
+      "SVA_DRIFT_DETECTED",
+      "SVA_REGRESSION_COMPLETED",
+      "SVA_REPORT_CREATED"
+    ],
+    "subscribe": [
+      "CONFIG_UPDATED",
+      "SYSTEM_UPDATED",
+      "DEPLOYMENT_COMPLETED"
+    ]
+  }
+}

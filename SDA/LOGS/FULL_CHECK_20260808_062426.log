@@ -1,0 +1,56 @@
+﻿[2026-08-08 06:24:26] [INFO] ================================================
+[2026-08-08 06:24:28] [INFO] KIEM TRA TOAN DIEN HE THONG SDA
+[2026-08-08 06:24:28] [INFO] ================================================
+[2026-08-08 06:24:28] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 06:24:28] [INFO] Fix Errors: True
+[2026-08-08 06:24:28] [INFO] Upgrade Packages: True
+[2026-08-08 06:24:28] [INFO] 
+--- 1. KIEM TRA FILE PYTHON BI LOI ---
+[2026-08-08 06:24:29] [INFO] Tim thay 650 Python files
+[2026-08-08 06:24:29] [INFO] 
+--- 2. KIEM TRA PHU THUOC ---
+[2026-08-08 06:24:30] [INFO] Python Version: Python 3.12.10
+[2026-08-08 06:24:31] [PASS] PASS cryptography : 49.0.0
+[2026-08-08 06:24:31] [PASS] PASS django : 6.1
+[2026-08-08 06:24:31] [PASS] PASS flask : 3.1.3
+[2026-08-08 06:24:31] [PASS] PASS pytest : 9.1.1
+[2026-08-08 06:24:31] [PASS] PASS numpy : 2.5.1
+[2026-08-08 06:24:31] [PASS] PASS pandas : 3.0.5
+[2026-08-08 06:24:31] [PASS] PASS requests : 2.34.2
+[2026-08-08 06:24:31] [PASS] PASS pyyaml : 6.0.3
+[2026-08-08 06:24:31] [PASS] PASS fastapi : 0.141.1
+[2026-08-08 06:24:31] [PASS] PASS sqlalchemy : 2.0.51
+[2026-08-08 06:24:31] [INFO] 
+--- 3. KIEM TRA BAO MAT ---
+[2026-08-08 06:24:31] [WARN] WARN SECRET_KEY chua duoc thay doi
+[2026-08-08 06:24:31] [WARN] WARN DEBUG mode dang bat, khong an toan cho production
+[2026-08-08 06:24:31] [PASS] PASS .gitignore day du
+[2026-08-08 06:24:31] [INFO] 
+--- 4. KIEM TRA FILE CAU HINH ---
+[2026-08-08 06:24:31] [PASS] PASS requirements.txt : 714 bytes
+[2026-08-08 06:24:31] [PASS] PASS config.json : 683 bytes
+[2026-08-08 06:24:31] [PASS] PASS .env : 969 bytes
+[2026-08-08 06:24:31] [INFO] 
+--- 6. SUA LOI ---
+[2026-08-08 06:24:31] [INFO] 
+--- 7. TONG KET ---
+[2026-08-08 06:24:31] [INFO] ================================================
+[2026-08-08 06:24:31] [INFO] KET QUA KIEM TRA
+[2026-08-08 06:24:31] [INFO] ================================================
+[2026-08-08 06:24:31] [INFO] Tong so file: 650
+[2026-08-08 06:24:31] [ERROR] File loi: 0
+[2026-08-08 06:24:31] [WARN] File canh bao: 2
+[2026-08-08 06:24:31] [FIXED] File da sua: 0
+[2026-08-08 06:24:31] [INFO] 
+CHI TIET:
+[2026-08-08 06:24:31] [ERROR]   - Import errors: 502
+[2026-08-08 06:24:31] [WARN]   - Security issues: 2
+[2026-08-08 06:24:31] [INFO] 
+--- 8. DANH GIA HE THONG ---
+[2026-08-08 06:24:31] [Green] Diem he thong: 98/100 - XUAT SAC
+[2026-08-08 06:24:31] [INFO] 
+--- 9. KHUYEN NGHI ---
+[2026-08-08 06:24:31] [WARN] HE THONG CHI CO CANH BAO, CO THE CHAY
+[2026-08-08 06:24:31] [WARN]   - Can fix security issues truoc khi deploy
+[2026-08-08 06:24:31] [INFO] 
+Log file: F:\SOCV3\SDA\LOGS\FULL_CHECK_20260808_062426.log

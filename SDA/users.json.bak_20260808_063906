@@ -1,0 +1,82 @@
+﻿{
+    "secadmin":  {
+                     "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                     "fullname":  "Security Admin",
+                     "active":  true,
+                     "created":  "2026-08-08T06:32:24",
+                     "email":  "secadmin@sda.com",
+                     "role":  "security_admin"
+                 },
+    "opsmanager":  {
+                       "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                       "fullname":  "Operations Manager",
+                       "active":  true,
+                       "created":  "2026-08-08T06:32:24",
+                       "email":  "opsmanager@sda.com",
+                       "role":  "operations_manager"
+                   },
+    "superadmin":  {
+                       "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                       "fullname":  "Super Admin",
+                       "active":  true,
+                       "created":  "2026-08-08T06:32:24",
+                       "email":  "superadmin@sda.com",
+                       "role":  "super_admin"
+                   },
+    "sysadmin":  {
+                     "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                     "fullname":  "System Admin",
+                     "active":  true,
+                     "created":  "2026-08-08T06:32:24",
+                     "email":  "sysadmin@sda.com",
+                     "role":  "system_admin"
+                 },
+    "guest":  {
+                  "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                  "fullname":  "Guest User",
+                  "active":  true,
+                  "created":  "2026-08-08T06:32:24",
+                  "email":  "guest@sda.com",
+                  "role":  "guest"
+              },
+    "teamleader":  {
+                       "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                       "fullname":  "Team Leader",
+                       "active":  true,
+                       "created":  "2026-08-08T06:32:24",
+                       "email":  "teamleader@sda.com",
+                       "role":  "team_leader"
+                   },
+    "operator":  {
+                     "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                     "fullname":  "Operator",
+                     "active":  true,
+                     "created":  "2026-08-08T06:32:24",
+                     "email":  "operator@sda.com",
+                     "role":  "operator"
+                 },
+    "dba":  {
+                "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                "fullname":  "Database Administrator",
+                "active":  true,
+                "created":  "2026-08-08T06:32:24",
+                "email":  "dba@sda.com",
+                "role":  "dba"
+            },
+    "analyst":  {
+                    "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                    "fullname":  "Data Analyst",
+                    "active":  true,
+                    "created":  "2026-08-08T06:32:24",
+                    "email":  "analyst@sda.com",
+                    "role":  "analyst"
+                },
+    "user":  {
+                 "password":  "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+                 "fullname":  "User",
+                 "active":  true,
+                 "created":  "2026-08-08T06:32:24",
+                 "email":  "user@sda.com",
+                 "role":  "user"
+             }
+}

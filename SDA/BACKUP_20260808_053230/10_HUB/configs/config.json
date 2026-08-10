@@ -1,0 +1,11 @@
+﻿{
+    \"max_message_size\": 10485760,
+    \"message_ttl\": 3600,
+    \"queue_size\": 10000,
+    \"max_retry\": 3,
+    \"timeout\": 30,
+    \"log_level\": \"INFO\",
+    \"routes_file\": \"hub_routes.json\",
+    \"systems_file\": \"hub_systems.json\",
+    \"logs_dir\": \"logs/\"
+}

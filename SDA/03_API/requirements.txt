@@ -1,0 +1,6 @@
+# API Gateway - Dependencies
+# Hệ thống điều phối, xác thực, bảo vệ API của SDA
+
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0

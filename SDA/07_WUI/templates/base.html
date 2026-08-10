@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ app_name }}{% endblock %}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    {% if user %}
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>SDA</h2>
+                <p>Web Application v{{ app_version }}</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="/dashboard"><span class="icon">📊</span><span>Dashboard</span></a>
+                <a href="/systems"><span class="icon">🖥️</span><span>Hệ thống</span></a>
+                <a href="/users"><span class="icon">👥</span><span>Người dùng</span></a>
+                <a href="/reports"><span class="icon">📄</span><span>Báo cáo</span></a>
+                <a href="/logs"><span class="icon">📋</span><span>Logs</span></a>
+            </nav>
+            <div class="sidebar-footer">
+                <p>© 2024 SDA System</p>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="header">
+                <h1>{% block page_title %}{% endblock %}</h1>
+                <div class="header-right">
+                    {% if is_demo %}
+                    <span class="demo-badge">Demo Mode</span>
+                    {% endif %}
+                    <div class="user-info">
+                        <div class="user-avatar">{{ user.full_name[0] if user.full_name else 'U' }}</div>
+                        <div class="user-details">
+                            <div class="name">{{ user.full_name }}</div>
+                            <div class="role">{{ user.role }}</div>
+                        </div>
+                    </div>
+                    <a href="#" id="logout-btn" class="btn btn-outline">Đăng xuất</a>
+                </div>
+            </header>
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+    {% else %}
+    {% block auth_content %}{% endblock %}
+    {% endif %}
+
+    <div id="toast-container" class="toast-container"></div>
+    <script src="/static/app.js"></script>
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>

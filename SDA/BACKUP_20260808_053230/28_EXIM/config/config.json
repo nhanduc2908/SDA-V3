@@ -1,0 +1,15 @@
+﻿{
+    \"upload_dir\": \"uploads/\",
+    \"download_dir\": \"downloads/\",
+    \"log_dir\": \"logs/\",
+    \"max_file_size\": 104857600,
+    \"allowed_formats\": [\"csv\", \"excel\", \"json\", \"xml\", \"pdf\", \"html\"],
+    \"default_export_format\": \"csv\",
+    \"default_import_format\": \"csv\",
+    \"charset\": \"utf-8\",
+    \"timeout\": 3600,
+    \"retry_count\": 3,
+    \"batch_size\": 1000,
+    \"date_format\": \"%Y-%m-%d %H:%M:%S\",
+    \"number_format\": \"{:.2f}\"
+}

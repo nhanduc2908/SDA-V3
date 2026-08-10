@@ -1,0 +1,177 @@
+﻿# ============================================
+# NTS - Network Time Service Configuration
+# ============================================
+
+nts:
+  name: Network Time Service
+  version: 1.0.0
+  
+  # NTP Server Settings
+  ntp:
+    enabled: true
+    port: 123
+    protocol: UDP
+    stratum: 2
+    precision: -20
+    root-delay: 0.0
+    root-dispersion: 0.0
+    reference-clock: GPS
+    max-distance: 1.0
+    min-poll: 4
+    max-poll: 10
+    fudge: 0.0
+    
+    # Authentication
+    authentication:
+      enabled: false
+      type: MD5
+      keys: /etc/ntp.keys
+    
+    # Drift File
+    drift-file: data/ntp/drift
+    stats-dir: data/ntp/stats
+
+  # Time Sources
+  sources:
+    - type: POOL
+      name: Global NTP Pool
+      servers:
+        - 0.pool.ntp.org
+        - 1.pool.ntp.org
+        - 2.pool.ntp.org
+        - 3.pool.ntp.org
+      min-poll: 4
+      max-poll: 10
+      prefer: false
+    
+    - type: POOL
+      name: Vietnam NTP Pool
+      servers:
+        - 0.vn.pool.ntp.org
+        - 1.vn.pool.ntp.org
+        - 2.vn.pool.ntp.org
+        - 3.vn.pool.ntp.org
+      min-poll: 4
+      max-poll: 10
+      prefer: true
+    
+    - type: SERVER
+      name: Google NTP
+      servers:
+        - time.google.com
+      min-poll: 4
+      max-poll: 6
+      prefer: false
+    
+    - type: SERVER
+      name: Windows NTP
+      servers:
+        - time.windows.com
+      min-poll: 4
+      max-poll: 6
+      prefer: false
+
+  # Time Synchronization
+  sync:
+    enabled: true
+    interval: 3600000
+    max-offset: 1000
+    auto-adjust: true
+    retry-attempts: 3
+    retry-delay: 10000
+    adjustment-threshold: 50
+    
+    # System Time Adjust
+    adjust-method: STEP  # STEP, SLEW, HYBRID
+    step-threshold: 1000
+    slew-rate: 0.1
+
+  # Monitoring
+  monitoring:
+    enabled: true
+    interval: 30000
+    retention-days: 30
+    metrics:
+      - offset
+      - jitter
+      - delay
+      - dispersion
+      - stratum
+      - root-delay
+      - root-dispersion
+      - sync-status
+    
+    thresholds:
+      offset:
+        warning: 50
+        critical: 100
+      jitter:
+        warning: 30
+        critical: 50
+      delay:
+        warning: 100
+        critical: 200
+
+  # Time Zones
+  timezones:
+    - id: UTC
+      name: Coordinated Universal Time
+      offset: 0
+    
+    - id: Asia/Ho_Chi_Minh
+      name: Vietnam Time
+      offset: 7
+    
+    - id: Asia/Singapore
+      name: Singapore Time
+      offset: 8
+    
+    - id: America/New_York
+      name: Eastern Time
+      offset: -5
+    
+    - id: America/Los_Angeles
+      name: Pacific Time
+      offset: -8
+    
+    - id: Europe/London
+      name: GMT
+      offset: 0
+    
+    - id: Europe/Paris
+      name: Central European Time
+      offset: 1
+
+  # Alerts
+  alerts:
+    enabled: true
+    conditions:
+      - name: Time Offset Warning
+        severity: WARNING
+        condition: offset > 50
+        duration: 60000
+      
+      - name: Time Offset Critical
+        severity: CRITICAL
+        condition: offset > 100
+        duration: 30000
+      
+      - name: Jitter Warning
+        severity: WARNING
+        condition: jitter > 30
+        duration: 60000
+      
+      - name: Jitter Critical
+        severity: CRITICAL
+        condition: jitter > 50
+        duration: 30000
+      
+      - name: Sync Lost
+        severity: CRITICAL
+        condition: sync_status == UNSYNC
+        duration: 0
+      
+      - name: Server Unreachable
+        severity: CRITICAL
+        condition: ntp_server_status == DOWN
+        duration: 0

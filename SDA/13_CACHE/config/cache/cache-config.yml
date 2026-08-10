@@ -1,0 +1,118 @@
+﻿# ============================================
+# CACHE - Cache Configuration
+# ============================================
+
+cache:
+  name: Cache System
+  version: 1.0.0
+  
+  # Cache Types
+  types:
+    - name: LOCAL
+      enabled: true
+      description: Local in-memory cache
+    
+    - name: DISTRIBUTED
+      enabled: true
+      description: Distributed cache using Redis/Hazelcast
+    
+    - name: PERSISTENT
+      enabled: true
+      description: Persistent cache using RocksDB
+    
+    - name: HYBRID
+      enabled: true
+      description: Hybrid cache (Local + Distributed)
+
+  # Cache Regions
+  regions:
+    - name: DEFAULT
+      ttl: 3600
+      max-size: 10000
+      eviction-policy: LRU
+      enabled: true
+    
+    - name: SESSION
+      ttl: 1800
+      max-size: 5000
+      eviction-policy: TTL
+      enabled: true
+    
+    - name: DATA
+      ttl: 86400
+      max-size: 100000
+      eviction-policy: LRU
+      enabled: true
+    
+    - name: METADATA
+      ttl: 3600
+      max-size: 1000
+      eviction-policy: LFU
+      enabled: true
+    
+    - name: QUERY
+      ttl: 300
+      max-size: 10000
+      eviction-policy: LRU
+      enabled: true
+    
+    - name: TEMPORARY
+      ttl: 60
+      max-size: 1000
+      eviction-policy: TTL
+      enabled: true
+
+  # Eviction Policies
+  eviction:
+    policies:
+      LRU: Least Recently Used
+      LFU: Least Frequently Used
+      FIFO: First In First Out
+      TTL: Time To Live
+      LIRS: Low Inter-reference Recency Set
+
+  # Serialization
+  serialization:
+    formats:
+      - KRYO
+      - JACKSON
+      - JAVA
+      - PROTOBUF
+    default: KRYO
+    compression: true
+    
+  # Cache Statistics
+  statistics:
+    enabled: true
+    collect-hit-rate: true
+    collect-miss-rate: true
+    collect-eviction-count: true
+    collect-size: true
+    collect-ttl: true
+    
+  # Cache Events
+  events:
+    - on-hit
+    - on-miss
+    - on-eviction
+    - on-expiration
+    - on-put
+    - on-remove
+    - on-update
+    
+  # Cache Warming
+  warming:
+    enabled: true
+    strategy: PRELOAD  # PRELOAD, LAZY, NONE
+    preload-threads: 5
+    preload-batch-size: 1000
+    preload-timeout: 30000
+    
+  # Cache Backup
+  backup:
+    enabled: true
+    interval: 86400
+    retention: 7
+    compression: true
+    encryption: true
+    location: backup/

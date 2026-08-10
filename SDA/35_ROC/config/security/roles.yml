@@ -1,0 +1,68 @@
+﻿# ============================================
+# Security Roles - ROC System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    roc-permissions:
+      - CONNECT
+      - EXECUTE
+      - UPLOAD
+      - DOWNLOAD
+      - MANAGE_SESSIONS
+      - CONFIGURE_SYSTEM
+      - VIEW_AUDIT
+      - MANAGE_USERS
+
+  REMOTE_USER:
+    description: Remote Access User
+    permissions:
+      - REMOTE_ACCESS
+    roc-permissions:
+      - CONNECT
+      - EXECUTE
+      - UPLOAD
+      - DOWNLOAD
+
+  AUDITOR:
+    description: Auditor
+    permissions:
+      - AUDIT
+    roc-permissions:
+      - VIEW_AUDIT
+      - VIEW_SESSIONS
+      - EXPORT_AUDIT
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW
+    roc-permissions:
+      - VIEW_SESSIONS
+
+users:
+  admin:
+    roles: [ADMIN]
+    password: admin123
+  
+  user:
+    roles: [REMOTE_USER]
+    password: user123
+  
+  auditor:
+    roles: [AUDITOR]
+    password: auditor123
+
+api-keys:
+  system:
+    key: ROC_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    active: true
+  
+  service:
+    key: ROC_SERVICE_KEY_2024
+    roles: [REMOTE_USER]
+    active: true

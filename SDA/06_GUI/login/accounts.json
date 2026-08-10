@@ -1,0 +1,76 @@
+﻿{
+  "version": "1.0",
+  "system": "SDA",
+  "accounts": [
+    {
+      "username": "superadmin",
+      "password": "SuperAdmin@123",
+      "full_name": "SDA Super Administrator",
+      "role": "super_admin",
+      "active": true
+    },
+    {
+      "username": "sysadmin",
+      "password": "SysAdmin@123",
+      "full_name": "SDA System Administrator",
+      "role": "system_admin",
+      "active": true
+    },
+    {
+      "username": "secadmin",
+      "password": "SecAdmin@123",
+      "full_name": "SDA Security Administrator",
+      "role": "security_admin",
+      "active": true
+    },
+    {
+      "username": "dba",
+      "password": "DBA@123",
+      "full_name": "SDA Database Administrator",
+      "role": "dba",
+      "active": true
+    },
+    {
+      "username": "opsmanager",
+      "password": "OpsManager@123",
+      "full_name": "SDA Operations Manager",
+      "role": "operations_manager",
+      "active": true
+    },
+    {
+      "username": "teamleader",
+      "password": "TeamLeader@123",
+      "full_name": "SDA Team Leader",
+      "role": "team_leader",
+      "active": true
+    },
+    {
+      "username": "analyst",
+      "password": "Analyst@123",
+      "full_name": "SDA Data Analyst",
+      "role": "analyst",
+      "active": true
+    },
+    {
+      "username": "operator",
+      "password": "Operator@123",
+      "full_name": "SDA System Operator",
+      "role": "operator",
+      "active": true
+    },
+    {
+      "username": "user",
+      "password": "User@123",
+      "full_name": "SDA Standard User",
+      "role": "user",
+      "active": true
+    },
+    {
+      "username": "guest",
+      "password": "Guest@123",
+      "full_name": "SDA Guest",
+      "role": "guest",
+      "active": true
+    }
+  ]
+}

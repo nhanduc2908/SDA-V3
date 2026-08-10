@@ -1,0 +1,24 @@
+2026-08-08 17:30:05,242 - __main__ - INFO - ============================================================
+2026-08-08 17:30:05,242 - __main__ - INFO - KHOI DONG HE THONG SDA
+2026-08-08 17:30:05,242 - __main__ - INFO - ============================================================
+2026-08-08 17:30:05,243 - __main__ - INFO - Thu muc: F:\SOCV3\SDA
+2026-08-08 17:30:05,243 - __main__ - INFO - Python: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+2026-08-08 17:30:05,243 - __main__ - INFO - Log: F:\SOCV3\SDA\logs\sda_20260808_173005.log
+2026-08-08 17:30:05,243 - __main__ - INFO - Kiem tra file cau hinh...
+2026-08-08 17:30:05,256 - __main__ - INFO - Tat ca file cau hinh da san sang
+2026-08-08 17:30:05,258 - __main__ - INFO - Kiem tra PyQt5...
+2026-08-08 17:30:05,301 - __main__ - INFO - PyQt5 OK
+2026-08-08 17:30:05,601 - matplotlib - DEBUG - matplotlib data path: C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\matplotlib\mpl-data
+2026-08-08 17:30:05,608 - matplotlib - DEBUG - CONFIGDIR=C:\Users\Admin\.matplotlib
+2026-08-08 17:30:05,609 - matplotlib - DEBUG - interactive is False
+2026-08-08 17:30:05,611 - matplotlib - DEBUG - platform is win32
+2026-08-08 17:30:05,644 - matplotlib - DEBUG - CACHEDIR=C:\Users\Admin\.matplotlib
+2026-08-08 17:30:05,649 - matplotlib.font_manager - DEBUG - Using fontManager instance from C:\Users\Admin\.matplotlib\fontlist-v3.11.0.json
+2026-08-08 17:30:06,515 - __main__ - INFO - He thong da khoi dong thanh cong!
+2026-08-08 17:30:11,583 - __main__ - INFO - Dang nhap: Demo Super Admin (super_admin)
+2026-08-08 17:30:11,611 - nlp_engine - INFO - NLP Engine initialized
+2026-08-08 17:30:11,611 - sentiment_analyzer - INFO - SentimentAnalyzer initialized
+2026-08-08 17:30:11,611 - entity_extractor - INFO - EntityExtractor initialized
+2026-08-08 17:30:11,612 - summarization - INFO - Summarization initialized
+2026-08-08 17:30:11,612 - trend_analyzer - INFO - TrendAnalyzer initialized
+2026-08-08 17:30:11,612 - anomaly_detector - INFO - AnomalyDetector initialized

@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Báo cáo — {{ app_name }}{% endblock %}
+{% block page_title %}📄 Báo cáo{% endblock %}
+
+{% block content %}
+<div class="grid grid-2">
+    <div class="card">
+        <div class="card-title">Tạo báo cáo</div>
+        <div class="form-group">
+            <label for="report-type">Loại báo cáo</label>
+            <select id="report-type">
+                <option value="summary">Báo cáo tổng hợp</option>
+                <option value="systems">Báo cáo hệ thống</option>
+                <option value="users">Báo cáo người dùng</option>
+                <option value="performance">Báo cáo hiệu năng</option>
+            </select>
+        </div>
+        <button class="btn btn-primary" onclick="generateReport()">Tạo báo cáo</button>
+    </div>
+
+    <div class="card">
+        <div class="card-title">Xuất dữ liệu</div>
+        <p style="color:var(--text-secondary); margin-bottom:15px;">
+            Xuất danh sách 44 hệ thống SDA ra file CSV để phân tích hoặc lưu trữ.
+        </p>
+        <button class="btn btn-success" onclick="API.downloadCSV()">⬇️ Xuất CSV</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-title">Báo cáo gần đây</div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Loại</th>
+                    <th>Tiêu đề</th>
+                    <th>Thời gian tạo</th>
+                    <th>Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="5" style="text-align:center; color:var(--text-muted)">
+                        Chưa có báo cáo nào được tạo trong phiên này
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

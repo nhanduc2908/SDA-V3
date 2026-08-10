@@ -1,0 +1,53 @@
+﻿# ============================================
+# Default Users Configuration
+# ============================================
+
+users:
+  admin:
+    username: admin
+    password: admin123
+    email: admin@soc.com
+    fullName: System Administrator
+    roles: [ADMIN]
+    enabled: true
+    force-password-change: true
+    
+  manager:
+    username: manager
+    password: manager123
+    email: manager@soc.com
+    fullName: Manager
+    roles: [MANAGER]
+    enabled: true
+    force-password-change: true
+    
+  user:
+    username: user
+    password: user123
+    email: user@soc.com
+    fullName: Regular User
+    roles: [USER]
+    enabled: true
+    force-password-change: true
+
+  viewer:
+    username: viewer
+    password: viewer123
+    email: viewer@soc.com
+    fullName: Viewer
+    roles: [VIEWER]
+    enabled: true
+    force-password-change: true
+
+api-keys:
+  system:
+    key: ADMIN_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    enabled: true
+    expiry: 2025-12-31
+  
+  service:
+    key: ADMIN_SERVICE_KEY_2024
+    roles: [MANAGER, USER]
+    enabled: true
+    expiry: 2025-12-31

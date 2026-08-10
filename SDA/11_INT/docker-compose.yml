@@ -1,0 +1,56 @@
+﻿version: '3.8'
+
+services:
+  int-service:
+    build: .
+    container_name: int-integration
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=int_db
+      - DB_USERNAME=int_user
+      - DB_PASSWORD=int_password
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./config:/app/config
+    networks:
+      - int-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: int-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: int_db
+      MYSQL_USER: int_user
+      MYSQL_PASSWORD: int_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - int-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.0-alpine
+    container_name: int-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./backup/redis:/data
+    networks:
+      - int-network
+    restart: unless-stopped
+
+networks:
+  int-network:
+    driver: bridge

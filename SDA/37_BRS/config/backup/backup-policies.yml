@@ -1,0 +1,86 @@
+﻿# ============================================
+# Backup Policies
+# ============================================
+
+policies:
+  - id: policy-001
+    name: Production Backup
+    description: Full backup for production systems
+    enabled: true
+    type: FULL
+    schedule: 0 0 2 * * *
+    retention-days: 30
+    compression: true
+    encryption: true
+    storage: LOCAL
+    priority: HIGH
+    included:
+      - /data/production
+      - /data/database
+      - /data/config
+    excluded:
+      - /data/temp
+      - /data/cache
+
+  - id: policy-002
+    name: Incremental Backup
+    description: Incremental backup for production
+    enabled: true
+    type: INCREMENTAL
+    schedule: 0 0 */6 * * *
+    retention-days: 7
+    compression: true
+    encryption: true
+    storage: LOCAL
+    priority: MEDIUM
+    included:
+      - /data/production
+      - /data/database
+    excluded:
+      - /data/temp
+
+  - id: policy-003
+    name: Database Backup
+    description: Database-specific backup
+    enabled: true
+    type: FULL
+    schedule: 0 0 1 * * *
+    retention-days: 15
+    compression: true
+    encryption: true
+    storage: NETWORK
+    priority: HIGH
+    database: true
+    included:
+      - mysql://localhost:3306/soc_db
+      - postgresql://localhost:5432/analytics
+
+  - id: policy-004
+    name: Archive Backup
+    description: Long-term archive backup
+    enabled: true
+    type: FULL
+    schedule: 0 0 1 1 * *
+    retention-days: 365
+    compression: true
+    encryption: true
+    storage: CLOUD
+    priority: LOW
+    included:
+      - /data/archive
+      - /data/history
+
+  - id: policy-005
+    name: Config Backup
+    description: System configuration backup
+    enabled: true
+    type: FULL
+    schedule: 0 0 */12 * * *
+    retention-days: 90
+    compression: true
+    encryption: true
+    storage: LOCAL
+    priority: HIGH
+    included:
+      - /etc/config
+      - /opt/app/config

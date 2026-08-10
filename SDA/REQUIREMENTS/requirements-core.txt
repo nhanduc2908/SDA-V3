@@ -1,0 +1,2 @@
+# Dependencies cho 01_CORE
+# Thường dùng thư viện chuẩn của Python; bổ sung khi cần.

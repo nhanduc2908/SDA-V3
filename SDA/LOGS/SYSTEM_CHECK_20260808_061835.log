@@ -1,0 +1,116 @@
+﻿[2026-08-08 06:18:35] [INFO] ================================================
+[2026-08-08 06:18:35] [INFO] KIỂM TRA HỆ THỐNG SDA
+[2026-08-08 06:18:35] [INFO] ================================================
+[2026-08-08 06:18:35] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 06:18:35] [INFO] 
+--- 1. KIỂM TRA FILE CẤU HÌNH ---
+[2026-08-08 06:18:37] [PASS] PASS File requirements : requirements.txt (0 bytes)
+[2026-08-08 06:18:37] [PASS] PASS File run : run.py (434 bytes)
+[2026-08-08 06:18:37] [PASS] PASS File cau hinh HUB : 10_HUB\configs\config.json (258 bytes)
+[2026-08-08 06:18:37] [PASS] PASS File main : main.py (1675 bytes)
+[2026-08-08 06:18:37] [PASS] PASS File cau hinh environment : .env (0 bytes)
+[2026-08-08 06:18:37] [PASS] PASS File setup : setup.py (0 bytes)
+[2026-08-08 06:18:37] [ERROR] THIEU: File __init__ main - __init__.py
+[2026-08-08 06:18:37] [ERROR] THIEU: File cau hinh chinh - config.json
+[2026-08-08 06:18:37] [PASS] PASS File cau hinh EXIM : 28_EXIM\config\config.json (432 bytes)
+[2026-08-08 06:18:37] [INFO] 
+--- 2. KIỂM TRA MODULES CHINH ---
+[2026-08-08 06:18:37] [PASS] PASS Module: 04_SHARED (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 05_CONFIG (co __init__.py)
+[2026-08-08 06:18:37] [WARN] WARN Module: 06_GUI (thieu __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 10_HUB (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 11_INT (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 12_PLUGINS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 14_SOC (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 15_SECURITY (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 16_UMS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 17_AMS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 18_AUD (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 19_LOG (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 20_DBADC (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 21_SDAIS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 22_ANALYTICS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 23_SEARCH (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 24_DMS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 25_FMS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 26_KMS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 27_RMS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 28_EXIM (co __init__.py)
+[2026-08-08 06:18:37] [WARN] WARN Module: 29_WFS (thieu __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 30_TASK (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 31_SCHEDULER (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 32_QUEUE (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 39_DEPLOY (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 40_TRANSLATION (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 41_PAYMENT (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 42_TESTS (co __init__.py)
+[2026-08-08 06:18:37] [PASS] PASS Module: 44_SCRIPTS (co __init__.py)
+[2026-08-08 06:18:37] [INFO] 
+--- 3. KIEM TRA FILE PYTHON BI LOI ---
+[2026-08-08 06:18:38] [PASS] PASS Khong co file Python bi loi
+[2026-08-08 06:18:38] [INFO] 
+--- 4. KIEM TRA DEPENDENCIES ---
+[2026-08-08 06:18:38] [PASS] PASS requirements.txt co 0 packages
+[2026-08-08 06:18:38] [WARN] WARN   flask khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   django khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   fastapi khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   sqlalchemy khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   pandas khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   numpy khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   requests khong co trong requirements
+[2026-08-08 06:18:38] [WARN] WARN   pyyaml khong co trong requirements
+[2026-08-08 06:18:38] [INFO] 
+--- 5. KIEM TRA FILE DAC BIET ---
+[2026-08-08 06:18:38] [WARN] WARN .env chua co bien moi truong
+[2026-08-08 06:18:38] [PASS] PASS Thu muc logs ton tai
+[2026-08-08 06:18:38] [WARN] WARN Thu muc uploads chua duoc tao
+[2026-08-08 06:18:38] [INFO] 
+--- 6. KIEM TRA THU MUC QUAN TRONG ---
+[2026-08-08 06:18:38] [ERROR] THIEU: 01_DOCS
+[2026-08-08 06:18:38] [PASS] PASS 02_DATABASE : 25 files
+[2026-08-08 06:18:38] [ERROR] THIEU: 03_SCRIPTS
+[2026-08-08 06:18:38] [ERROR] THIEU: 07_RESOURCES
+[2026-08-08 06:18:38] [ERROR] THIEU: 08_STATIC
+[2026-08-08 06:18:39] [PASS] PASS 09_MOBILE : 18461 files
+[2026-08-08 06:18:39] [INFO] 
+--- 7. KIEM TRA CAU TRUC DU AN ---
+[2026-08-08 06:18:39] [PASS] PASS File chinh: main.py
+[2026-08-08 06:18:39] [INFO] 
+--- 8. DANH SACH FILE THIEU ---
+[2026-08-08 06:18:39] [ERROR] THIEU 6 file:
+[2026-08-08 06:18:39] [ERROR]   - __init__.py
+[2026-08-08 06:18:39] [ERROR]   - config.json
+[2026-08-08 06:18:39] [ERROR]   - 01_DOCS
+[2026-08-08 06:18:39] [ERROR]   - 03_SCRIPTS
+[2026-08-08 06:18:39] [ERROR]   - 07_RESOURCES
+[2026-08-08 06:18:39] [ERROR]   - 08_STATIC
+[2026-08-08 06:18:39] [INFO] 
+--- 9. KHUYEN NGHI ---
+[2026-08-08 06:18:40] [WARN] Can tao cac file thieu:
+[2026-08-08 06:18:40] [WARN]   - Tao file Python: __init__.py
+[2026-08-08 06:18:40] [WARN]   - Tao file JSON: config.json
+[2026-08-08 06:18:40] [WARN]   - Tao: 01_DOCS
+[2026-08-08 06:18:40] [WARN]   - Tao: 03_SCRIPTS
+[2026-08-08 06:18:40] [WARN]   - Tao: 07_RESOURCES
+[2026-08-08 06:18:40] [WARN]   - Tao: 08_STATIC
+[2026-08-08 06:18:40] [WARN] 
+Cac canh bao:
+[2026-08-08 06:18:40] [WARN]   - Module 06_GUI thieu __init__.py
+[2026-08-08 06:18:40] [WARN]   - Module 29_WFS thieu __init__.py
+[2026-08-08 06:18:40] [WARN]   - Package flask khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package django khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package fastapi khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package sqlalchemy khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package pandas khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package numpy khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package requests khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - Package pyyaml khong co trong requirements.txt
+[2026-08-08 06:18:40] [WARN]   - .env chua co bien moi truong
+[2026-08-08 06:18:40] [WARN]   - Thu muc uploads chua duoc tao
+[2026-08-08 06:18:40] [INFO] 
+================================================
+[2026-08-08 06:18:40] [INFO] KET QUA KIEM TRA
+[2026-08-08 06:18:40] [INFO] ================================================
+[2026-08-08 06:18:40] [INFO] File thieu: 6
+[2026-08-08 06:18:40] [INFO] Canh bao: 12
+[2026-08-08 06:18:40] [INFO] Log file: F:\SOCV3\SDA\LOGS\SYSTEM_CHECK_20260808_061835.log

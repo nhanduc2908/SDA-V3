@@ -1,0 +1,50 @@
+﻿[2026-08-08 06:19:30] [INFO] ================================================
+[2026-08-08 06:19:32] [INFO] BAT DAU SUA CAC CANH BAO
+[2026-08-08 06:19:32] [INFO] ================================================
+[2026-08-08 06:19:32] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 06:19:32] [INFO] 
+--- 1. TAO __init__.py CHO MODULE 06_GUI ---
+[2026-08-08 06:19:32] [FIXED] DA TAO: F:\SOCV3\SDA\06_GUI\__init__.py
+[2026-08-08 06:19:32] [INFO] 
+--- 2. TAO __init__.py CHO MODULE 29_WFS ---
+[2026-08-08 06:19:32] [FIXED] DA TAO: F:\SOCV3\SDA\29_WFS\__init__.py
+[2026-08-08 06:19:32] [INFO] 
+--- 3. TAO requirements.txt ---
+[2026-08-08 06:19:32] [FIXED] DA TAO: F:\SOCV3\SDA\requirements.txt
+[2026-08-08 06:19:32] [INFO] 
+--- 4. TAO .env ---
+[2026-08-08 06:19:32] [FIXED] DA TAO: F:\SOCV3\SDA\.env
+[2026-08-08 06:19:32] [INFO] 
+--- 5. TAO THU MUC UPLOADS ---
+[2026-08-08 06:19:32] [FIXED] DA TAO THU MUC: F:\SOCV3\SDA\uploads
+[2026-08-08 06:19:32] [INFO] 
+--- 6. CAI DAT PACKAGE ---
+[2026-08-08 06:19:32] [INFO] Dang cai dat cac package can thiet...
+[2026-08-08 06:19:32] [INFO] Dang cai: flask
+[2026-08-08 06:19:36] [INFO] Dang cai: fastapi
+[2026-08-08 06:19:40] [INFO] Dang cai: django
+[2026-08-08 06:19:59] [INFO] Dang cai: sqlalchemy
+[2026-08-08 06:20:03] [INFO] Dang cai: pandas
+[2026-08-08 06:20:27] [INFO] Dang cai: numpy
+[2026-08-08 06:20:58] [INFO] Dang cai: requests
+[2026-08-08 06:21:01] [INFO] Dang cai: pyyaml
+[2026-08-08 06:21:04] [INFO] Dang cai: python-dotenv
+[2026-08-08 06:21:07] [FIXED] DA CAI DAT CAC PACKAGE
+[2026-08-08 06:21:07] [INFO] 
+--- 7. TAO FILE CAU HINH KHAC ---
+[2026-08-08 06:21:07] [FIXED] DA TAO: F:\SOCV3\SDA\config.json
+[2026-08-08 06:21:07] [INFO] 
+--- 8. TAO FILE LOG ---
+[2026-08-08 06:21:07] [INFO] 
+--- 9. KIEM TRA LAI ---
+[2026-08-08 06:21:07] [PASS] PASS 06_GUI __init__.py
+[2026-08-08 06:21:07] [PASS] PASS 29_WFS __init__.py
+[2026-08-08 06:21:07] [PASS] PASS requirements.txt (714 bytes)
+[2026-08-08 06:21:07] [PASS] PASS .env
+[2026-08-08 06:21:07] [PASS] PASS uploads directory
+[2026-08-08 06:21:07] [INFO] 
+================================================
+[2026-08-08 06:21:07] [INFO] KET THUC SUA CANH BAO
+[2026-08-08 06:21:07] [INFO] ================================================
+[2026-08-08 06:21:07] [INFO] So file da tao/sua: 7
+[2026-08-08 06:21:07] [INFO] Log file: F:\SOCV3\SDA\LOGS\FIX_WARNINGS_20260808_061930.log

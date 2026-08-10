@@ -1,0 +1,14 @@
+{
+    "generated_at": "2026-08-08T04:42:17.097621",
+    "sda_root": "F:\\SOCV3\\SDA",
+    "database": null,
+    "user_table": null,
+    "permission_table": null,
+    "account_count": 0,
+    "ready_count": 0,
+    "blocked_count": 0,
+    "errors": [
+        "Không tìm thấy SQLite database."
+    ],
+    "accounts": []
+}

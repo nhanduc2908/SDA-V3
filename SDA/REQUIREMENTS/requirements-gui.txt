@@ -1,0 +1,3 @@
+# Dependencies cho 06_GUI (Desktop Application — Tkinter)
+tkinter
+pillow

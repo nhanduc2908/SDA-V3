@@ -1,0 +1,66 @@
+﻿# ============================================
+# Security Roles - ADMIN System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    admin-permissions:
+      - VIEW_DASHBOARD
+      - MANAGE_USERS
+      - MANAGE_ROLES
+      - VIEW_REPORTS
+      - CREATE_REPORTS
+      - EXPORT_DATA
+      - CONFIGURE_SYSTEM
+      - VIEW_AUDIT
+      - MANAGE_AUDIT
+      - VIEW_LOGS
+      - MANAGE_LOGS
+      - MANAGE_BACKUP
+      - CONFIGURE_SECURITY
+      - MANAGE_MAINTENANCE
+
+  MANAGER:
+    description: Manager
+    permissions:
+      - MANAGE_USERS
+      - VIEW_REPORTS
+      - CONFIGURE_SYSTEM
+    admin-permissions:
+      - VIEW_DASHBOARD
+      - MANAGE_USERS
+      - VIEW_REPORTS
+      - CREATE_REPORTS
+      - EXPORT_DATA
+      - VIEW_AUDIT
+      - VIEW_LOGS
+
+  USER:
+    description: Regular User
+    permissions:
+      - VIEW_DASHBOARD
+      - VIEW_REPORTS
+    admin-permissions:
+      - VIEW_DASHBOARD
+      - VIEW_REPORTS
+      - EXPORT_DATA
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW_DASHBOARD
+    admin-permissions:
+      - VIEW_DASHBOARD
+
+  AUDITOR:
+    description: Auditor
+    permissions:
+      - VIEW_AUDIT
+    admin-permissions:
+      - VIEW_DASHBOARD
+      - VIEW_AUDIT
+      - VIEW_REPORTS
+      - EXPORT_DATA

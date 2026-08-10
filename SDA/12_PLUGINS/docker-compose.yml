@@ -1,0 +1,57 @@
+﻿version: '3.8'
+
+services:
+  plugins-service:
+    build: .
+    container_name: plugins-system
+    ports:
+      - "8081:8081"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=plugins_db
+      - DB_USERNAME=plugins_user
+      - DB_PASSWORD=plugins_password
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - ./logs:/app/logs
+      - ./plugins:/app/plugins
+      - ./data:/app/data
+      - ./config:/app/config
+    networks:
+      - plugins-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: plugins-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: plugins_db
+      MYSQL_USER: plugins_user
+      MYSQL_PASSWORD: plugins_password
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - plugins-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.0-alpine
+    container_name: plugins-redis
+    ports:
+      - "6380:6379"
+    volumes:
+      - ./backup/redis:/data
+    networks:
+      - plugins-network
+    restart: unless-stopped
+
+networks:
+  plugins-network:
+    driver: bridge

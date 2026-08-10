@@ -1,0 +1,73 @@
+﻿# ============================================
+# Security Roles - NTS System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    nts-permissions:
+      - VIEW_STATUS
+      - CONFIGURE_NTP
+      - CONFIGURE_SERVERS
+      - VIEW_ALERTS
+      - CONFIGURE_ALERTS
+      - VIEW_REPORTS
+      - VIEW_AUDIT
+      - MANAGE_USERS
+      - SYNC_TIME
+      - EXPORT_DATA
+
+  TIME_ADMIN:
+    description: Time Administrator
+    permissions:
+      - MANAGE_TIME
+    nts-permissions:
+      - VIEW_STATUS
+      - CONFIGURE_NTP
+      - CONFIGURE_SERVERS
+      - VIEW_ALERTS
+      - VIEW_REPORTS
+      - SYNC_TIME
+
+  OPERATOR:
+    description: Operator
+    permissions:
+      - MONITOR
+    nts-permissions:
+      - VIEW_STATUS
+      - VIEW_ALERTS
+      - VIEW_REPORTS
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW
+    nts-permissions:
+      - VIEW_STATUS
+      - VIEW_REPORTS
+
+users:
+  admin:
+    roles: [ADMIN]
+    password: admin123
+  
+  time_admin:
+    roles: [TIME_ADMIN]
+    password: time123
+  
+  operator:
+    roles: [OPERATOR]
+    password: operator123
+
+api-keys:
+  system:
+    key: NTS_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    active: true
+  
+  service:
+    key: NTS_SERVICE_KEY_2024
+    roles: [TIME_ADMIN, OPERATOR]
+    active: true

@@ -1,0 +1,68 @@
+﻿# ============================================
+# Security Roles - Cache System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    cache-permissions:
+      - READ
+      - WRITE
+      - DELETE
+      - CLEAR
+      - CONFIGURE
+      - MONITOR
+      - MANAGE
+
+  CACHE_MANAGER:
+    description: Cache Manager
+    permissions:
+      - MANAGE_CACHE
+    cache-permissions:
+      - READ
+      - WRITE
+      - DELETE
+      - CLEAR
+      - MONITOR
+
+  CACHE_USER:
+    description: Cache User
+    permissions:
+      - USE_CACHE
+    cache-permissions:
+      - READ
+      - WRITE
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW
+    cache-permissions:
+      - READ
+      - MONITOR
+
+users:
+  admin:
+    roles: [ADMIN]
+    password: admin123
+  
+  cache_manager:
+    roles: [CACHE_MANAGER]
+    password: manager123
+  
+  cache_user:
+    roles: [CACHE_USER]
+    password: user123
+
+api-keys:
+  system:
+    key: CACHE_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    active: true
+  
+  service:
+    key: CACHE_SERVICE_KEY_2024
+    roles: [CACHE_MANAGER, CACHE_USER]
+    active: true

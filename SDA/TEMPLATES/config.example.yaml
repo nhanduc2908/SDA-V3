@@ -1,0 +1,26 @@
+# ===== Cấu hình chung cho SDA (template) =====
+# Copy sang thư mục subsystem và chỉnh theo nhu cầu.
+
+app:
+  name: "Enterprise Management System"
+  version: "1.0.0"
+  window_size: "1200x700"
+
+theme:
+  primary: "#2c3e50"
+  secondary: "#3498db"
+  success: "#27ae60"
+  danger: "#e74c3c"
+  warning: "#f39c12"
+
+database:
+  type: "sqlite"
+  path: "data/app.db"
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+
+api:
+  base_url: "http://localhost:8000"
+  timeout: 10

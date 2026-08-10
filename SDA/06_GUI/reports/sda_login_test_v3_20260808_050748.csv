@@ -1,0 +1,93 @@
+﻿category,test,status,username,role,expected,actual,detail
+STRUCTURE,__init__.py,PASS,,,,,F:\SOCV3\SDA\06_GUI\login\__init__.py
+STRUCTURE,auth_handler.py,PASS,,,,,F:\SOCV3\SDA\06_GUI\login\auth_handler.py
+STRUCTURE,login_window.py,PASS,,,,,F:\SOCV3\SDA\06_GUI\login\login_window.py
+STRUCTURE,role_permissions.py,PASS,,,,,F:\SOCV3\SDA\06_GUI\login\role_permissions.py
+STRUCTURE,session_manager.py,PASS,,,,,F:\SOCV3\SDA\06_GUI\login\session_manager.py
+AUTH,AuthHandler class,FAIL,,,,,Class not found
+ROLE,RolePermissions class,PASS,,,,,
+ROLE,10 expected roles,PASS,,,,,Found 10
+ROLE,super_admin level,PASS,,super_admin,10,10,Level=10
+PERMISSION,super_admin permissions,PASS,,super_admin,,,8 permissions
+DASHBOARD,super_admin dashboard,PASS,,super_admin,,,super_admin
+ROLE,system_admin level,PASS,,system_admin,9,9,Level=9
+PERMISSION,system_admin permissions,PASS,,system_admin,,,5 permissions
+DASHBOARD,system_admin dashboard,PASS,,system_admin,,,system_admin
+ROLE,security_admin level,PASS,,security_admin,8,8,Level=8
+PERMISSION,security_admin permissions,PASS,,security_admin,,,5 permissions
+DASHBOARD,security_admin dashboard,PASS,,security_admin,,,security_admin
+ROLE,dba level,PASS,,dba,7,7,Level=7
+PERMISSION,dba permissions,PASS,,dba,,,6 permissions
+DASHBOARD,dba dashboard,PASS,,dba,,,dba
+ROLE,operations_manager level,PASS,,operations_manager,6,6,Level=6
+PERMISSION,operations_manager permissions,PASS,,operations_manager,,,5 permissions
+DASHBOARD,operations_manager dashboard,PASS,,operations_manager,,,operations_manager
+ROLE,team_leader level,PASS,,team_leader,5,5,Level=5
+PERMISSION,team_leader permissions,PASS,,team_leader,,,5 permissions
+DASHBOARD,team_leader dashboard,PASS,,team_leader,,,team_leader
+ROLE,analyst level,PASS,,analyst,4,4,Level=4
+PERMISSION,analyst permissions,PASS,,analyst,,,5 permissions
+DASHBOARD,analyst dashboard,PASS,,analyst,,,analyst
+ROLE,operator level,PASS,,operator,3,3,Level=3
+PERMISSION,operator permissions,PASS,,operator,,,5 permissions
+DASHBOARD,operator dashboard,PASS,,operator,,,operator
+ROLE,user level,PASS,,user,2,2,Level=2
+PERMISSION,user permissions,PASS,,user,,,4 permissions
+DASHBOARD,user dashboard,PASS,,user,,,user
+ROLE,guest level,PASS,,guest,1,1,Level=1
+PERMISSION,guest permissions,PASS,,guest,,,2 permissions
+DASHBOARD,guest dashboard,PASS,,guest,,,guest
+PERMISSION API,get_permissions,PASS,,,,,
+PERMISSION API,has_permission,PASS,,,,,
+PERMISSION API,get_level,PASS,,,,,
+PERMISSION API,get_color,PASS,,,,,
+PERMISSION API,get_dashboard,PASS,,,,,
+PERMISSION API,get_all_roles,PASS,,,,,
+PERMISSION,super_admin permission validation,PASS,,super_admin,,,8 permissions
+PERMISSION,system_admin permission validation,PASS,,system_admin,,,5 permissions
+PERMISSION,security_admin permission validation,PASS,,security_admin,,,5 permissions
+PERMISSION,dba permission validation,PASS,,dba,,,6 permissions
+PERMISSION,operations_manager permission validation,PASS,,operations_manager,,,5 permissions
+PERMISSION,team_leader permission validation,PASS,,team_leader,,,5 permissions
+PERMISSION,analyst permission validation,PASS,,analyst,,,5 permissions
+PERMISSION,operator permission validation,PASS,,operator,,,5 permissions
+PERMISSION,user permission validation,PASS,,user,,,4 permissions
+PERMISSION,guest permission validation,PASS,,guest,,,2 permissions
+SESSION,SessionManager class,PASS,,,,,
+SESSION,SessionManager instance,PASS,,,,,
+SESSION API,create_session,PASS,,,,,
+SESSION API,get_session,WARN,,,,,Method not available
+SESSION API,clear_session,PASS,,,,,
+SESSION API,logout,WARN,,,,,Method not available
+SESSION API,is_authenticated,WARN,,,,,Method not available
+SESSION API,get_current_user,PASS,,,,,
+ACCOUNT,Account for super_admin,WARN,,super_admin,,,No account found
+ACCOUNT,Account for system_admin,WARN,,system_admin,,,No account found
+ACCOUNT,Account for security_admin,WARN,,security_admin,,,No account found
+ACCOUNT,Account for dba,WARN,,dba,,,No account found
+ACCOUNT,Account for operations_manager,WARN,,operations_manager,,,No account found
+ACCOUNT,Account for team_leader,WARN,,team_leader,,,No account found
+ACCOUNT,Account for analyst,WARN,,analyst,,,No account found
+ACCOUNT,Account for operator,WARN,,operator,,,No account found
+ACCOUNT,Account for user,WARN,,user,,,No account found
+ACCOUNT,Account for guest,WARN,,guest,,,No account found
+DASHBOARD,super_admin,PASS,,super_admin,,,F:\SOCV3\SDA\06_GUI\dashboards\super_admin
+DASHBOARD,system_admin,PASS,,system_admin,,,F:\SOCV3\SDA\06_GUI\dashboards\system_admin
+DASHBOARD,security_admin,PASS,,security_admin,,,F:\SOCV3\SDA\06_GUI\dashboards\security_admin
+DASHBOARD,dba,PASS,,dba,,,F:\SOCV3\SDA\06_GUI\dashboards\dba
+DASHBOARD,operations_manager,PASS,,operations_manager,,,F:\SOCV3\SDA\06_GUI\dashboards\operations_manager
+DASHBOARD,team_leader,PASS,,team_leader,,,F:\SOCV3\SDA\06_GUI\dashboards\team_leader
+DASHBOARD,analyst,PASS,,analyst,,,F:\SOCV3\SDA\06_GUI\dashboards\analyst
+DASHBOARD,operator,PASS,,operator,,,F:\SOCV3\SDA\06_GUI\dashboards\operator
+DASHBOARD,user,PASS,,user,,,F:\SOCV3\SDA\06_GUI\dashboards\user
+DASHBOARD,guest,PASS,,guest,,,F:\SOCV3\SDA\06_GUI\dashboards\guest
+LOGIN WINDOW,__init__,PASS,,,,,
+LOGIN WINDOW,setup_ui,FAIL,,,,,Missing
+LOGIN WINDOW,login,PASS,,,,,
+LOGIN WINDOW,clear_fields,FAIL,,,,,Missing
+LOGIN WINDOW,destroy,FAIL,,,,,Missing
+DATABASE,SQLite database,WARN,,,,,Known database paths not found
+COMPILE,auth_handler.py,PASS,,,,,
+COMPILE,login_window.py,PASS,,,,,
+COMPILE,role_permissions.py,PASS,,,,,
+COMPILE,session_manager.py,PASS,,,,,

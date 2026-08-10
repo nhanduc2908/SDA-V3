@@ -1,0 +1,4 @@
+# Dependencies cho 03_API
+fastapi
+uvicorn
+requests

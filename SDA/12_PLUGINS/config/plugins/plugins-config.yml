@@ -1,0 +1,127 @@
+﻿# ============================================
+# PLUGINS - Plugin Configuration
+# ============================================
+
+plugins:
+  # Core Settings
+  name: Plugins System
+  version: 1.0.0
+  enabled: true
+  auto-load: true
+  hot-deploy: true
+  scan-interval: 30000
+  
+  # Directories
+  directories:
+    installed: plugins/installed
+    repository: plugins/repository
+    cache: plugins/cache
+    temp: plugins/temp
+    backup: plugins/backup
+    samples: plugins/samples
+  
+  # Security
+  security:
+    enabled: true
+    sandbox: true
+    permissions:
+      - READ
+      - WRITE
+      - EXECUTE
+      - NETWORK
+      - FILE
+    allow-native: false
+    max-memory: 256MB
+    max-threads: 10
+    blocked-classes:
+      - java.lang.System
+      - java.lang.Runtime
+      - java.lang.ProcessBuilder
+  
+  # Dependency Management
+  dependencies:
+    resolution: true
+    download: true
+    repository: https://plugins.soc.com/repository
+    cache-duration: 86400
+    fallback-repositories:
+      - https://maven.soc.com/plugins
+      - https://plugins-central.soc.com
+  
+  # Versioning
+  versioning:
+    enabled: true
+    strategy: MAJOR_MINOR_PATCH
+    auto-update: false
+    update-check-interval: 86400
+    compatibility-check: true
+  
+  # API
+  api:
+    enabled: true
+    version: v1
+    timeout: 30000
+    rate-limit: 100
+  
+  # Event System
+  events:
+    enabled: true
+    async: true
+    queue-size: 1000
+    thread-pool: 10
+    retry-attempts: 3
+    retry-delay: 1000
+  
+  # Plugin Types
+  types:
+    - name: ADAPTER
+      description: Protocol Adapters
+      enabled: true
+    - name: TRANSFORMER
+      description: Data Transformers
+      enabled: true
+    - name: VALIDATOR
+      description: Data Validators
+      enabled: true
+    - name: CONNECTOR
+      description: System Connectors
+      enabled: true
+    - name: SCHEDULER
+      description: Job Schedulers
+      enabled: true
+    - name: LISTENER
+      description: Event Listeners
+      enabled: true
+    - name: EXTENSION
+      description: System Extensions
+      enabled: true
+
+  # Plugin Market
+  market:
+    enabled: true
+    url: https://plugins.soc.com/market
+    update-interval: 86400
+    local-repository: plugins/repository
+    categories:
+      - Analytics
+      - Integration
+      - Security
+      - Monitoring
+      - UI
+      - Database
+      - Messaging
+    
+  # Lifecycle Hooks
+  lifecycle:
+    on-load:
+      - validate
+      - initialize
+    on-unload:
+      - cleanup
+      - deinitialize
+    on-update:
+      - backup
+      - migrate
+    on-error:
+      - rollback
+      - notify

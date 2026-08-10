@@ -1,0 +1,310 @@
+2026-08-07 07:38:22 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 07:38:23 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:38:27 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:27 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:38:31 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:31 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: user
+2026-08-07 07:38:35 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:39 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:43 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:43 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:38:47 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:47 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:38:51 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:51 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:38:55 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:55 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:38:59 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:38:59 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:03 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:03 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:08 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:08 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:12 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:12 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:16 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:16 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:20 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:20 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:24 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:24 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:28 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:28 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:32 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:32 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:36 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:36 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:40 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:39:40 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:39:40 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:39:40 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:45:25 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 07:45:25 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:45:29 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:29 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:45:33 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:33 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: user
+2026-08-07 07:45:37 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:41 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:45 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:45 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:45:49 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 07:45:49 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:45:49 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:49 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:45:53 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:53 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:45:54 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:54 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:45:58 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:58 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: user
+2026-08-07 07:45:58 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:45:58 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:02 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:02 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:02 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:06 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:06 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:06 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:10 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:10 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:10 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:10 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:14 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:14 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:14 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:14 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:18 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:18 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:18 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:18 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:22 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:22 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:22 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:22 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:26 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:26 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:26 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:26 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:30 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:30 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:31 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:31 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:34 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:34 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:35 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:35 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:38 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:38 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:39 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:39 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:43 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:43 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:43 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:43 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:43 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:43 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:43 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-08-07 07:46:43 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:43 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:43 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-08-07 07:46:43 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:43 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:43 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/login "HTTP/1.1 200 OK"
+2026-08-07 07:46:43 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:43 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:47 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:47 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:47 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:47 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:47 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 07:46:47 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:47 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:51 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:51 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 303 See Other"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/systems "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/systems "HTTP/1.1 303 See Other"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/users "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/logs?limit=10 "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/reports "HTTP/1.1 303 See Other"
+2026-08-07 07:46:51 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:46:51 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:46:51 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/reports/generate "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:46:55 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:55 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:46:59 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:46:59 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:47:03 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:47:03 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:47:07 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:47:07 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:47:07 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:07 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:07 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-08-07 07:47:07 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:07 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:07 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-08-07 07:47:07 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:07 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:07 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/login "HTTP/1.1 200 OK"
+2026-08-07 07:47:07 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:07 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:11 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:47:11 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 07:47:11 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 07:47:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 303 See Other"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/systems "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/systems "HTTP/1.1 303 See Other"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/users "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/logs?limit=10 "HTTP/1.1 401 Unauthorized"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/reports "HTTP/1.1 303 See Other"
+2026-08-07 07:47:15 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 07:47:15 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 07:47:15 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/reports/generate "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:02:45 [INFO] sda :: logging_setup:71 :: Logging configured: level=INFO
+2026-08-07 11:02:45 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:02:49 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:02:49 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:02:53 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:02:53 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: user
+2026-08-07 11:02:58 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:02 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:06 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:06 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:10 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:10 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:14 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:14 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:18 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:18 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:22 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:22 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:26 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:26 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:30 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:30 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:34 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:34 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:38 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:38 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:42 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:42 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:47 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:47 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:51 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:51 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:55 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:55 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:03:59 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:03:59 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:04:03 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:04:03 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:04:03 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:03 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:03 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-08-07 11:04:03 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:03 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:03 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/ "HTTP/1.1 303 See Other"
+2026-08-07 11:04:03 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:03 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:03 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/login "HTTP/1.1 200 OK"
+2026-08-07 11:04:03 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:03 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:07 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:04:07 [INFO] sda.wui.api_client :: api_client:115 :: Đăng nhập demo thành công: admin
+2026-08-07 11:04:07 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-08-07 11:04:07 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:07 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [WARNING] sda.wui.api_client :: api_client:96 :: Không kết nối được API — chuyển sang chế độ demo
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 303 See Other"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/dashboard "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/dashboard "HTTP/1.1 401 Unauthorized"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/systems "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/systems "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/users "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/api/v1/logs?limit=10 "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: GET http://testserver/reports "HTTP/1.1 200 OK"
+2026-08-07 11:04:11 [INFO] sda :: logging_setup:71 :: Logging configured: level=DEBUG
+2026-08-07 11:04:11 [INFO] sda.wui.app :: app:79 :: Web Application SDA đã khởi tạo: SDA Web v1.0.0
+2026-08-07 11:04:11 [INFO] httpx :: _client:1025 :: HTTP Request: POST http://testserver/api/v1/reports/generate "HTTP/1.1 200 OK"

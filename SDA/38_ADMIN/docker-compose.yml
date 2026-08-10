@@ -1,0 +1,44 @@
+﻿version: '3.8'
+
+services:
+  admin-service:
+    build: .
+    container_name: admin-system
+    ports:
+      - "8088:8088"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=admin_db
+      - DB_USERNAME=admin_user
+      - DB_PASSWORD=admin_password
+    depends_on:
+      - db
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./config:/app/config
+    networks:
+      - admin-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: admin-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: admin_db
+      MYSQL_USER: admin_user
+      MYSQL_PASSWORD: admin_password
+    ports:
+      - "3314:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - admin-network
+    restart: unless-stopped
+
+networks:
+  admin-network:
+    driver: bridge

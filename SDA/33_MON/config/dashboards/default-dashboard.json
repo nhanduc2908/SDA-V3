@@ -1,0 +1,71 @@
+﻿{
+  "dashboard": {
+    "title": "System Overview",
+    "description": "Default system monitoring dashboard",
+    "refresh": "30s",
+    "time": {
+      "from": "now-6h",
+      "to": "now"
+    },
+    "panels": [
+      {
+        "id": 1,
+        "type": "graph",
+        "title": "CPU Usage",
+        "metrics": ["system.cpu.usage"],
+        "aggregation": "avg",
+        "interval": "1m",
+        "width": 6,
+        "height": 4
+      },
+      {
+        "id": 2,
+        "type": "graph",
+        "title": "Memory Usage",
+        "metrics": ["system.memory.usage"],
+        "aggregation": "avg",
+        "interval": "1m",
+        "width": 6,
+        "height": 4
+      },
+      {
+        "id": 3,
+        "type": "graph",
+        "title": "Response Time",
+        "metrics": ["application.response-time.avg"],
+        "aggregation": "avg",
+        "interval": "1m",
+        "width": 6,
+        "height": 4
+      },
+      {
+        "id": 4,
+        "type": "stat",
+        "title": "Error Rate",
+        "metrics": ["application.error-rate"],
+        "aggregation": "avg",
+        "width": 3,
+        "height": 2
+      },
+      {
+        "id": 5,
+        "type": "stat",
+        "title": "Active Users",
+        "metrics": ["business.active-users"],
+        "aggregation": "last",
+        "width": 3,
+        "height": 2
+      },
+      {
+        "id": 6,
+        "type": "graph",
+        "title": "Throughput",
+        "metrics": ["application.throughput"],
+        "aggregation": "sum",
+        "interval": "1m",
+        "width": 12,
+        "height": 4
+      }
+    ]
+  }
+}

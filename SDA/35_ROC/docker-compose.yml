@@ -1,0 +1,48 @@
+﻿version: '3.8'
+
+services:
+  roc-service:
+    build: .
+    container_name: roc-system
+    ports:
+      - "8085:8085"
+      - "2222:22"
+      - "3389:3389"
+      - "5900:5900"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=roc_db
+      - DB_USERNAME=roc_user
+      - DB_PASSWORD=roc_password
+    depends_on:
+      - db
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./remote:/app/remote
+      - ./config:/app/config
+    networks:
+      - roc-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: roc-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: roc_db
+      MYSQL_USER: roc_user
+      MYSQL_PASSWORD: roc_password
+    ports:
+      - "3311:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - roc-network
+    restart: unless-stopped
+
+networks:
+  roc-network:
+    driver: bridge

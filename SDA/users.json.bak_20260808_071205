@@ -1,0 +1,262 @@
+{
+    "superadmin":  {
+                       "fullname":  "Super Admin",
+                       "is_demo":  false,
+                       "permissions":  [
+
+                                       ],
+                       "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                       "role":  "super_admin",
+                       "last_login":  null,
+                       "active":  true,
+                       "created":  "2026-08-08T07:09:58",
+                       "email":  "superadmin@sda.com"
+                   },
+    "analyst":  {
+                    "fullname":  "Analyst",
+                    "is_demo":  false,
+                    "permissions":  [
+
+                                    ],
+                    "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                    "role":  "analyst",
+                    "last_login":  null,
+                    "active":  true,
+                    "created":  "2026-08-08T07:09:58",
+                    "email":  "analyst@sda.com"
+                },
+    "operator":  {
+                     "fullname":  "Operator",
+                     "is_demo":  false,
+                     "permissions":  [
+
+                                     ],
+                     "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                     "role":  "operator",
+                     "last_login":  null,
+                     "active":  true,
+                     "created":  "2026-08-08T07:09:58",
+                     "email":  "operator@sda.com"
+                 },
+    "demo_sysadmin":  {
+                          "fullname":  "Demo System Admin",
+                          "is_demo":  true,
+                          "permissions":  [
+
+                                          ],
+                          "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                          "role":  "system_admin",
+                          "last_login":  null,
+                          "active":  true,
+                          "created":  "2026-08-08T07:09:58",
+                          "email":  "demo_sysadmin@sda.com"
+                      },
+    "guest":  {
+                  "fullname":  "Guest",
+                  "is_demo":  false,
+                  "permissions":  [
+
+                                  ],
+                  "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                  "role":  "guest",
+                  "last_login":  null,
+                  "active":  true,
+                  "created":  "2026-08-08T07:09:58",
+                  "email":  "guest@sda.com"
+              },
+    "demo_user":  {
+                      "fullname":  "Demo User",
+                      "is_demo":  true,
+                      "permissions":  [
+
+                                      ],
+                      "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                      "role":  "user",
+                      "last_login":  null,
+                      "active":  true,
+                      "created":  "2026-08-08T07:09:58",
+                      "email":  "demo_user@sda.com"
+                  },
+    "sysadmin":  {
+                     "fullname":  "System Admin",
+                     "is_demo":  false,
+                     "permissions":  [
+
+                                     ],
+                     "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                     "role":  "system_admin",
+                     "last_login":  null,
+                     "active":  true,
+                     "created":  "2026-08-08T07:09:58",
+                     "email":  "sysadmin@sda.com"
+                 },
+    "demo_opsmanager":  {
+                            "fullname":  "Demo Ops Manager",
+                            "is_demo":  true,
+                            "permissions":  [
+
+                                            ],
+                            "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                            "role":  "operations_manager",
+                            "last_login":  null,
+                            "active":  true,
+                            "created":  "2026-08-08T07:09:58",
+                            "email":  "demo_opsmanager@sda.com"
+                        },
+    "demo_analyst":  {
+                         "fullname":  "Demo Analyst",
+                         "is_demo":  true,
+                         "permissions":  [
+
+                                         ],
+                         "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                         "role":  "analyst",
+                         "last_login":  null,
+                         "active":  true,
+                         "created":  "2026-08-08T07:09:58",
+                         "email":  "demo_analyst@sda.com"
+                     },
+    "demo_superadmin":  {
+                            "fullname":  "Demo Super Admin",
+                            "is_demo":  true,
+                            "permissions":  [
+
+                                            ],
+                            "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                            "role":  "super_admin",
+                            "last_login":  null,
+                            "active":  true,
+                            "created":  "2026-08-08T07:09:58",
+                            "email":  "demo_superadmin@sda.com"
+                        },
+    "user":  {
+                 "fullname":  "User",
+                 "is_demo":  false,
+                 "permissions":  [
+
+                                 ],
+                 "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                 "role":  "user",
+                 "last_login":  null,
+                 "active":  true,
+                 "created":  "2026-08-08T07:09:58",
+                 "email":  "user@sda.com"
+             },
+    "dba":  {
+                "fullname":  "DBA",
+                "is_demo":  false,
+                "permissions":  [
+
+                                ],
+                "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                "role":  "dba",
+                "last_login":  null,
+                "active":  true,
+                "created":  "2026-08-08T07:09:58",
+                "email":  "dba@sda.com"
+            },
+    "demo_guest":  {
+                       "fullname":  "Demo Guest",
+                       "is_demo":  true,
+                       "permissions":  [
+
+                                       ],
+                       "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                       "role":  "guest",
+                       "last_login":  null,
+                       "active":  true,
+                       "created":  "2026-08-08T07:09:58",
+                       "email":  "demo_guest@sda.com"
+                   },
+    "demo_dba":  {
+                     "fullname":  "Demo DBA",
+                     "is_demo":  true,
+                     "permissions":  [
+
+                                     ],
+                     "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                     "role":  "dba",
+                     "last_login":  null,
+                     "active":  true,
+                     "created":  "2026-08-08T07:09:58",
+                     "email":  "demo_dba@sda.com"
+                 },
+    "demo_operator":  {
+                          "fullname":  "Demo Operator",
+                          "is_demo":  true,
+                          "permissions":  [
+
+                                          ],
+                          "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                          "role":  "operator",
+                          "last_login":  null,
+                          "active":  true,
+                          "created":  "2026-08-08T07:09:58",
+                          "email":  "demo_operator@sda.com"
+                      },
+    "teamleader":  {
+                       "fullname":  "Team Leader",
+                       "is_demo":  false,
+                       "permissions":  [
+
+                                       ],
+                       "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                       "role":  "team_leader",
+                       "last_login":  null,
+                       "active":  true,
+                       "created":  "2026-08-08T07:09:58",
+                       "email":  "teamleader@sda.com"
+                   },
+    "secadmin":  {
+                     "fullname":  "Security Admin",
+                     "is_demo":  false,
+                     "permissions":  [
+
+                                     ],
+                     "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                     "role":  "security_admin",
+                     "last_login":  null,
+                     "active":  true,
+                     "created":  "2026-08-08T07:09:58",
+                     "email":  "secadmin@sda.com"
+                 },
+    "demo_teamleader":  {
+                            "fullname":  "Demo Team Leader",
+                            "is_demo":  true,
+                            "permissions":  [
+
+                                            ],
+                            "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                            "role":  "team_leader",
+                            "last_login":  null,
+                            "active":  true,
+                            "created":  "2026-08-08T07:09:58",
+                            "email":  "demo_teamleader@sda.com"
+                        },
+    "demo_secadmin":  {
+                          "fullname":  "Demo Security Admin",
+                          "is_demo":  true,
+                          "permissions":  [
+
+                                          ],
+                          "password":  "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+                          "role":  "security_admin",
+                          "last_login":  null,
+                          "active":  true,
+                          "created":  "2026-08-08T07:09:58",
+                          "email":  "demo_secadmin@sda.com"
+                      },
+    "opsmanager":  {
+                       "fullname":  "Ops Manager",
+                       "is_demo":  false,
+                       "permissions":  [
+
+                                       ],
+                       "password":  "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+                       "role":  "operations_manager",
+                       "last_login":  null,
+                       "active":  true,
+                       "created":  "2026-08-08T07:09:58",
+                       "email":  "opsmanager@sda.com"
+                   }
+}

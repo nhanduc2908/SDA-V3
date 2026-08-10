@@ -1,0 +1,82 @@
+﻿# ============================================
+# Security Roles - Monitoring System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    mon-permissions:
+      - VIEW_DASHBOARDS
+      - CONFIGURE_DASHBOARDS
+      - VIEW_METRICS
+      - CONFIGURE_METRICS
+      - VIEW_ALERTS
+      - CONFIGURE_ALERTS
+      - VIEW_REPORTS
+      - CREATE_REPORTS
+      - EXPORT_DATA
+      - MANAGE_USERS
+      - CONFIGURE_SYSTEM
+
+  MONITOR:
+    description: Monitoring User
+    permissions:
+      - VIEW
+    mon-permissions:
+      - VIEW_DASHBOARDS
+      - VIEW_METRICS
+      - VIEW_ALERTS
+      - VIEW_REPORTS
+      - EXPORT_DATA
+
+  ALERT_MANAGER:
+    description: Alert Manager
+    permissions:
+      - MANAGE_ALERTS
+    mon-permissions:
+      - VIEW_DASHBOARDS
+      - VIEW_METRICS
+      - VIEW_ALERTS
+      - CONFIGURE_ALERTS
+      - VIEW_REPORTS
+
+  ANALYST:
+    description: Data Analyst
+    permissions:
+      - ANALYZE
+    mon-permissions:
+      - VIEW_DASHBOARDS
+      - VIEW_METRICS
+      - VIEW_REPORTS
+      - CREATE_REPORTS
+      - EXPORT_DATA
+
+users:
+  admin:
+    roles: [ADMIN]
+    password: admin123
+  
+  monitor:
+    roles: [MONITOR]
+    password: mon123
+  
+  alert_manager:
+    roles: [ALERT_MANAGER]
+    password: alert123
+  
+  analyst:
+    roles: [ANALYST]
+    password: analyst123
+
+api-keys:
+  system:
+    key: MON_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    active: true
+  
+  service:
+    key: MON_SERVICE_KEY_2024
+    roles: [MONITOR, ALERT_MANAGER]
+    active: true

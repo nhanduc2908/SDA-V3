@@ -1,0 +1,357 @@
+﻿# ============================================================
+# main_window.py - Cửa sổ chính sau đăng nhập
+# ============================================================
+
+import os
+import sys
+from PyQt5.QtWidgets import *
+from PyQt5.QtCore import *
+from PyQt5.QtGui import *
+
+class MainWindow(QMainWindow):
+    """Cửa sổ chính của hệ thống SDA"""
+    
+    def __init__(self, user_data=None):
+        super().__init__()
+        self.user_data = user_data or {}
+        self.setWindowTitle("SDA System - Smart Data Analysis")
+        self.setGeometry(100, 100, 1200, 700)
+        
+        self.init_ui()
+        self.init_menu()
+        self.init_statusbar()
+    
+    def init_ui(self):
+        central = QWidget()
+        self.setCentralWidget(central)
+        layout = QVBoxLayout(central)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.setSpacing(0)
+        
+        # Header
+        header = QFrame()
+        header.setFixedHeight(60)
+        header.setStyleSheet("""
+            QFrame {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                    stop:0 #0a192f, stop:1 #172a45);
+                border-bottom: 2px solid #64ffda;
+            }
+        """)
+        header_layout = QHBoxLayout(header)
+        
+        # Title
+        title = QLabel("📊 SDA System")
+        title.setStyleSheet("color: #64ffda; font-size: 22px; font-weight: bold;")
+        header_layout.addWidget(title)
+        
+        header_layout.addStretch()
+        
+        # User info
+        name = self.user_data.get("fullname", "User")
+        role = self.user_data.get("role", "user")
+        
+        user_label = QLabel(f"👤 {name} ({role})")
+        user_label.setStyleSheet("color: #ccd6f6; font-size: 14px;")
+        header_layout.addWidget(user_label)
+        
+        # Logout
+        logout_btn = QPushButton("🚪 Thoát")
+        logout_btn.setStyleSheet("""
+            QPushButton {
+                background: rgba(255,255,255,0.05);
+                color: #8892b0;
+                border: 1px solid #233554;
+                border-radius: 6px;
+                padding: 6px 16px;
+            }
+            QPushButton:hover {
+                background: rgba(255,255,255,0.1);
+                color: #ccd6f6;
+            }
+        """)
+        logout_btn.clicked.connect(self.logout)
+        header_layout.addWidget(logout_btn)
+        
+        layout.addWidget(header)
+        
+        # Content
+        content = QFrame()
+        content.setStyleSheet("background: #0a192f;")
+        content_layout = QHBoxLayout(content)
+        content_layout.setContentsMargins(10, 10, 10, 10)
+        
+        # Sidebar
+        sidebar = QFrame()
+        sidebar.setFixedWidth(200)
+        sidebar.setStyleSheet("""
+            QFrame {
+                background: #112240;
+                border-radius: 10px;
+            }
+        """)
+        sidebar_layout = QVBoxLayout(sidebar)
+        sidebar_layout.setSpacing(5)
+        
+        # Menu items
+        menus = [
+            ("🏠", "Dashboard", "dashboard"),
+            ("📊", "Báo cáo", "reports"),
+            ("👥", "Người dùng", "users"),
+            ("⚙️", "Cài đặt", "settings"),
+            ("❓", "Trợ giúp", "help"),
+        ]
+        
+        self.menu_buttons = []
+        for icon, text, name in menus:
+            btn = QPushButton(f"{icon} {text}")
+            btn.setProperty("menu_name", name)
+            btn.setStyleSheet("""
+                QPushButton {
+                    background: transparent;
+                    color: #8892b0;
+                    border: none;
+                    padding: 12px 15px;
+                    text-align: left;
+                    font-size: 14px;
+                    border-radius: 8px;
+                }
+                QPushButton:hover {
+                    background: rgba(100, 255, 218, 0.1);
+                    color: #ccd6f6;
+                }
+                QPushButton:pressed {
+                    background: rgba(100, 255, 218, 0.2);
+                }
+            """)
+            btn.clicked.connect(lambda checked, n=name: self.menu_clicked(n))
+            sidebar_layout.addWidget(btn)
+            self.menu_buttons.append(btn)
+        
+        sidebar_layout.addStretch()
+        
+        content_layout.addWidget(sidebar)
+        
+        # Main content
+        self.content_area = QStackedWidget()
+        self.content_area.setStyleSheet("""
+            QStackedWidget {
+                background: #0a192f;
+                border-radius: 10px;
+            }
+        """)
+        
+        # Dashboard
+        dashboard = self.create_dashboard()
+        self.content_area.addWidget(dashboard)
+        
+        # Reports
+        reports = self.create_reports()
+        self.content_area.addWidget(reports)
+        
+        # Users
+        users = self.create_users()
+        self.content_area.addWidget(users)
+        
+        # Settings
+        settings = self.create_settings()
+        self.content_area.addWidget(settings)
+        
+        # Help
+        help_page = self.create_help()
+        self.content_area.addWidget(help_page)
+        
+        content_layout.addWidget(self.content_area)
+        layout.addWidget(content)
+    
+    def create_dashboard(self):
+        widget = QWidget()
+        layout = QVBoxLayout(widget)
+        layout.setContentsMargins(20, 20, 20, 20)
+        
+        # Title
+        title = QLabel("📊 Dashboard")
+        title.setStyleSheet("color: #ccd6f6; font-size: 24px; font-weight: bold;")
+        layout.addWidget(title)
+        
+        # Stats
+        stats_layout = QHBoxLayout()
+        stats = [
+            ("📁", "Tổng file", "650", "#64ffda"),
+            ("📊", "Modules", "34", "#f6a8a8"),
+            ("👥", "Người dùng", "3", "#a8d8f6"),
+            ("🔄", "Đang xử lý", "0", "#f6d8a8"),
+        ]
+        
+        for icon, label, value, color in stats:
+            card = QFrame()
+            card.setStyleSheet(f"""
+                QFrame {{
+                    background: #112240;
+                    border-radius: 12px;
+                    padding: 15px;
+                }}
+            """)
+            card_layout = QVBoxLayout(card)
+            
+            icon_label = QLabel(icon)
+            icon_label.setStyleSheet("font-size: 32px;")
+            card_layout.addWidget(icon_label)
+            
+            val_label = QLabel(value)
+            val_label.setStyleSheet(f"color: {color}; font-size: 28px; font-weight: bold;")
+            card_layout.addWidget(val_label)
+            
+            name_label = QLabel(label)
+            name_label.setStyleSheet("color: #8892b0; font-size: 14px;")
+            card_layout.addWidget(name_label)
+            
+            stats_layout.addWidget(card)
+        
+        layout.addLayout(stats_layout)
+        
+        # Info
+        info = QLabel("✅ Hệ thống đang hoạt động bình thường")
+        info.setStyleSheet("color: #64ffda; font-size: 16px; padding: 20px;")
+        layout.addWidget(info)
+        
+        layout.addStretch()
+        return widget
+    
+    def create_reports(self):
+        widget = QWidget()
+        layout = QVBoxLayout(widget)
+        layout.setContentsMargins(20, 20, 20, 20)
+        
+        title = QLabel("📊 Báo cáo")
+        title.setStyleSheet("color: #ccd6f6; font-size: 24px; font-weight: bold;")
+        layout.addWidget(title)
+        
+        info = QLabel("Tính năng đang được phát triển...")
+        info.setStyleSheet("color: #8892b0; font-size: 16px;")
+        layout.addWidget(info)
+        layout.addStretch()
+        return widget
+    
+    def create_users(self):
+        widget = QWidget()
+        layout = QVBoxLayout(widget)
+        layout.setContentsMargins(20, 20, 20, 20)
+        
+        title = QLabel("👥 Quản lý người dùng")
+        title.setStyleSheet("color: #ccd6f6; font-size: 24px; font-weight: bold;")
+        layout.addWidget(title)
+        
+        info = QLabel("Tính năng đang được phát triển...")
+        info.setStyleSheet("color: #8892b0; font-size: 16px;")
+        layout.addWidget(info)
+        layout.addStretch()
+        return widget
+    
+    def create_settings(self):
+        widget = QWidget()
+        layout = QVBoxLayout(widget)
+        layout.setContentsMargins(20, 20, 20, 20)
+        
+        title = QLabel("⚙️ Cài đặt")
+        title.setStyleSheet("color: #ccd6f6; font-size: 24px; font-weight: bold;")
+        layout.addWidget(title)
+        
+        info = QLabel("Tính năng đang được phát triển...")
+        info.setStyleSheet("color: #8892b0; font-size: 16px;")
+        layout.addWidget(info)
+        layout.addStretch()
+        return widget
+    
+    def create_help(self):
+        widget = QWidget()
+        layout = QVBoxLayout(widget)
+        layout.setContentsMargins(20, 20, 20, 20)
+        
+        title = QLabel("❓ Trợ giúp")
+        title.setStyleSheet("color: #ccd6f6; font-size: 24px; font-weight: bold;")
+        layout.addWidget(title)
+        
+        info = QLabel("""
+        SDA System v3.0
+        Hệ thống phân tích dữ liệu thông minh
+        
+        📧 Email: support@sda.com
+        🌐 Website: https://sda.com
+        """)
+        info.setStyleSheet("color: #8892b0; font-size: 14px;")
+        layout.addWidget(info)
+        layout.addStretch()
+        return widget
+    
+    def init_menu(self):
+        menubar = self.menuBar()
+        menubar.setStyleSheet("""
+            QMenuBar {
+                background: #0a192f;
+                color: #8892b0;
+                border-bottom: 1px solid #233554;
+            }
+            QMenuBar::item {
+                padding: 6px 12px;
+            }
+            QMenuBar::item:selected {
+                background: #112240;
+                color: #ccd6f6;
+            }
+        """)
+        
+        # File
+        file_menu = menubar.addMenu("File")
+        file_menu.addAction("Exit", self.close)
+        
+        # View
+        view_menu = menubar.addMenu("View")
+        view_menu.addAction("Dashboard", lambda: self.menu_clicked("dashboard"))
+        view_menu.addAction("Reports", lambda: self.menu_clicked("reports"))
+        
+        # Help
+        help_menu = menubar.addMenu("Help")
+        help_menu.addAction("About", self.show_about)
+    
+    def init_statusbar(self):
+        status = self.statusBar()
+        status.setStyleSheet("""
+            QStatusBar {
+                background: #112240;
+                color: #8892b0;
+                border-top: 1px solid #233554;
+            }
+        """)
+        status.showMessage("Sẵn sàng")
+    
+    def menu_clicked(self, name):
+        index = {"dashboard": 0, "reports": 1, "users": 2, "settings": 3, "help": 4}
+        if name in index:
+            self.content_area.setCurrentIndex(index[name])
+    
+    def logout(self):
+        reply = QMessageBox.question(self, "Xác nhận", 
+            "Bạn có chắc muốn đăng xuất?",
+            QMessageBox.Yes | QMessageBox.No)
+        
+        if reply == QMessageBox.Yes:
+            self.close()
+            # Quay lại login
+            os.execl(sys.executable, sys.executable, *sys.argv)
+    
+    def show_about(self):
+        QMessageBox.about(self, "About SDA",
+            "SDA System v3.0\n"
+            "Smart Data Analysis\n"
+            "© 2026 All Rights Reserved")
+    
+    def closeEvent(self, event):
+        reply = QMessageBox.question(self, "Xác nhận",
+            "Bạn có chắc muốn thoát?",
+            QMessageBox.Yes | QMessageBox.No)
+        
+        if reply == QMessageBox.Yes:
+            event.accept()
+        else:
+            event.ignore()

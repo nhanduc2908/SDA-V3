@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ app_name }}{% endblock %}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+<body data-page="{% block page %}{% endblock %}">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>📊 SDA</h2>
+                <p>Dashboard System</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="/dashboard" class="nav-item {% block nav_dashboard %}{% endblock %}" data-page="dashboard">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-label">Tổng quan</span>
+                </a>
+                <a href="/systems" class="nav-item {% block nav_systems %}{% endblock %}" data-page="systems">
+                    <span class="nav-icon">🖥️</span>
+                    <span class="nav-label">Hệ thống</span>
+                </a>
+                <a href="/alerts" class="nav-item {% block nav_alerts %}{% endblock %}" data-page="alerts">
+                    <span class="nav-icon">⚠️</span>
+                    <span class="nav-label">Cảnh báo</span>
+                </a>
+                <a href="/activity" class="nav-item {% block nav_activity %}{% endblock %}" data-page="activity">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Hoạt động</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <div class="user-name">Quản trị viên</div>
+                        <div class="user-role">Administrator</div>
+                    </div>
+                </div>
+                <button class="logout-btn" id="logout-btn">🚪 Đăng xuất</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="topbar">
+                <h1>{% block page_title %}{% endblock %}</h1>
+                <div class="topbar-right">
+                    <span class="last-updated" id="last-updated"></span>
+                    <button class="refresh-btn" id="refresh-btn">🔄 Làm mới</button>
+                </div>
+            </div>
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

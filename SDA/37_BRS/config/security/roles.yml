@@ -1,0 +1,75 @@
+﻿# ============================================
+# Security Roles - BRS System
+# ============================================
+
+roles:
+  ADMIN:
+    description: System Administrator
+    permissions:
+      - ALL
+    brs-permissions:
+      - CREATE_BACKUP
+      - RESTORE_BACKUP
+      - DELETE_BACKUP
+      - CONFIGURE_POLICY
+      - VIEW_BACKUPS
+      - VIEW_ALERTS
+      - CONFIGURE_ALERTS
+      - VIEW_REPORTS
+      - MANAGE_USERS
+      - EXPORT_DATA
+
+  BACKUP_ADMIN:
+    description: Backup Administrator
+    permissions:
+      - MANAGE_BACKUP
+    brs-permissions:
+      - CREATE_BACKUP
+      - RESTORE_BACKUP
+      - DELETE_BACKUP
+      - CONFIGURE_POLICY
+      - VIEW_BACKUPS
+      - VIEW_ALERTS
+      - VIEW_REPORTS
+
+  OPERATOR:
+    description: Operator
+    permissions:
+      - MONITOR
+    brs-permissions:
+      - VIEW_BACKUPS
+      - VIEW_ALERTS
+      - VIEW_REPORTS
+      - RESTORE_BACKUP
+
+  VIEWER:
+    description: Read-Only Viewer
+    permissions:
+      - VIEW
+    brs-permissions:
+      - VIEW_BACKUPS
+      - VIEW_REPORTS
+
+users:
+  admin:
+    roles: [ADMIN]
+    password: admin123
+  
+  backup_admin:
+    roles: [BACKUP_ADMIN]
+    password: backup123
+  
+  operator:
+    roles: [OPERATOR]
+    password: operator123
+
+api-keys:
+  system:
+    key: BRS_SYSTEM_KEY_2024
+    roles: [ADMIN]
+    active: true
+  
+  service:
+    key: BRS_SERVICE_KEY_2024
+    roles: [BACKUP_ADMIN, OPERATOR]
+    active: true

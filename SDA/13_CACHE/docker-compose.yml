@@ -1,0 +1,72 @@
+﻿version: '3.8'
+
+services:
+  cache-service:
+    build: .
+    container_name: cache-system
+    ports:
+      - "8082:8082"
+      - "6379:6379"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=cache_db
+      - DB_USERNAME=cache_user
+      - DB_PASSWORD=cache_password
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./config:/app/config
+    networks:
+      - cache-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: cache-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: cache_db
+      MYSQL_USER: cache_user
+      MYSQL_PASSWORD: cache_password
+    ports:
+      - "3308:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - cache-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.0-alpine
+    container_name: cache-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./backup/redis:/data
+    networks:
+      - cache-network
+    restart: unless-stopped
+
+  redis-commander:
+    image: rediscommander/redis-commander:latest
+    container_name: cache-redis-commander
+    ports:
+      - "8083:8081"
+    environment:
+      - REDIS_HOSTS=local:redis:6379
+    depends_on:
+      - redis
+    networks:
+      - cache-network
+    restart: unless-stopped
+
+networks:
+  cache-network:
+    driver: bridge

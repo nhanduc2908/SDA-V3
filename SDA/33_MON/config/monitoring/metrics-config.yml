@@ -1,0 +1,83 @@
+﻿# ============================================
+# Metrics Configuration
+# ============================================
+
+metrics:
+  # System Metrics
+  system:
+    cpu:
+      enabled: true
+      interval: 5000
+      thresholds:
+        warning: 70
+        critical: 90
+    
+    memory:
+      enabled: true
+      interval: 5000
+      thresholds:
+        warning: 80
+        critical: 95
+    
+    disk:
+      enabled: true
+      interval: 30000
+      thresholds:
+        warning: 80
+        critical: 95
+    
+    network:
+      enabled: true
+      interval: 10000
+
+  # Application Metrics
+  application:
+    response-time:
+      enabled: true
+      interval: 10000
+      thresholds:
+        warning: 1000
+        critical: 5000
+    
+    error-rate:
+      enabled: true
+      interval: 10000
+      thresholds:
+        warning: 5
+        critical: 10
+    
+    throughput:
+      enabled: true
+      interval: 10000
+
+  # JVM Metrics
+  jvm:
+    heap-memory:
+      enabled: true
+      interval: 10000
+      thresholds:
+        warning: 80
+        critical: 90
+    
+    gc-time:
+      enabled: true
+      interval: 30000
+      thresholds:
+        warning: 10
+        critical: 30
+    
+    threads:
+      enabled: true
+      interval: 10000
+
+  # Custom Metrics
+  custom:
+    business-transactions:
+      enabled: true
+      interval: 30000
+      type: COUNTER
+    
+    active-users:
+      enabled: true
+      interval: 60000
+      type: GAUGE

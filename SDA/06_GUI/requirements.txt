@@ -1,0 +1,10 @@
+﻿tkinter
+pillow
+sqlite3
+pytest
+pyyaml
+requests
+mysql-connector-python
+psycopg2-binary
+redis
+pika

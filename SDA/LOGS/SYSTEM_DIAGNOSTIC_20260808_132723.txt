@@ -1,0 +1,99 @@
+﻿[2026-08-08 13:27:23] [INFO] ========================================
+[2026-08-08 13:27:23] [INFO] KIỂM TRA TOÀN BỘ HỆ THỐNG SDA
+[2026-08-08 13:27:23] [INFO] ========================================
+[2026-08-08 13:27:23] [INFO] Thời gian: 2026-08-08 13:27:23
+[2026-08-08 13:27:23] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 13:27:23] [INFO] 
+--- 1. KIỂM TRA PYTHON ENVIRONMENT ---
+[2026-08-08 13:27:23] [PASS] Python: Python 3.12.10
+[2026-08-08 13:27:23] [PASS] Pip: pip 26.2.1 from C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pip (python 3.12) 
+[2026-08-08 13:27:23] [INFO] 
+--- 2. KIỂM TRA PACKAGES ---
+[2026-08-08 13:27:23] [PASS] PyQt5 : Da cai dat
+[2026-08-08 13:27:25] [PASS] PyQt5-sip : Da cai dat
+[2026-08-08 13:27:25] [PASS] PyQt5-Qt5 : Da cai dat
+[2026-08-08 13:27:25] [INFO] 
+--- 3. KIỂM TRA FILE CẤU HÌNH ---
+[2026-08-08 13:27:25] [PASS] Dependencies : requirements.txt (714 bytes)
+[2026-08-08 13:27:25] [PASS] File khoi dong chinh : main.py (5091 bytes)
+[2026-08-08 13:27:25] [PASS] Cau hinh he thong : config.json (683 bytes)
+[2026-08-08 13:27:25] [PASS] Tai khoan nguoi dung : users.json (13975 bytes)
+[2026-08-08 13:27:25] [INFO] 
+--- 4. KIỂM TRA THƯ MỤC ---
+[2026-08-08 13:27:25] [PASS] gui
+[2026-08-08 13:27:25] [PASS] logs
+[2026-08-08 13:27:25] [PASS] 04_SHARED
+[2026-08-08 13:27:25] [PASS] 05_CONFIG
+[2026-08-08 13:27:25] [PASS] 06_GUI
+[2026-08-08 13:27:25] [PASS] 10_HUB
+[2026-08-08 13:27:25] [PASS] 14_SOC
+[2026-08-08 13:27:25] [PASS] 15_SECURITY
+[2026-08-08 13:27:25] [PASS] 16_UMS
+[2026-08-08 13:27:25] [INFO] 
+--- 5. KIỂM TRA MODULE GUI ---
+[2026-08-08 13:27:25] [PASS] gui\__init__.py (262 bytes)
+[2026-08-08 13:27:25] [PASS] gui\login_window.py (18258 bytes)
+[2026-08-08 13:27:25] [PASS] gui\main_window.py (18333 bytes)
+[2026-08-08 13:27:25] [INFO] 
+--- 6. KIỂM TRA USERS.JSON ---
+[2026-08-08 13:27:25] [PASS] Doc thanh cong: 20 tai khoan
+[2026-08-08 13:27:25] [PASS]   demo_superadmin - super_admin
+[2026-08-08 13:27:25] [PASS]   demo_sysadmin - system_admin
+[2026-08-08 13:27:25] [PASS]   demo_secadmin - security_admin
+[2026-08-08 13:27:25] [PASS]   demo_dba - dba
+[2026-08-08 13:27:25] [PASS]   demo_opsmanager - operations_manager
+[2026-08-08 13:27:25] [PASS]   demo_teamleader - team_leader
+[2026-08-08 13:27:25] [PASS]   demo_analyst - analyst
+[2026-08-08 13:27:25] [PASS]   demo_operator - operator
+[2026-08-08 13:27:25] [PASS]   demo_user - user
+[2026-08-08 13:27:25] [PASS]   demo_guest - guest
+[2026-08-08 13:27:25] [PASS]   demo_superadmin: Password demo123 DUNG
+[2026-08-08 13:27:25] [INFO] 
+--- 7. KIỂM TRA LOGIN WINDOW ---
+[2026-08-08 13:27:26] [PASS]   attempt_login function
+[2026-08-08 13:27:26] [PASS]   demo_login function
+[2026-08-08 13:27:26] [PASS]   utf-8-sig encoding
+[2026-08-08 13:27:26] [PASS]   verify_user function
+[2026-08-08 13:27:26] [PASS]   users.json reading
+[2026-08-08 13:27:26] [PASS]   ROLES definition
+[2026-08-08 13:27:26] [INFO] 
+--- 8. KIỂM TRA MAIN.PY ---
+[2026-08-08 13:27:26] [PASS]   app.exec_
+[2026-08-08 13:27:26] [PASS]   Import MainWindow
+[2026-08-08 13:27:26] [PASS]   QApplication
+[2026-08-08 13:27:26] [PASS]   Import LoginWindow
+[2026-08-08 13:27:26] [PASS]   login_successful.connect
+[2026-08-08 13:27:26] [INFO] 
+--- 9. KIỂM TRA LOGS ---
+[2026-08-08 13:27:26] [PASS] Thu muc logs ton tai - 13 file log
+[2026-08-08 13:27:26] [DEBUG]   Log moi nhat: sda.log (08/08/2026 07:17:02)
+[2026-08-08 13:27:26] [INFO] 
+--- 10. KIỂM TRA PYQT5 IMPORT ---
+[2026-08-08 13:27:26] [PASS] PyQt5 QApplication hoat dong
+[2026-08-08 13:27:26] [INFO] 
+--- 11. KIỂM TRA CỔNG KẾT NỐI ---
+[2026-08-08 13:27:35] [PASS] Cong 8000 trong
+[2026-08-08 13:27:40] [PASS] Cong 8080 trong
+[2026-08-08 13:27:46] [PASS] Cong 5000 trong
+[2026-08-08 13:27:46] [INFO] 
+--- 12. KIỂM TRA FILE BỊ LỖI ENCODING ---
+[2026-08-08 13:27:46] [PASS] Khong co loi encoding
+[2026-08-08 13:27:46] [INFO] 
+========================================
+[2026-08-08 13:27:46] [INFO] KET QUA KIEM TRA
+[2026-08-08 13:27:46] [INFO] ========================================
+[2026-08-08 13:27:46] [PASS] PASS: 50
+[2026-08-08 13:27:46] [WARN] WARN: 0
+[2026-08-08 13:27:46] [ERROR] ERROR: 0
+[2026-08-08 13:27:46] [INFO] 
+--- DANH SACH LOI ---
+[2026-08-08 13:27:46] [PASS] Khong co loi!
+[2026-08-08 13:27:46] [INFO] 
+--- DANH SACH CANH BAO ---
+[2026-08-08 13:27:46] [PASS] Khong co canh bao!
+[2026-08-08 13:27:46] [INFO] 
+--- DANH GIA HE THONG ---
+[2026-08-08 13:27:46] [Green] Diem he thong: 100/100
+[2026-08-08 13:27:46] [Green] Trang thai: XUAT SAC - San sang chay
+[2026-08-08 13:27:46] [INFO] 
+Bao cao: F:\SOCV3\SDA\LOGS\SYSTEM_DIAGNOSTIC_20260808_132723.txt

@@ -1,0 +1,62 @@
+﻿# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# Data
+data/ntp/*
+data/sync/*
+data/alerts/*
+data/reports/*
+data/dashboard/*
+data/temp/*
+!data/ntp/.keep
+!data/sync/.keep
+
+# NTP
+ntp/servers/*
+ntp/config/*
+ntp/logs/*
+!ntp/servers/.keep
+!ntp/config/.keep
+!ntp/logs/.keep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup
+backup/
+*.bak
+
+# Environment
+.env
+*.local.properties
+
+# Certificates
+*.jks
+*.p12
+*.pem
+*.crt
+*.key
+
+# Temporary files
+*.tmp
+*.temp
+*.drift

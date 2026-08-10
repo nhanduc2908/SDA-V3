@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Tổng quan — {{ app_name }}{% endblock %}
+{% block page %}dashboard{% endblock %}
+{% block nav_dashboard %}active{% endblock %}
+{% block page_title %}📈 Tổng quan hệ thống{% endblock %}
+
+{% block content %}
+<!-- KPI Cards -->
+<div class="kpi-grid" id="kpi-grid">
+    <div class="loading">
+        <div class="loading-spinner"></div>
+        <span>Đang tải dữ liệu...</span>
+    </div>
+</div>
+
+<!-- Charts -->
+<div class="chart-grid">
+    <div class="chart-container">
+        <h3>Phân bố trạng thái hệ thống</h3>
+        <canvas class="chart-canvas" id="status-chart" width="400" height="300"></canvas>
+        <div id="status-legend" style="margin-top:10px;"></div>
+    </div>
+    <div class="chart-container">
+        <h3>CPU trung bình theo nhóm</h3>
+        <canvas class="chart-canvas" id="cpu-chart" width="400" height="300"></canvas>
+    </div>
+    <div class="chart-container">
+        <h3>Memory trung bình theo nhóm</h3>
+        <canvas class="chart-canvas" id="memory-chart" width="400" height="300"></canvas>
+    </div>
+    <div class="chart-container">
+        <h3>Thông tin hệ thống</h3>
+        <div style="padding:20px;text-align:center;">
+            <div style="font-size:48px;margin-bottom:15px;">🖥️</div>
+            <div style="font-size:18px;font-weight:600;margin-bottom:10px;">{{ app_name }}</div>
+            <div style="color:var(--text-muted);margin-bottom:5px;">Phiên bản: {{ app_version }}</div>
+            <div style="color:var(--text-muted);margin-bottom:5px;">Tổng số hệ thống: 44</div>
+            <div style="color:var(--text-muted);">Chế độ: Demo / Offline</div>
+        </div>
+    </div>
+</div>
+{% endblock %}

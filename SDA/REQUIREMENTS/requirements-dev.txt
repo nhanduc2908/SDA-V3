@@ -1,0 +1,4 @@
+# Công cụ phát triển
+pytest
+pytest-cov
+mypy

@@ -1,0 +1,10 @@
+﻿\"\"\"
+25_PERMISSION - Permission Service
+Dịch vụ phân quyền
+Version: 1.0.0
+\"\"\"
+
+__version__ = "1.0.0"
+__all__ = []
+
+# TODO: Implement service

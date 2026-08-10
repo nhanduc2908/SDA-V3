@@ -1,0 +1,47 @@
+﻿[2026-08-08 06:14:18] [INFO] ================================================
+[2026-08-08 06:14:18] [INFO] BẮT ĐẦU SỬA NHANH SDA
+[2026-08-08 06:14:18] [INFO] ================================================
+[2026-08-08 06:14:18] [INFO] Root Path: F:\SOCV3\SDA
+[2026-08-08 06:14:18] [INFO] Log File: F:\SOCV3\SDA\LOGS\QUICK_FIX_20260808_061418.log
+[2026-08-08 06:14:18] [INFO] 
+--- 1. SỬA ESCAPED QUOTES ---
+[2026-08-08 06:14:19] [INFO] Tìm thấy 648 Python files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 50 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 100 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 150 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 200 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 250 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 300 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 350 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 400 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 450 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 500 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 550 / 648 files
+[2026-08-08 06:14:19] [INFO] Đã xử lý 600 / 648 files
+[2026-08-08 06:14:19] [INFO] 
+--- 2. SỬA LỖI UNCLOSED PARENTHESES ---
+[2026-08-08 06:14:19] [WARN] Thiếu 1 ngoặc đóng
+[2026-08-08 06:14:19] [FIXED] Đã sửa sda_auto_test_v2.py
+[2026-08-08 06:14:19] [INFO] 
+--- 3. SỬA LỖI JSON ---
+[2026-08-08 06:14:19] [INFO] 
+--- 4. CẬP NHẬT PACKAGE ---
+[2026-08-08 06:14:19] [INFO] Đang kiểm tra numpy...
+[2026-08-08 06:14:21] [ERROR] Lỗi: You cannot call a method on a null-valued expression.
+[2026-08-08 06:14:21] [INFO] 
+--- 5. SỬA NODE_MODULES ---
+[2026-08-08 06:14:21] [INFO] Đang xóa node_modules...
+[2026-08-08 06:15:10] [INFO] Đang xóa package-lock.json...
+[2026-08-08 06:15:10] [INFO] Đang cài lại dependencies...
+[2026-08-08 06:16:03] [FIXED] Đã sửa node_modules
+[2026-08-08 06:16:03] [INFO] 
+--- 6. KIỂM TRA KẾT QUẢ ---
+[2026-08-08 06:16:04] [INFO] Tất cả Python files đã được sửa thành công!
+[2026-08-08 06:16:04] [INFO] 
+================================================
+[2026-08-08 06:16:04] [INFO] KẾT THÚC SỬA NHANH
+[2026-08-08 06:16:04] [INFO] ================================================
+[2026-08-08 06:16:04] [INFO] Số file đã sửa: 2
+[2026-08-08 06:16:04] [INFO] Số file lỗi: 1
+[2026-08-08 06:16:04] [INFO] Thời gian: 
+[2026-08-08 06:16:04] [INFO] Log file: F:\SOCV3\SDA\LOGS\QUICK_FIX_20260808_061418.log

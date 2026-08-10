@@ -1,0 +1,116 @@
+﻿# ============================================
+# ROC - Remote Operations Center Configuration
+# ============================================
+
+roc:
+  name: Remote Operations Center
+  version: 1.0.0
+  
+  # Remote Protocols
+  protocols:
+    - name: SSH
+      enabled: true
+      port: 22
+      timeout: 30000
+      authentication:
+        - password
+        - key
+      compression: true
+    
+    - name: RDP
+      enabled: true
+      port: 3389
+      timeout: 30000
+      security: SSL
+      resolution:
+        width: 1024
+        height: 768
+      color-depth: 24
+    
+    - name: VNC
+      enabled: true
+      port: 5900
+      timeout: 30000
+      encoding: Tight
+      compression: true
+    
+    - name: WebSocket
+      enabled: true
+      timeout: 60000
+      heart-beat: 30000
+
+  # Session Management
+  sessions:
+    enabled: true
+    max-sessions: 100
+    idle-timeout: 3600000
+    session-timeout: 28800000
+    audit: true
+    recording: true
+    recording-format: MP4
+    recording-retention: 30
+    clipboard-redirection: true
+    drive-redirection: false
+
+  # Authentication
+  authentication:
+    enabled: true
+    methods:
+      - LOCAL
+      - LDAP
+      - OAUTH2
+      - SAML
+    mfa:
+      enabled: false
+      methods:
+        - TOTP
+        - SMS
+        - EMAIL
+    password-policy:
+      min-length: 8
+      require-uppercase: true
+      require-lowercase: true
+      require-numbers: true
+      require-special: true
+
+  # Auditing
+  auditing:
+    enabled: true
+    log-all-commands: true
+    log-file-transfers: true
+    log-sessions: true
+    retention-days: 90
+    export-enabled: true
+
+  # Remote Scripts
+  scripts:
+    enabled: true
+    directory: remote/scripts
+    timeout: 60000
+    max-output: 10485760
+    allowed-languages:
+      - shell
+      - python
+      - perl
+      - powershell
+
+  # Access Control
+  access-control:
+    enabled: true
+    ip-restriction: false
+    time-based: false
+    approval-required: false
+    session-timeout: 3600000
+
+  # Notifications
+  notifications:
+    enabled: true
+    channels:
+      - EMAIL
+      - SLACK
+      - PUSH
+    templates:
+      - session-start
+      - session-end
+      - session-timeout
+      - security-alert

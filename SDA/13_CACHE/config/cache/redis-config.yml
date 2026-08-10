@@ -1,0 +1,58 @@
+﻿# ============================================
+# Redis Configuration for Distributed Cache
+# ============================================
+
+redis:
+  # Connection Settings
+  host: localhost
+  port: 6379
+  password: 
+  database: 0
+  ssl: false
+  timeout: 5000
+  
+  # Pool Settings
+  pool:
+    max-active: 50
+    max-idle: 10
+    min-idle: 5
+    max-wait: 3000
+  
+  # Sentinel (High Availability)
+  sentinel:
+    enabled: false
+    master: mymaster
+    nodes:
+      - host: sentinel1
+        port: 26379
+      - host: sentinel2
+        port: 26379
+  
+  # Cluster
+  cluster:
+    enabled: false
+    nodes:
+      - host: redis1
+        port: 6379
+      - host: redis2
+        port: 6379
+  
+  # Performance
+  performance:
+    pipeline: true
+    batch-size: 100
+    response-timeout: 3000
+  
+  # Cache Settings
+  cache:
+    default-ttl: 3600
+    default-max-size: 100000
+    eviction-policy: LRU
+    key-prefix: cache:
+    value-compression: true
+  
+  # Monitoring
+  monitoring:
+    enabled: true
+    slow-log-threshold: 100
+    slow-log-max-length: 128

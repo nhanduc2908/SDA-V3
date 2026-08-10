@@ -1,0 +1,63 @@
+﻿# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# Data
+data/metrics/*
+data/alerts/*
+data/reports/*
+data/dashboard/*
+data/temp/*
+!data/metrics/.keep
+!data/alerts/.keep
+!data/reports/.keep
+
+# Dashboards
+dashboards/custom/*
+!dashboards/custom/.keep
+
+# Reports
+reports/export/*
+!reports/export/.keep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup
+backup/
+*.bak
+
+# Environment
+.env
+*.local.properties
+
+# Certificates
+*.jks
+*.p12
+*.pem
+*.crt
+*.key
+certificates/
+keystore/
+
+# Temporary files
+*.tmp
+*.temp

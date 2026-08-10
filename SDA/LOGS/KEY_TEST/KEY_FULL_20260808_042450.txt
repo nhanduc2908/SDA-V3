@@ -1,0 +1,57 @@
+
+================================================================================
+    SDA KEY - FULL 44 SYSTEM SCANNER v2.0
+================================================================================
+ROOT      : F:\SOCV3\SDA
+TIMESTAMP : 2026-08-08 04:24:51.094525
+SYSTEM    : Windows 11
+PYTHON    : 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+================================================================================
+[OK    ] SDA ROOT                       F:\SOCV3\SDA
+
+================================================================================
+ 1. FULL 44 SYSTEM SCAN
+================================================================================
+[OK    ] 02_DATABASE                    files=18 py=9 js=0
+[OK    ] 10_HUB                         files=13 py=11 js=0
+[OK    ] 03_API                         files=24 py=11 js=0
+[OK    ] 01_CORE                        files=30 py=16 js=0
+[OK    ] 13_CACHE                       files=29 py=0 js=0
+[OK    ] 11_INT                         files=38 py=9 js=0
+[OK    ] 04_SHARED                      files=22 py=22 js=0
+[OK    ] 16_UMS                         files=13 py=13 js=0
+[OK    ] 08_DASHBOARD                   files=67 py=26 js=1
+[OK    ] 05_CONFIG                      files=17 py=15 js=0
+[OK    ] 14_SOC                         files=15 py=15 js=0
+[OK    ] 12_PLUGINS                     files=38 py=9 js=0
+[OK    ] 20_DBADC                       files=15 py=15 js=0
+[OK    ] 07_WUI                         files=66 py=26 js=1
+[OK    ] 15_SECURITY                    files=15 py=15 js=0
+[OK    ] 18_AUD                         files=13 py=13 js=0
+[OK    ] 25_FMS                         files=20 py=20 js=0
+[OK    ] 24_DMS                         files=19 py=19 js=0
+[OK    ] 23_SEARCH                      files=21 py=21 js=0
+[OK    ] 26_KMS                         files=14 py=14 js=0
+[OK    ] 29_WFS                         files=11 py=11 js=0
+[OK    ] 30_TASK                        files=12 py=12 js=0
+[OK    ] 19_LOG                         files=13 py=13 js=0
+[OK    ] 32_QUEUE                       files=12 py=12 js=0
+[OK    ] 31_SCHEDULER                   files=12 py=12 js=0
+[OK    ] 17_AMS                         files=14 py=14 js=0
+[OK    ] 22_ANALYTICS                   files=18 py=18 js=0
+[OK    ] 28_EXIM                        files=13 py=11 js=0
+[OK    ] 34_NOC                         files=12 py=0 js=0
+[OK    ] 27_RMS                         files=48 py=44 js=0
+[OK    ] 35_ROC                         files=26 py=0 js=0
+[OK    ] 33_MON                         files=32 py=0 js=0
+[OK    ] 36_NTS                         files=27 py=0 js=0
+[OK    ] 41_PAYMENT                     files=15 py=15 js=0
+[OK    ] 42_TESTS                       files=16 py=16 js=0
+[OK    ] 38_ADMIN                       files=27 py=0 js=0
+[OK    ] 43_DOCS                        files=2 py=0 js=0
+[OK    ] 37_BRS                         files=27 py=0 js=0
+[OK    ] 39_DEPLOY                      files=19 py=15 js=0
+[OK    ] 40_TRANSLATION                 files=24 py=24 js=0
+[OK    ] 21_SDAIS                       files=16 py=16 js=0
+[OK    ] 06_GUI                         files=109 py=81 js=0
+[OK    ] 44_SCRIPTS                     files=9 py=8 js=0

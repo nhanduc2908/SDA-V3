@@ -1,0 +1,14 @@
+﻿version: '3.8'
+
+services:
+  noc-service:
+    build: .
+    container_name: noc-system
+    ports:
+      - "8084:8084"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    restart: unless-stopped

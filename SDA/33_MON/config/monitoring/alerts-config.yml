@@ -1,0 +1,126 @@
+﻿# ============================================
+# Alerts Configuration
+# ============================================
+
+alerts:
+  # Alert Rules
+  rules:
+    - name: high-cpu-usage
+      description: CPU usage is above threshold
+      severity: WARNING
+      condition: cpu_usage > 80
+      duration: 60000
+      interval: 30000
+      actions:
+        - email
+        - slack
+        - webhook
+      enabled: true
+    
+    - name: critical-cpu-usage
+      description: CPU usage is critical
+      severity: CRITICAL
+      condition: cpu_usage > 95
+      duration: 30000
+      interval: 10000
+      actions:
+        - email
+        - slack
+        - webhook
+        - sms
+      enabled: true
+    
+    - name: high-memory-usage
+      description: Memory usage is above threshold
+      severity: WARNING
+      condition: memory_usage > 80
+      duration: 60000
+      interval: 30000
+      actions:
+        - email
+        - slack
+      enabled: true
+    
+    - name: critical-memory-usage
+      description: Memory usage is critical
+      severity: CRITICAL
+      condition: memory_usage > 95
+      duration: 30000
+      interval: 10000
+      actions:
+        - email
+        - slack
+        - webhook
+      enabled: true
+    
+    - name: high-response-time
+      description: Response time is above threshold
+      severity: WARNING
+      condition: response_time_avg > 1000
+      duration: 60000
+      interval: 30000
+      actions:
+        - email
+      enabled: true
+    
+    - name: critical-error-rate
+      description: Error rate is critical
+      severity: CRITICAL
+      condition: error_rate > 10
+      duration: 30000
+      interval: 10000
+      actions:
+        - email
+        - slack
+        - sms
+      enabled: true
+    
+    - name: service-down
+      description: Service is down
+      severity: CRITICAL
+      condition: service_status == DOWN
+      duration: 0
+      interval: 5000
+      actions:
+        - email
+        - slack
+        - sms
+        - webhook
+      enabled: true
+
+  # Alert Groups
+  groups:
+    - name: system-alerts
+      rules:
+        - high-cpu-usage
+        - critical-cpu-usage
+        - high-memory-usage
+        - critical-memory-usage
+    
+    - name: application-alerts
+      rules:
+        - high-response-time
+        - critical-error-rate
+        - service-down
+
+  # Alert Actions
+  actions:
+    email:
+      recipients:
+        - admin@soc.com
+        - team@soc.com
+      subject-prefix: "[ALERT]"
+    
+    slack:
+      webhook-url: https://hooks.slack.com/services/xxx/yyy/zzz
+      channel: #alerts
+      username: MonitorBot
+    
+    webhook:
+      url: http://localhost:8080/api/alerts/webhook
+      method: POST
+    
+    sms:
+      phone-numbers:
+        - +1234567890
+      provider: TWILIO

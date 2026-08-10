@@ -1,0 +1,2 @@
+# Dependencies cho 02_DATABASE
+sqlite3

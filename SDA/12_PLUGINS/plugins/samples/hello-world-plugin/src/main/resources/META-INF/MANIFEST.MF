@@ -1,0 +1,7 @@
+﻿Manifest-Version: 1.0
+Plugin-Id: hello-world-plugin
+Plugin-Class: com.soc.v3.plugins.samples.HelloWorldPlugin
+Plugin-Version: 1.0.0
+Plugin-Provider: SOC V3
+Plugin-Dependencies: 
+Plugin-Requires: 

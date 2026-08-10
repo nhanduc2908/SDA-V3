@@ -1,0 +1,45 @@
+﻿version: '3.8'
+
+services:
+  brs-service:
+    build: .
+    container_name: brs-system
+    ports:
+      - "8087:8087"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_NAME=brs_db
+      - DB_USERNAME=brs_user
+      - DB_PASSWORD=brs_password
+    depends_on:
+      - db
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./backup:/app/backup
+      - ./config:/app/config
+    networks:
+      - brs-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: brs-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: brs_db
+      MYSQL_USER: brs_user
+      MYSQL_PASSWORD: brs_password
+    ports:
+      - "3313:3306"
+    volumes:
+      - ./backup/mysql:/var/lib/mysql
+    networks:
+      - brs-network
+    restart: unless-stopped
+
+networks:
+  brs-network:
+    driver: bridge

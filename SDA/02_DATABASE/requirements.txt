@@ -1,0 +1,4 @@
+# Database System - Dependencies
+# Hệ thống lưu trữ dữ liệu local (KHÔNG dùng CSDL)
+
+pyyaml>=6.0

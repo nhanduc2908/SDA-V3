@@ -1,0 +1,11 @@
+2026-08-08 13:36:07,746 - __main__ - INFO - ============================================================
+2026-08-08 13:36:07,746 - __main__ - INFO - 🚀 KHỞI ĐỘNG HỆ THỐNG SDA
+2026-08-08 13:36:07,746 - __main__ - INFO - ============================================================
+2026-08-08 13:36:07,747 - __main__ - INFO - 📂 Thư mục: F:\SOCV3
+2026-08-08 13:36:07,747 - __main__ - INFO - 🐍 Python: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+2026-08-08 13:36:07,747 - __main__ - INFO - 📝 Log: logs\sda_20260808_133607.log
+2026-08-08 13:36:07,747 - __main__ - INFO - 🔍 Kiểm tra file cấu hình...
+2026-08-08 13:36:07,747 - __main__ - WARNING - Thiếu các file: ['users.json', 'config.json', 'gui/__init__.py', 'gui/login_window.py', 'gui/main_window.py']
+2026-08-08 13:36:10,687 - __main__ - INFO - 🔍 Kiểm tra PyQt5...
+2026-08-08 13:36:10,736 - __main__ - INFO - ✅ PyQt5 OK
+2026-08-08 13:36:11,295 - __main__ - INFO - ✅ Hệ thống đã khởi động thành công!

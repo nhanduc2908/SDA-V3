@@ -1,0 +1,111 @@
+﻿================================================================
+SDA STRUCTURE REPORT
+Generated: 08/08/2026 17:03:06
+================================================================
+
+Current Path: F:\SOCV3
+SDA Path: .\SDA
+SDA Exists: YES
+
+================================================================
+DIRECTORIES IN SDA:
+================================================================- .pytest_cache
+- 00_CORE
+- 01_CORE
+- 01_DATABASE
+- 02_API
+- 02_DATABASE
+- 03_API
+- 03_SHARED
+- 04_CONFIG
+- 04_SHARED
+- 05_CONFIG
+- 05_GUI
+- 06_GUI
+- 06_WUI
+- 07_DASHBOARD
+- 07_WUI
+- 08_DASHBOARD
+- 08_MOBILE
+- 09_MOBILE
+- 09_SOC
+- 10_HUB
+- 10_SECURITY
+- 11_INT
+- 11_UMS
+- 12_AMS
+- 12_PLUGINS
+- 13_AUD
+- 13_CACHE
+- 14_LOG
+- 14_SOC
+- 15_DBADC
+- 15_SECURITY
+- 16_SDAIS
+- 16_UMS
+- 17_AMS
+- 17_ANALYTICS
+- 18_AUD
+- 18_SEARCH
+- 19_DMS
+- 19_LOG
+- 20_DBADC
+- 20_FMS
+- 21_KMS
+- 21_SDAIS
+- 22_ANALYTICS
+- 22_RMS
+- 23_EXIM
+- 23_SEARCH
+- 24_DMS
+- 24_WFS
+- 25_FMS
+- 25_TASK
+- 26_KMS
+- 26_SCHEDULER
+- 27_QUEUE
+- 27_RMS
+- 28_EXIM
+- 28_MON
+- 29_NOC
+- 29_WFS
+- 30_ROC
+- 30_TASK
+- 31_NTS
+- 31_SCHEDULER
+- 32_BRS
+- 32_QUEUE
+- 33_INT
+- 33_MON
+- 34_NOC
+- 34_PLUGINS
+- 35_CACHE
+- 35_ROC
+- 36_ADMIN
+- 36_NTS
+- 37_BRS
+- 37_DEPLOY
+- 38_ADMIN
+- 38_TRANSLATION
+- 39_DEPLOY
+- 39_PAYMENT
+- 40_TESTS
+- 40_TRANSLATION
+- 41_DOCS
+- 41_PAYMENT
+- 42_SCRIPTS
+- 42_TESTS
+- 43_DOCS
+- 44_SCRIPTS
+- ASSETS
+- BACKUP_20260808_053230
+- gui
+- LOGS
+- reports
+- REQUIREMENTS
+- TEMPLATES
+- uploads
+- __pycache__
+
+Total: 97 directories
+

@@ -1,0 +1,10 @@
+﻿model_list:
+  - model_name: blackbox
+    litellm_params:
+      model: openai/z-ai/glm-5.2
+      api_base: https://api.blackbox.ai
+      api_key: os.environ/BLACKBOX_API_KEY
+
+litellm_settings:
+  num_retries: 0
+  request_timeout: 120

@@ -1,0 +1,168 @@
+﻿{
+    "TotalSystems":  44,
+    "TotalGroups":  14,
+    "Statistics":  {
+                       "Empty":  9,
+                       "Missing":  31,
+                       "Ready":  0,
+                       "Partial":  4
+                   },
+    "Groups":  [
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Cấu hình và quản trị",
+                       "Color":  "#f38ba8",
+                       "Icon":  "⚙️",
+                       "Name":  "⚙️ CONFIG \u0026 MANAGEMENT"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Template và quy trình",
+                       "Color":  "#fab387",
+                       "Icon":  "🎨",
+                       "Name":  "🎨 TEMPLATE \u0026 WORKFLOW"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Hạ tầng lõi và nền tảng",
+                       "Color":  "#89b4fa",
+                       "Icon":  "🏗️",
+                       "Name":  "🏗️ CORE \u0026 INFRASTRUCTURE"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Nhóm và dự án",
+                       "Color":  "#cba6f7",
+                       "Icon":  "👥",
+                       "Name":  "👥 TEAM \u0026 PROJECT"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Nghiệp vụ và giao dịch",
+                       "Color":  "#a6e3a1",
+                       "Icon":  "💰",
+                       "Name":  "💰 BUSINESS \u0026 TRANSACTIONS"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Dữ liệu và cache",
+                       "Color":  "#a6e3a1",
+                       "Icon":  "💾",
+                       "Name":  "💾 DATA \u0026 CACHE"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "File và media",
+                       "Color":  "#94e2d5",
+                       "Icon":  "📁",
+                       "Name":  "📁 FILE \u0026 MEDIA"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Phân tích và báo cáo",
+                       "Color":  "#f9e2af",
+                       "Icon":  "📊",
+                       "Name":  "📊 ANALYTICS \u0026 REPORTING"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Tài liệu",
+                       "Color":  "#cdd6f4",
+                       "Icon":  "📚",
+                       "Name":  "📚 DOCUMENTATION"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Ghi log và kiểm tra",
+                       "Color":  "#a6adc8",
+                       "Icon":  "📝",
+                       "Name":  "📝 LOGGING \u0026 AUDIT"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Di động và thông báo",
+                       "Color":  "#cba6f7",
+                       "Icon":  "📱",
+                       "Name":  "📱 MOBILE \u0026 NOTIFICATION"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Bảo mật và phân quyền",
+                       "Color":  "#f38ba8",
+                       "Icon":  "🔐",
+                       "Name":  "🔐 SECURITY \u0026 PERMISSION"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Tiện ích và scripts",
+                       "Color":  "#6c7086",
+                       "Icon":  "🔧",
+                       "Name":  "🔧 UTILITY \u0026 SCRIPTS"
+                   },
+                   {
+                       "Systems":  [
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable",
+                                       "System.Collections.Hashtable"
+                                   ],
+                       "Description":  "Giám sát và vận hành",
+                       "Color":  "#89b4fa",
+                       "Icon":  "🖥️",
+                       "Name":  "🖥️ MONITORING \u0026 OPS"
+                   }
+               ]
+}

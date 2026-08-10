@@ -1,0 +1,549 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>SDA 44 Systems Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: #1e1e2e; 
+            color: #cdd6f4; 
+            padding: 20px;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+        h1 { 
+            text-align: center; 
+            color: #89b4fa; 
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .subtitle { text-align: center; color: #6c7086; margin-bottom: 30px; }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .stat-box {
+            background: #313244;
+            padding: 15px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .stat-box .number { font-size: 28px; font-weight: bold; }
+        .stat-box .label { font-size: 14px; color: #a6adc8; margin-top: 5px; }
+        
+        .group {
+            background: #313244;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #89b4fa;
+        }
+        .group-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .group-desc {
+            color: #a6adc8;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .systems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 10px;
+        }
+        .system-card {
+            background: #45475a;
+            padding: 12px 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .system-card .code {
+            font-weight: bold;
+            color: #89b4fa;
+            font-size: 14px;
+            min-width: 70px;
+        }
+        .system-card .info {
+            flex: 1;
+        }
+        .system-card .name {
+            font-size: 14px;
+            color: #cdd6f4;
+        }
+        .system-card .desc {
+            font-size: 12px;
+            color: #a6adc8;
+        }
+        .system-card .status {
+            font-size: 20px;
+        }
+        .status-READY { color: #a6e3a1; }
+        .status-PARTIAL { color: #f9e2af; }
+        .status-EMPTY { color: #6c7086; }
+        .status-MISSING { color: #f38ba8; }
+        
+        .green { color: #a6e3a1; }
+        .yellow { color: #f9e2af; }
+        .gray { color: #6c7086; }
+        .red { color: #f38ba8; }
+        .cyan { color: #89b4fa; }
+        
+        .footer {
+            text-align: center;
+            color: #6c7086;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #313244;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 SDA 44 Systems Dashboard</h1>
+        <p class="subtitle">Hệ thống phân tích và quản lý tập trung</p>
+        
+        <div class="stats">
+            <div class="stat-box">
+                <div class="number cyan">44</div>
+                <div class="label">📦 Tổng hệ thống</div>
+            </div>
+            <div class="stat-box">
+                <div class="number green">0</div>
+                <div class="label">✅ Đầy đủ</div>
+            </div>
+            <div class="stat-box">
+                <div class="number yellow">4</div>
+                <div class="label">⚠️ Thiếu thành phần</div>
+            </div>
+            <div class="stat-box">
+                <div class="number gray">9</div>
+                <div class="label">📁 Chỉ thư mục</div>
+            </div>
+            <div class="stat-box">
+                <div class="number red">31</div>
+                <div class="label">❌ Chưa tạo</div>
+            </div>
+            <div class="stat-box">
+                <div class="number cyan">14</div>
+                <div class="label">📂 Số nhóm</div>
+            </div>
+        </div>        
+        <div class="group" style="border-left-color: #f38ba8;">
+            <div class="group-title" style="color: #f38ba8;">
+                ⚙️ ⚙️ CONFIG & MANAGEMENT
+            </div>
+            <div class="group-desc">Cấu hình và quản trị</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">16_CONFIG</div>
+                    <div class="info">
+                        <div class="name">Configuration Service</div>
+                        <div class="desc">Dịch vụ cấu hình</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">17_SCHEDULER</div>
+                    <div class="info">
+                        <div class="name">Scheduler Service</div>
+                        <div class="desc">Dịch vụ lập lịch</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">18_QUEUE</div>
+                    <div class="info">
+                        <div class="name">Queue Management</div>
+                        <div class="desc">Quản lý hàng đợi</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">19_SESSION</div>
+                    <div class="info">
+                        <div class="name">Session Management</div>
+                        <div class="desc">Quản lý phiên</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">38_ADMIN</div>
+                    <div class="info">
+                        <div class="name">Administration</div>
+                        <div class="desc">Quản trị hệ thống</div>
+                    </div>
+                    <div class="status status-PARTIAL">⚠️</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #fab387;">
+            <div class="group-title" style="color: #fab387;">
+                🎨 🎨 TEMPLATE & WORKFLOW
+            </div>
+            <div class="group-desc">Template và quy trình</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">22_TEMPLATE</div>
+                    <div class="info">
+                        <div class="name">Template Engine</div>
+                        <div class="desc">Công cụ template</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">23_WORKFLOW</div>
+                    <div class="info">
+                        <div class="name">Workflow Engine</div>
+                        <div class="desc">Công cụ quy trình</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">24_RULE</div>
+                    <div class="info">
+                        <div class="name">Rule Engine</div>
+                        <div class="desc">Công cụ luật</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #89b4fa;">
+            <div class="group-title" style="color: #89b4fa;">
+                🏗️ 🏗️ CORE & INFRASTRUCTURE
+            </div>
+            <div class="group-desc">Hạ tầng lõi và nền tảng</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">01_APP</div>
+                    <div class="info">
+                        <div class="name">Application Core</div>
+                        <div class="desc">Lõi ứng dụng</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">02_API</div>
+                    <div class="info">
+                        <div class="name">API Gateway</div>
+                        <div class="desc">Cổng API</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>                <div class="system-card">
+                    <div class="code">03_AUTH</div>
+                    <div class="info">
+                        <div class="name">Authentication</div>
+                        <div class="desc">Xác thực</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">04_USER</div>
+                    <div class="info">
+                        <div class="name">User Management</div>
+                        <div class="desc">Quản lý người dùng</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">10_HUB</div>
+                    <div class="info">
+                        <div class="name">Integration Hub</div>
+                        <div class="desc">Trung tâm tích hợp</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #cba6f7;">
+            <div class="group-title" style="color: #cba6f7;">
+                👥 👥 TEAM & PROJECT
+            </div>
+            <div class="group-desc">Nhóm và dự án</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">31_TEAM</div>
+                    <div class="info">
+                        <div class="name">Team Management</div>
+                        <div class="desc">Quản lý nhóm</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">32_PROJECT</div>
+                    <div class="info">
+                        <div class="name">Project Management</div>
+                        <div class="desc">Quản lý dự án</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">33_TASK</div>
+                    <div class="info">
+                        <div class="name">Task Management</div>
+                        <div class="desc">Quản lý công việc</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">34_COMMENT</div>
+                    <div class="info">
+                        <div class="name">Comment Service</div>
+                        <div class="desc">Dịch vụ bình luận</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #a6e3a1;">
+            <div class="group-title" style="color: #a6e3a1;">
+                💰 💰 BUSINESS & TRANSACTIONS
+            </div>
+            <div class="group-desc">Nghiệp vụ và giao dịch</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">05_ORDER</div>
+                    <div class="info">
+                        <div class="name">Order Management</div>
+                        <div class="desc">Quản lý đơn hàng</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">06_PAYMENT</div>
+                    <div class="info">
+                        <div class="name">Payment Processing</div>
+                        <div class="desc">Xử lý thanh toán</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">07_INVENTORY</div>
+                    <div class="info">
+                        <div class="name">Inventory Management</div>
+                        <div class="desc">Quản lý kho</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">09_SHIPPING</div>
+                    <div class="info">
+                        <div class="name">Shipping Management</div>
+                        <div class="desc">Quản lý vận chuyển</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #a6e3a1;">
+            <div class="group-title" style="color: #a6e3a1;">
+                💾 💾 DATA & CACHE
+            </div>
+            <div class="group-desc">Dữ liệu và cache</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">35_CACHE</div>
+                    <div class="info">
+                        <div class="name">Cache System</div>
+                        <div class="desc">Hệ thống cache</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>                <div class="system-card">
+                    <div class="code">41_BACKUP</div>
+                    <div class="info">
+                        <div class="name">Backup Service</div>
+                        <div class="desc">Dịch vụ sao lưu</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">42_RECOVERY</div>
+                    <div class="info">
+                        <div class="name">Recovery Service</div>
+                        <div class="desc">Dịch vụ khôi phục</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">37_BRS</div>
+                    <div class="info">
+                        <div class="name">Backup & Recovery</div>
+                        <div class="desc">Sao lưu & Khôi phục</div>
+                    </div>
+                    <div class="status status-PARTIAL">⚠️</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #94e2d5;">
+            <div class="group-title" style="color: #94e2d5;">
+                📁 📁 FILE & MEDIA
+            </div>
+            <div class="group-desc">File và media</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">20_FILE</div>
+                    <div class="info">
+                        <div class="name">File Management</div>
+                        <div class="desc">Quản lý file</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">21_MEDIA</div>
+                    <div class="info">
+                        <div class="name">Media Service</div>
+                        <div class="desc">Dịch vụ media</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">39_ATTACHMENT</div>
+                    <div class="info">
+                        <div class="name">Attachment Service</div>
+                        <div class="desc">Dịch vụ đính kèm</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #f9e2af;">
+            <div class="group-title" style="color: #f9e2af;">
+                📊 📊 ANALYTICS & REPORTING
+            </div>
+            <div class="group-desc">Phân tích và báo cáo</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">12_ANALYTICS</div>
+                    <div class="info">
+                        <div class="name">Analytics Engine</div>
+                        <div class="desc">Công cụ phân tích</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">13_REPORT</div>
+                    <div class="info">
+                        <div class="name">Reporting Service</div>
+                        <div class="desc">Dịch vụ báo cáo</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #cdd6f4;">
+            <div class="group-title" style="color: #cdd6f4;">
+                📚 📚 DOCUMENTATION
+            </div>
+            <div class="group-desc">Tài liệu</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">43_DOCS</div>
+                    <div class="info">
+                        <div class="name">Documentation</div>
+                        <div class="desc">Tài liệu hệ thống</div>
+                    </div>
+                    <div class="status status-PARTIAL">⚠️</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #a6adc8;">
+            <div class="group-title" style="color: #a6adc8;">
+                📝 📝 LOGGING & AUDIT
+            </div>
+            <div class="group-desc">Ghi log và kiểm tra</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">14_LOG</div>
+                    <div class="info">
+                        <div class="name">Logging Service</div>
+                        <div class="desc">Dịch vụ ghi log</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>                <div class="system-card">
+                    <div class="code">15_AUDIT</div>
+                    <div class="info">
+                        <div class="name">Audit Service</div>
+                        <div class="desc">Dịch vụ kiểm tra</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">40_HISTORY</div>
+                    <div class="info">
+                        <div class="name">History Service</div>
+                        <div class="desc">Dịch vụ lịch sử</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #cba6f7;">
+            <div class="group-title" style="color: #cba6f7;">
+                📱 📱 MOBILE & NOTIFICATION
+            </div>
+            <div class="group-desc">Di động và thông báo</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">08_MOBILE</div>
+                    <div class="info">
+                        <div class="name">Mobile Application</div>
+                        <div class="desc">Ứng dụng di động</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>                <div class="system-card">
+                    <div class="code">11_NOTIFICATION</div>
+                    <div class="info">
+                        <div class="name">Notification Service</div>
+                        <div class="desc">Dịch vụ thông báo</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">36_NTS</div>
+                    <div class="info">
+                        <div class="name">Notification System</div>
+                        <div class="desc">Hệ thống thông báo</div>
+                    </div>
+                    <div class="status status-PARTIAL">⚠️</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #f38ba8;">
+            <div class="group-title" style="color: #f38ba8;">
+                🔐 🔐 SECURITY & PERMISSION
+            </div>
+            <div class="group-desc">Bảo mật và phân quyền</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">25_PERMISSION</div>
+                    <div class="info">
+                        <div class="name">Permission Service</div>
+                        <div class="desc">Dịch vụ phân quyền</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">26_ROLE</div>
+                    <div class="info">
+                        <div class="name">Role Management</div>
+                        <div class="desc">Quản lý vai trò</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>                <div class="system-card">
+                    <div class="code">27_ORG</div>
+                    <div class="info">
+                        <div class="name">Organization Management</div>
+                        <div class="desc">Quản lý tổ chức</div>
+                    </div>
+                    <div class="status status-MISSING">❌</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #6c7086;">
+            <div class="group-title" style="color: #6c7086;">
+                🔧 🔧 UTILITY & SCRIPTS
+            </div>
+            <div class="group-desc">Tiện ích và scripts</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">44_SCRIPTS</div>
+                    <div class="info">
+                        <div class="name">Scripts & Utilities</div>
+                        <div class="desc">Scripts tiện ích</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>            </div>
+        </div>        
+        <div class="group" style="border-left-color: #89b4fa;">
+            <div class="group-title" style="color: #89b4fa;">
+                🖥️ 🖥️ MONITORING & OPS
+            </div>
+            <div class="group-desc">Giám sát và vận hành</div>
+            <div class="systems-grid">                <div class="system-card">
+                    <div class="code">28_MON</div>
+                    <div class="info">
+                        <div class="name">Monitoring System</div>
+                        <div class="desc">Hệ thống giám sát</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>                <div class="system-card">
+                    <div class="code">29_NOC</div>
+                    <div class="info">
+                        <div class="name">Network Operations Center</div>
+                        <div class="desc">Trung tâm mạng</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>                <div class="system-card">
+                    <div class="code">30_ROC</div>
+                    <div class="info">
+                        <div class="name">Resource Optimization Center</div>
+                        <div class="desc">Tối ưu tài nguyên</div>
+                    </div>
+                    <div class="status status-EMPTY">📁</div>
+                </div>            </div>
+        </div>        <div class="footer">
+            Generated: 08/08/2026 17:12:27 | SDA System Dashboard v1.0
+        </div>
+    </div>
+</body>
+</html>

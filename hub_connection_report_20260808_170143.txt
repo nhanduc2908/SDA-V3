@@ -1,0 +1,24 @@
+﻿================================================================
+HUB CONNECTION REPORT -  SYSTEMS
+Generated: 08/08/2026 17:01:43
+================================================================
+
+TOTAL SYSTEMS (excluding HUB): 
+
+================================================================
+SUMMARY STATISTICS
+================================================================
+================================================================
+DETAILED SYSTEM STATUS
+================================================================
+SECURITY:
+  Score: 0/7
+  Status: ❌ TRỐNG
+  Connection: ❌ CHƯA LIÊN KẾT
+  Has Service: NO
+  Has Models: NO
+  handle_message(): NO
+  get_status(): NO
+  send_message(): NO
+  Hub Import: NO
+  Export Service: NO

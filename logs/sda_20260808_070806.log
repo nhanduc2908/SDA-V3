@@ -1,0 +1,2 @@
+2026-08-08 07:08:06,830 - __main__ - ERROR - Lỗi hiển thị hệ thống: [Errno 2] No such file or directory: 'systems.json'
+2026-08-08 07:08:07,406 - __main__ - INFO - SDA System started with 43 systems

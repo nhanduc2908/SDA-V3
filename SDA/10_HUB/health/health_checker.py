@@ -14,6 +14,9 @@ from __future__ import annotations
 
 import socket
 import logging
+import threading
+from copy import deepcopy
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Dict, Any, List, Optional
 from datetime import datetime
@@ -26,32 +29,40 @@ class HealthRegistry:
 
     def __init__(self):
         self._health: Dict[str, Dict[str, Any]] = {}
+        self._lock = threading.RLock()
 
     def set(self, system_id: str, status: str, detail: Dict[str, Any] = None):
-        self._health[system_id] = {
-            "status": status,
-            "checked_at": datetime.now().isoformat(),
-            **(detail or {}),
-        }
+        with self._lock:
+            self._health[system_id] = {
+                "status": status,
+                "checked_at": datetime.now().isoformat(),
+                **(detail or {}),
+            }
 
     def get(self, system_id: str) -> Optional[Dict[str, Any]]:
-        return self._health.get(system_id)
+        with self._lock:
+            entry = self._health.get(system_id)
+            return deepcopy(entry) if entry else None
 
     def get_all(self) -> Dict[str, Dict[str, Any]]:
-        return dict(self._health)
+        with self._lock:
+            return deepcopy(self._health)
 
     def get_status(self, system_id: str) -> str:
-        entry = self._health.get(system_id)
+        with self._lock:
+            entry = self._health.get(system_id)
         return entry["status"] if entry else "unknown"
 
     def summary(self) -> Dict[str, Any]:
+        with self._lock:
+            entries = list(self._health.values())
         counts = {}
-        for entry in self._health.values():
+        for entry in entries:
             st = entry["status"]
             counts[st] = counts.get(st, 0) + 1
         return {
             "statuses": counts,
-            "total_checked": len(self._health),
+            "total_checked": len(entries),
             "timestamp": datetime.now().isoformat(),
         }
 
@@ -59,21 +70,20 @@ class HealthRegistry:
 class HealthChecker:
     """Kiểm tra sức khỏe hệ thống."""
 
-    def __init__(self):
+    def __init__(self, max_workers: int = 8):
         self.logger = logging.getLogger(__name__)
         self.registry = HealthRegistry()
         self.root: Optional[Path] = None
+        self.max_workers = max(1, int(max_workers))
 
     def _check_port(self, port: int, timeout: float = 0.3) -> bool:
         """Kiểm tra cổng mở."""
         if not port or port <= 0:
             return False
         try:
-            sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-            sock.settimeout(timeout)
-            result = sock.connect_ex(("127.0.0.1", port))
-            sock.close()
-            return result == 0
+            with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
+                sock.settimeout(timeout)
+                return sock.connect_ex(("127.0.0.1", port)) == 0
         except Exception:
             return False
 
@@ -122,7 +132,12 @@ class HealthChecker:
 
     def check_all(self, contracts: List[SystemContract]) -> Dict[str, Any]:
         """Kiểm tra toàn bộ hệ thống."""
-        results = [self.check_system(c) for c in contracts]
+        if len(contracts) < 2:
+            results = [self.check_system(c) for c in contracts]
+        else:
+            workers = min(self.max_workers, len(contracts))
+            with ThreadPoolExecutor(max_workers=workers, thread_name_prefix="hub-health") as pool:
+                results = list(pool.map(self.check_system, contracts))
         summary = self.registry.summary()
         return {
             "results": results,

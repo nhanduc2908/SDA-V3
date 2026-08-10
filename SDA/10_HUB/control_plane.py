@@ -89,8 +89,8 @@ class ControlPlane:
         self.event_router = EventRouter()
         self.event_handler = EventHandler()
         self.event_store = EventStore()
-        # Wire event bus -> store (ghi mọi sự kiện vào store)
-        self.event_bus.subscribe("*", lambda e: self.event_store.save(e))
+        # Một pipeline duy nhất: persist -> route -> dispatch.
+        self.event_bus.subscribe("*", self._consume_event)
 
         # SPOF
         self.spof_policy = PolicyEngine()
@@ -137,9 +137,16 @@ class ControlPlane:
 
         # 3. Dependency check
         dep_report = self.dependency_check_report()
+        dependency_ok = (
+            not dep_report["has_cycles"]
+            and not dep_report.get("invalid_dependencies")
+        )
         report["steps"].append({
-            "step": "DEPENDENCY", "success": not dep_report["has_cycles"],
-            "detail": f"cycles={len(dep_report['cycles'])}"
+            "step": "DEPENDENCY", "success": dependency_ok,
+            "detail": (
+                f"cycles={len(dep_report['cycles'])}, "
+                f"invalid={len(dep_report.get('invalid_dependencies', {}))}"
+            )
         })
 
         # 4. Health check
@@ -160,9 +167,10 @@ class ControlPlane:
                                 "detail": f"{nav_count} nav items"})
 
         self._sync_health_to_registry(contracts)
-        self.initialized = True
-        report["success"] = True
-        report["initialized"] = True
+        registration_ok = bool(contracts) and len(registered) == len(contracts)
+        self.initialized = bool(registration_ok and dependency_ok)
+        report["success"] = self.initialized
+        report["initialized"] = self.initialized
         report["total_systems"] = self.system_registry.count()
         return report
 
@@ -177,6 +185,13 @@ class ControlPlane:
         for contract in contracts:
             status = self.health_checker.get_status(contract.id)
             self.system_registry.set_health(contract.id, status)
+
+    def _consume_event(self, event: Dict[str, Any]) -> Dict[str, Any]:
+        """Lưu và phân phối một event qua router/handler đã tích hợp."""
+        stored = self.event_store.save(event)
+        routed = self.event_router.route(event)
+        handled = self.event_handler.dispatch(event)
+        return {"stored": stored["id"], "routed": routed, "handled": handled}
 
     # ============================================================
     # PUBLIC API
